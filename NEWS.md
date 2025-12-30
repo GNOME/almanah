@@ -1,5 +1,56 @@
 # Almanah News
 
+## 0.13.0 (2026-12-23)
+
+Hopefully the last stable release still using GTK 3.
+
+### Fixed
+
+- Do not crash after import (!42)
+- Avoid corruption on importing duplicates (!35)
+- Various deprecations (!33, !36, !45, !49, !64)
+- Various memory leaks (!43, !55)
+- Compilation warnings (!55)
+- vfs: Set supported methods as SQLite requires, even when open fails (!59)
+- Crash when changing encryption key and GSettings were locked (!62)
+- Links not being clickable after switching entries (!69)
+
+### Changed
+
+- Merged app menu into window menu (!38)
+- Make application D-Bus activatable (!40)
+- Preparation for GTK 4 port (!44, !46, !57, !65, !66, !68, !69, !70)
+- Use GApplication for parsing CLI arguments (!39)
+- Various code modernizations (!30, !55, !56, !61, !75)
+- Use auto-cleanups instead of manual memory management (!50, !52, !53, !54, !55, !58, !67)
+- Callbacks are marked either with `static` or `G_MODULE_EXPORT` (!60)
+- We now enforce formatting of source code with clang-format (!48, !58)
+- Default branch in the git repository switched to `main`.
+
+### Changed dependencies
+
+- Removed dependency on libcryptui (!41)
+- Added support for libical 4 (!73)
+- Requires C11 (!42)
+- Raised minimum gpgme version to 1.5.0 (!41)
+- Raised minimum GLib version to 2.76.0 (!41)
+- Raised minimum GTK version to 3.22.0 (!45, !34)
+- Removed support for gcr 3 (!33)
+
+### Translations
+
+#### Added
+
+- Azerbaijani (Ramal Rəhimov)
+- Japanese (Takayuki Kusano)
+- Kazakh (Baurzhan Muftakhidinov)
+
+#### Changed
+
+- Greek (Giannis Antypas)
+- Swedish (Anders Jonsson, Daniel Nylander)
+- Thai (Aefgh Threenine)
+
 ## 0.12.4 (2025-01-09)
 
 ### Added

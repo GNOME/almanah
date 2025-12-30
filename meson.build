@@ -2,7 +2,7 @@ project(
   'almanah',
   'c',
   license: 'GPL-3.0-or-later',
-  version: '0.12.4',
+  version: '0.13.0',
   default_options: [
     'b_ndebug=if-release',
     'c_std=gnu11',
