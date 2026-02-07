@@ -1,7 +1,6 @@
 # List of source files containing translatable strings.
 data/org.gnome.Almanah.metainfo.xml.in
 data/org.gnome.Almanah.desktop.in
-src/ui/almanah.ui
 data/org.gnome.almanah.gschema.xml
 src/application.c
 src/date-entry-dialog.c
@@ -9,7 +8,7 @@ src/entry.c
 src/events/calendar-appointment.c
 src/events/calendar-task.c
 src/export-operation.c
-src/gtk/menus.ui
+src/gtktextbufferserialize.c
 src/import-export-dialog.c
 src/import-operation.c
 src/interface.c
@@ -18,7 +17,16 @@ src/main-window.c
 src/preferences-dialog.c
 src/printing.c
 src/search-dialog.c
+src/secret-keys-store.c
 src/storage-manager.c
+src/ui/calendar-button.ui
+src/ui/date-entry-dialog.ui
+src/ui/import-export-dialog.ui
+src/ui/import-results-dialog.ui
+src/ui/main-window.ui
+src/ui/preferences-dialog.ui
+src/ui/search-dialog.ui
+src/ui/uri-entry-dialog.ui
 src/uri-entry-dialog.c
 src/vfs.c
 src/widgets/calendar-button.c
