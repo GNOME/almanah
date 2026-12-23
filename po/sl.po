@@ -8,36 +8,35 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: almanah master\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?"
-"product=almanah&keywords=I18N+L10N&component=General\n"
-"POT-Creation-Date: 2017-07-24 15:43+0200\n"
-"PO-Revision-Date: 2017-07-24 15:56+0200\n"
-"Last-Translator: Matej Urbančič <mateju@svn.gnome.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/almanah/issues/\n"
+"POT-Creation-Date: 2026-12-22 23:32+0000\n"
+"PO-Revision-Date: 2026-12-23 09:15+0100\n"
+"Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
-"%100==4 ? 3 : 0);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0);\n"
 "X-Poedit-SourceCharset: utf-8\n"
-"X-Generator: Poedit 2.0.1\n"
+"X-Generator: Poedit 3.8\n"
 
-#: ../data/almanah.appdata.xml.in.h:1 ../data/almanah.desktop.in.h:1
-#: ../src/application.c:135 ../src/main-window.c:163
+#: data/org.gnome.Almanah.metainfo.xml.in:7 data/org.gnome.Almanah.desktop.in:2
+#: src/application.c:145 src/ui/main-window.ui:95
 msgid "Almanah Diary"
 msgstr "Dnevnik Almanah"
 
-#: ../data/almanah.appdata.xml.in.h:2
+#: data/org.gnome.Almanah.metainfo.xml.in:8
 msgid "Keep a diary of your life"
 msgstr "Zapisujte si dnevnik vašega življenja!"
 
-#: ../data/almanah.appdata.xml.in.h:3
+#: data/org.gnome.Almanah.metainfo.xml.in:10
 msgid ""
 "Almanah Diary is an application to allow you to keep a diary of your life."
 msgstr "Almanah je program, ki omogoča pisanje dnevnika vašega življenja."
 
-#: ../data/almanah.appdata.xml.in.h:4
+#: data/org.gnome.Almanah.metainfo.xml.in:13
 msgid ""
 "You can encrypt the diary to preserve your privacy. It has editing "
 "abilities, including text formatting and printing and shows you a lists of "
@@ -49,91 +48,25 @@ msgstr ""
 "digitalno) za vsak dan (na primer naloge in sestanki, povzeti iz programa "
 "Evolution)"
 
-#: ../data/almanah.desktop.in.h:2
+#: data/org.gnome.Almanah.desktop.in:3
 msgid "Keep a personal diary"
 msgstr "Zapisujte si osebni dnevnik"
 
 #. Translators: This is the default name of the PDF/PS/SVG file the diary is printed to if "Print to File" is chosen.
-#: ../data/almanah.desktop.in.h:3 ../src/application.c:274
+#: data/org.gnome.Almanah.desktop.in:4 src/application.c:292
 msgid "Diary"
 msgstr "Dnevnik"
 
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: ../data/almanah.desktop.in.h:5
+#: data/org.gnome.Almanah.desktop.in:6
 msgid "diary;journal;"
 msgstr "blog;dnevnik;časopis;almanah;"
 
-#: ../src/ui/almanah.ui.h:1
-msgid "Calendar"
-msgstr "Koledar"
-
-#: ../src/ui/almanah.ui.h:2
-msgid "Go to Today"
-msgstr "Pojdi na današnji dan"
-
-#: ../src/ui/almanah.ui.h:3
-msgid "Select Date…"
-msgstr "Izbor datuma ..."
-
-#: ../src/ui/almanah.ui.h:4
-msgid "Entry editing area"
-msgstr "Območje urejanje vnosa"
-
-#: ../src/ui/almanah.ui.h:5
-msgid "Past events"
-msgstr "Pretekli dogodki"
-
-#: ../src/ui/almanah.ui.h:6
-msgid "Past Event List"
-msgstr "Seznam preteklih dogodkov"
-
-#: ../src/ui/almanah.ui.h:7
-msgid "Search entry"
-msgstr "Iskanje vnosa"
-
-#: ../src/ui/almanah.ui.h:8 ../src/search-dialog.c:69
-msgid "Search"
-msgstr "Iskanje"
-
-#: ../src/ui/almanah.ui.h:9
-msgid "Result List"
-msgstr "Seznam rezultatov"
-
-#: ../src/ui/almanah.ui.h:10
-msgid "View Entry"
-msgstr "Ogled vnosa"
-
-#. Translators: Use two common date formats from your locale which will be parsed correctly by GLib
-#: ../src/ui/almanah.ui.h:12
-msgid "e.g. \"14/03/2009\" or \"14th March 2009\"."
-msgstr "na primer: \"14. marec 2017\" ali \"14. 3. 2017\"."
-
-#. Translators: Use two popular URIs from your locale, preferably one on the Internet and one local file.
-#: ../src/ui/almanah.ui.h:14
-msgid "e.g. “http://google.com/” or “file:///home/me/Photos/photo.jpg”."
-msgstr "na primer “http://google.com/” ali “file:///home/me/Photos/photo.jpg”."
-
-#: ../src/ui/almanah.ui.h:15
-msgid "Successful Entries"
-msgstr "Uspešno vpisani vnosi"
-
-#: ../src/ui/almanah.ui.h:16
-msgid "Merged Entries"
-msgstr "Združeni vnosi"
-
-#: ../src/ui/almanah.ui.h:17
-msgid "Failed Entries"
-msgstr "Spodleteli vnosi"
-
-#: ../src/ui/almanah.ui.h:18
-msgid "Import Results List"
-msgstr "Seznam rezultatov uvoza"
-
-#: ../data/org.gnome.almanah.gschema.xml.in.h:1
+#: data/org.gnome.almanah.gschema.xml:6
 msgid "Database encryption key ID"
 msgstr "ID šifrirnega ključa podatkovne zbirke"
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:2
+#: data/org.gnome.almanah.gschema.xml:7
 msgid ""
 "The ID of the key to use to encrypt and decrypt the database, if Almanah has "
 "been built with encryption support. Leave blank to disable database "
@@ -143,47 +76,41 @@ msgstr ""
 "primeru, da je bil program preveden s podporo za šifriranje. Prazno polje "
 "pomeni, da podatki ne bodo šifrirani."
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:3
+#: data/org.gnome.almanah.gschema.xml:11
 msgid "Spell checking language"
 msgstr "Jezik črkovanja"
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:4
+#: data/org.gnome.almanah.gschema.xml:12
 msgid "The locale specifier of the language in which to check entry spellings."
 msgstr "Krajevno določilo jezika v katerem naj bo prevedeno črkovanje vnosa."
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:5
+#: data/org.gnome.almanah.gschema.xml:16
 msgid "Spell checking enabled?"
 msgstr "Ali naj bo črkovanja omogočeno?"
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:6
+#: data/org.gnome.almanah.gschema.xml:17
 msgid "Whether spell checking of entries is enabled."
 msgstr "Ali naj bo preverjanje črkovanja omogočeno."
 
-#: ../src/application.c:257
-msgid "Error opening database"
-msgstr "Napaka med odpiranjem podatkovne zbirke"
-
-#: ../src/application.c:336
+#: src/application.c:137
 msgid "Enable debug mode"
 msgstr "Omogoči razhroščevalni način"
 
-#: ../src/application.c:353
+#: src/application.c:143
 msgid ""
 "Manage your diary. Only one instance of the program may be open at any time."
 msgstr ""
 "Upravljajte svoj dnevnik. Hkrati lahko odprete le en primerek programa."
 
-#. Print an error
-#: ../src/application.c:364
-#, c-format
-msgid "Command line options could not be parsed: %s\n"
-msgstr "Možnosti ukazne vrstice ni mogoče razčleniti: %s\n"
+#: src/application.c:268
+msgid "Error opening database"
+msgstr "Napaka med odpiranjem podatkovne zbirke"
 
-#: ../src/application.c:383
+#: src/application.c:368
 msgid "Error encrypting database"
 msgstr "Napaka med šifriranjem podatkovne zbirke"
 
-#: ../src/application.c:526
+#: src/application.c:511
 msgid ""
 "Almanah is free software: you can redistribute it and/or modify it under the "
 "terms of the GNU General Public License as published by the Free Software "
@@ -195,7 +122,7 @@ msgstr ""
 "License), kot ga je objavila ustanova Free Software Foundation; bodisi "
 "različice 2 ali (po vaši izbiri) katerekoli poznejše različice."
 
-#: ../src/application.c:530
+#: src/application.c:515
 msgid ""
 "Almanah is distributed in the hope that it will be useful, but WITHOUT ANY "
 "WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS "
@@ -207,21 +134,21 @@ msgstr ""
 "DOLOČEN NAMEN.  Za podrobnosti glejte besedilo dovoljenja GNU General Public "
 "License."
 
-#: ../src/application.c:534
+#: src/application.c:519
 msgid ""
 "You should have received a copy of the GNU General Public License along with "
 "Almanah.  If not, see <http://www.gnu.org/licenses/>."
 msgstr ""
 "Skupaj s programom bi morali prejeti tudi kopijo Splošnega Javnega "
-"dovoljenja GNU (GNO GPL). V primeru, da je niste, si oglejte <http://www.gnu."
-"org/licenses/>."
+"dovoljenja GNU (GNO GPL). V primeru, da je niste, si oglejte <http://"
+"www.gnu.org/licenses/>."
 
-#: ../src/application.c:549
+#: src/application.c:532
 #, c-format
 msgid "A helpful diary keeper, storing %u entries."
 msgstr "Priročen dnevnik, ki beleži %u vnosov."
 
-#: ../src/application.c:553
+#: src/application.c:536
 msgid "Copyright © 2008-2009 Philip Withnall"
 msgstr "Zasluge © 2008-2009 Philip Withnall"
 
@@ -230,17 +157,17 @@ msgstr "Zasluge © 2008-2009 Philip Withnall"
 #. * "Translator name 1 <translator@email.address>\n"
 #. * "Translator name 2 <translator2@email.address>"
 #.
-#: ../src/application.c:561
+#: src/application.c:544
 msgid "translator-credits"
 msgstr ""
 "Andrej Žnidaršič\n"
 "Matej Urbančič <mateju@svn.gnome.org>"
 
-#: ../src/application.c:565
+#: src/application.c:548
 msgid "Almanah Website"
 msgstr "Spletna stran programa Almanah"
 
-#: ../src/application.c:593
+#: src/application.c:576
 #, c-format
 msgid ""
 "Couldn't load the CSS resources. The interface might not be styled "
@@ -249,53 +176,46 @@ msgstr ""
 "Datoteke CSS ni mogoče naložiti. Vmesnik morda ne bo oblikovan do "
 "popolnosti: %s."
 
-#: ../src/date-entry-dialog.c:72
+#: src/date-entry-dialog.c:75
 msgid "Select Date"
 msgstr "Izbor datuma"
 
-#: ../src/date-entry-dialog.c:127 ../src/import-export-dialog.c:169
-#: ../src/import-export-dialog.c:476 ../src/main-window.c:235
-#: ../src/preferences-dialog.c:177 ../src/search-dialog.c:95
-#: ../src/uri-entry-dialog.c:126
-msgid "UI data could not be loaded"
-msgstr "Podatkov vmesnika ni mogoče naložiti."
-
-#: ../src/entry.c:303
+#: src/entry.c:282
 #, c-format
 msgid "Invalid data version number %u."
 msgstr "Neveljavni podatki o različici %u."
 
-#: ../src/events/calendar-appointment.c:51
+#: src/events/calendar-appointment.c:51
 msgid "Calendar Appointment"
 msgstr "Sestanek v koledarju"
 
-#: ../src/events/calendar-appointment.c:52
+#: src/events/calendar-appointment.c:52
 msgid "An appointment on an Evolution calendar."
 msgstr "Sestanek v koledarju programa Evolution."
 
 #. Translators: This is a time string with the format hh:mm
-#: ../src/events/calendar-appointment.c:89 ../src/events/calendar-task.c:90
+#: src/events/calendar-appointment.c:89 src/events/calendar-task.c:90
 #, c-format
 msgid "%.2d:%.2d"
 msgstr "%.2d:%.2d"
 
-#: ../src/events/calendar-appointment.c:135 ../src/events/calendar-task.c:125
+#: src/events/calendar-appointment.c:138 src/events/calendar-task.c:128
 msgid "Error launching Evolution"
 msgstr "Napaka med zaganjanjem programa Evolution"
 
-#: ../src/events/calendar-task.c:51
+#: src/events/calendar-task.c:51
 msgid "Calendar Task"
 msgstr "Naloga v koledarju"
 
-#: ../src/events/calendar-task.c:52
+#: src/events/calendar-task.c:52
 msgid "A task on an Evolution calendar."
 msgstr "Naloga v koledarju Evolution."
 
-#: ../src/export-operation.c:47 ../src/import-operation.c:45
+#: src/export-operation.c:43 src/import-operation.c:41
 msgid "Text Files"
 msgstr "Besedilne datoteke"
 
-#: ../src/export-operation.c:48
+#: src/export-operation.c:44
 msgid ""
 "Select a _folder to export the entries to as text files, one per entry, with "
 "names in the format 'yyyy-mm-dd', and no extension. All entries will be "
@@ -305,11 +225,11 @@ msgstr ""
 "obliki 'yyyy-mm-dd' in brez pripon. Vsi vnosi bodo izvoženi nešifrirani v "
 "obliki običajnega besedila."
 
-#: ../src/export-operation.c:52 ../src/import-operation.c:50
+#: src/export-operation.c:48 src/import-operation.c:46
 msgid "Database"
 msgstr "Podatkovna zbirka"
 
-#: ../src/export-operation.c:53
+#: src/export-operation.c:49
 msgid ""
 "Select a _filename for a complete copy of the unencrypted Almanah Diary "
 "database to be given."
@@ -317,122 +237,166 @@ msgstr ""
 "Izberite _ime datoteke za celotno kopijo nešifrirane podatkovne zbirke "
 "dnevnika Almanah."
 
-#: ../src/export-operation.c:256 ../src/export-operation.c:313
+#: src/export-operation.c:242 src/export-operation.c:289
 #, c-format
 msgid "Error changing exported file permissions: %s"
 msgstr "Napaka spreminjanja dovoljenj izvožene datoteke: %s"
 
-#: ../src/gtk/menus.ui.h:1
-msgid "_Search"
-msgstr "_Poišči"
+#: src/gtktextbufferserialize.c:246 src/gtktextbufferserialize.c:268
+#, c-format
+msgid "Both \"id\" and \"name\" were found on the <%s> element"
+msgstr "Tako »id« in »name« sta najdena v elementu <%s>"
 
-#: ../src/gtk/menus.ui.h:2
-msgid "Pr_eferences"
-msgstr "_Možnosti"
+#: src/gtktextbufferserialize.c:255 src/gtktextbufferserialize.c:277
+#, c-format
+msgid "The attribute \"%s\" was found twice on the <%s> element"
+msgstr "Lastnost »%s« je najden dvakrat v elementu <%s>"
 
-#: ../src/gtk/menus.ui.h:3
-msgctxt "Main menu"
-msgid "_Import"
-msgstr "_Uvozi"
+#: src/gtktextbufferserialize.c:292
+#, c-format
+msgid "<%s> element has invalid ID \"%s\""
+msgstr "Element <%s> ima neveljaven ID »%s«"
 
-#: ../src/gtk/menus.ui.h:4
-msgctxt "Main menu"
-msgid "_Export"
-msgstr "_Izvozi"
+#: src/gtktextbufferserialize.c:302
+#, c-format
+msgid "<%s> element has neither a \"name\" nor an \"id\" attribute"
+msgstr "Element <%s> nima niti lastnosti »name« niti »id«"
 
-#: ../src/gtk/menus.ui.h:5
-msgid "_Print diary"
-msgstr "_Natisni dnevnik"
+#: src/gtktextbufferserialize.c:385
+#, c-format
+msgid "Attribute \"%s\" repeated twice on the same <%s> element"
+msgstr "Lastnost »%s« je dvakrat ponovljena v istem elementu <%s>"
 
-#: ../src/gtk/menus.ui.h:6
-msgid "_About Almanah Diary"
-msgstr "_O osebnem dnevniku"
+#: src/gtktextbufferserialize.c:402 src/gtktextbufferserialize.c:426
+#, c-format
+msgid "Attribute \"%s\" is invalid on <%s> element in this context"
+msgstr "Lastnost »%s« je neveljavna za element <%s> v tem kontekstu"
 
-#: ../src/gtk/menus.ui.h:7
-msgid "_Quit"
-msgstr "_Končaj"
+#: src/gtktextbufferserialize.c:467
+#, c-format
+msgid "Tag \"%s\" has not been defined."
+msgstr "Značka »%s« ni bila opredeljena."
 
-#: ../src/gtk/menus.ui.h:8
-msgid "_Bold"
-msgstr "_Krepko"
+#: src/gtktextbufferserialize.c:476
+msgid "Anonymous tag found and tags can not be created."
+msgstr "Najdena je anonimna značka in značk ni možno ustvarjati."
 
-#: ../src/gtk/menus.ui.h:9
-msgid "_Italic"
-msgstr "_Ležeče"
+#: src/gtktextbufferserialize.c:488
+#, fuzzy, c-format
+msgid "Tag \"%s\" does not exist in buffer and tags can not be created."
+msgstr "Značka »%s« ne obstaja v medpomnilniku in značk ni možno ustvariti."
 
-#: ../src/gtk/menus.ui.h:10
-msgid "_Underline"
-msgstr "_Podpisano"
+#: src/gtktextbufferserialize.c:539 src/gtktextbufferserialize.c:609
+#: src/gtktextbufferserialize.c:705 src/gtktextbufferserialize.c:772
+#, c-format
+msgid "Element <%s> is not allowed below <%s>"
+msgstr "Predmet <%s> ni dovoljen pod <%s>"
 
-#: ../src/gtk/menus.ui.h:11
-msgid "_Cut"
-msgstr "_Izreži"
+#: src/gtktextbufferserialize.c:570
+#, c-format
+msgid "\"%s\" is not a valid attribute type"
+msgstr "»%s« ni veljavna vrsta lastnosti"
 
-#: ../src/gtk/menus.ui.h:12
-msgid "_Copy"
-msgstr "_Kopiraj"
+#: src/gtktextbufferserialize.c:577
+#, c-format
+msgid "\"%s\" is not a valid attribute name"
+msgstr "»%s« ni veljavno ime lastnosti"
 
-#: ../src/gtk/menus.ui.h:13
-msgid "_Paste"
-msgstr "_Prilepi"
+#: src/gtktextbufferserialize.c:586
+#, c-format
+msgid ""
+"\"%s\" could not be converted to a value of type \"%s\" for attribute \"%s\""
+msgstr "»%s« ni možno pretvoriti v vrednost vrste »%s« za lastnost »%s«"
 
-#: ../src/gtk/menus.ui.h:14 ../src/main-window.c:640
-msgid "_Delete"
-msgstr "_Izbriši"
+#: src/gtktextbufferserialize.c:594
+#, c-format
+msgid "\"%s\" is not a valid value for attribute \"%s\""
+msgstr "»%s« ni veljavna vrednost za lastnost »%s«"
 
-#: ../src/gtk/menus.ui.h:15
-msgid "Insert _Time"
-msgstr "Vstavi _čas"
+#: src/gtktextbufferserialize.c:674
+#, c-format
+msgid "Tag \"%s\" already defined"
+msgstr "Značka »%s« je že opredeljena"
 
-#: ../src/gtk/menus.ui.h:16
-msgid "Add/Remove _Hyperlink"
-msgstr "Dodaj /odstrani _hiperpovezavo"
+#: src/gtktextbufferserialize.c:686
+#, c-format
+msgid "Tag \"%s\" has invalid priority \"%s\""
+msgstr "Značka »%s« ima neveljavno prioriteto »%s«"
 
-#: ../src/import-export-dialog.c:203
+#: src/gtktextbufferserialize.c:732
+#, fuzzy, c-format
+msgid "Outermost element in text must be <text_view_markup> not <%s>"
+msgstr ""
+"Najbolj zunanji element v besedilu mora biti <text_view_markup>, ne <%s>"
+
+#: src/gtktextbufferserialize.c:740 src/gtktextbufferserialize.c:754
+#, c-format
+msgid "A <%s> element has already been specified"
+msgstr "Element <%s> je že določen"
+
+#: src/gtktextbufferserialize.c:758
+#, fuzzy
+msgid "A <text> element can't occur before a <tags> element"
+msgstr "Element <text> se lahko pojavi pred elementom <tags>"
+
+#: src/gtktextbufferserialize.c:1148
+#, fuzzy
+msgid "Serialized data is malformed"
+msgstr "Serializirani podatki niso pravilno oblikovani"
+
+#: src/gtktextbufferserialize.c:1227
+#, fuzzy
+msgid ""
+"Serialized data is malformed. First section isn't GTKTEXTBUFFERCONTENTS-0001"
+msgstr ""
+"Serializirani podatki niso pravilno oblikovani. Prvi odsek ni "
+"GTKTEXTBUFFERCONTENTS-0001"
+
+#: src/import-export-dialog.c:173
 msgid "Import _mode: "
 msgstr "_Način uvoza: "
 
-#: ../src/import-export-dialog.c:203
+#: src/import-export-dialog.c:173
 msgid "Export _mode: "
 msgstr "_Način izvoza:"
 
 #. Set the window title
-#: ../src/import-export-dialog.c:206
+#: src/import-export-dialog.c:176
 msgid "Import Entries"
 msgstr "Uvozi vnose"
 
-#: ../src/import-export-dialog.c:206
+#: src/import-export-dialog.c:176
 msgid "Export Entries"
 msgstr "Vnosi izvoza"
 
 #. Translators: These are verbs.
-#: ../src/import-export-dialog.c:211
+#: src/import-export-dialog.c:181
 msgctxt "Dialog button"
 msgid "_Import"
 msgstr "_Uvozi"
 
-#: ../src/import-export-dialog.c:211
+#: src/import-export-dialog.c:181
 msgctxt "Dialog button"
 msgid "_Export"
 msgstr "_Izvozi"
 
-#: ../src/import-export-dialog.c:248
+#: src/import-export-dialog.c:225
 msgid "Import failed"
 msgstr "Uvoz ni uspel"
 
-#: ../src/import-export-dialog.c:286
+#: src/import-export-dialog.c:271
 msgid "Export failed"
 msgstr "Izvoz je spodletel"
 
-#: ../src/import-export-dialog.c:299
+#: src/import-export-dialog.c:287
 msgid "Export successful"
 msgstr "Izvoz je bil uspešeno"
 
-#: ../src/import-export-dialog.c:300
+#: src/import-export-dialog.c:288
 msgid "The diary was successfully exported."
 msgstr "Dnevnik je bil uspešno izvožen."
 
-#: ../src/import-export-dialog.c:448
+#: src/import-export-dialog.c:454
 msgid "Import Results"
 msgstr "Rezultati uvoza"
 
@@ -442,13 +406,12 @@ msgstr "Rezultati uvoza"
 #. Translators: This is a strftime()-format string for the date displayed at the top of the main window.
 #. Translators: This is a strftime()-format string for the date displayed above each printed entry.
 #. Translators: This is a strftime()-format string for the dates displayed in search results.
-#: ../src/import-export-dialog.c:543 ../src/main-window.c:601
-#: ../src/main-window.c:632 ../src/main-window.c:1271 ../src/printing.c:263
-#: ../src/search-dialog.c:180
+#: src/import-export-dialog.c:510 src/main-window.c:600 src/main-window.c:634
+#: src/main-window.c:1383 src/printing.c:275 src/search-dialog.c:142
 msgid "%A, %e %B %Y"
 msgstr "%A, %e. %m. %Y"
 
-#: ../src/import-operation.c:46
+#: src/import-operation.c:42
 msgid ""
 "Select a _folder containing text files, one per entry, with names in the "
 "format 'yyyy-mm-dd', and no extension. Any and all such files will be "
@@ -457,17 +420,17 @@ msgstr ""
 "Izbor _mape z besedilnimi datotekami, ena na vnos z imeni v obliki 'yyyy-mm-"
 "dd' in brez pripon. Katerakoli in vse takšne datoteke bodo uvožene."
 
-#: ../src/import-operation.c:51
+#: src/import-operation.c:47
 msgid "Select a database _file created by Almanah Diary to import."
 msgstr "Izberite datoteko podatkovne zbirke Almanah dnevnika za uvoz."
 
-#: ../src/import-operation.c:248
+#: src/import-operation.c:242
 #, c-format
 msgid "Error deserializing imported entry into buffer: %s"
 msgstr ""
 "Napaka med odločevanjem obstoječega vnosa iz zaporedja v medpomnilnik: %s"
 
-#: ../src/import-operation.c:264
+#: src/import-operation.c:255
 #, c-format
 msgid ""
 "Error deserializing existing entry into buffer; overwriting with imported "
@@ -479,7 +442,7 @@ msgstr ""
 #. Append some header text for the imported entry
 #. Translators: This text is appended to an existing entry when an entry is being imported to the same date.
 #. * The imported entry is appended to this text.
-#: ../src/import-operation.c:305
+#: src/import-operation.c:284
 #, c-format
 msgid ""
 "\n"
@@ -492,48 +455,54 @@ msgstr ""
 "Vnos uvožen iz »%s«:\n"
 "\n"
 
-#: ../src/main-window.c:605
+#: src/main-window.c:604
 #, c-format
 msgid "Are you sure you want to edit this diary entry for %s?"
 msgstr "Ali ste prepričani, da želite urediti dnevniški vnos za %s?"
 
-#: ../src/main-window.c:608 ../src/main-window.c:639
+#: src/main-window.c:607 src/main-window.c:641 src/ui/date-entry-dialog.ui:49
+#: src/ui/import-export-dialog.ui:104 src/ui/search-dialog.ui:65
+#: src/ui/uri-entry-dialog.ui:53
 msgid "_Cancel"
 msgstr "_Prekliči"
 
-#: ../src/main-window.c:609
+#: src/main-window.c:608
 msgid "_Edit"
 msgstr "_Uredi"
 
-#: ../src/main-window.c:636
+#: src/main-window.c:638
 #, c-format
 msgid "Are you sure you want to delete this diary entry for %s?"
 msgstr "Ali ste prepričani, da želite izbrisati dnevniški vnos za %s?"
 
+#: src/main-window.c:642 src/ui/main-window.ui:32
+msgid "_Delete"
+msgstr "_Izbriši"
+
 #. Print a warning about the unknown tag
-#: ../src/main-window.c:746
+#: src/main-window.c:764
 #, c-format
 msgid "Unknown or duplicate text tag \"%s\" in entry. Ignoring."
 msgstr "Neznana ali podvojena oznaka »%s« v vnosu. Oznaka je prezrta."
 
-#: ../src/main-window.c:987
+#: src/main-window.c:1069
 msgid "Error opening URI"
 msgstr "Napaka med odpiranjem URI"
 
 #. Translators: this is an event source name (like Calendar appointment) and the time when the event takes place
-#: ../src/main-window.c:1198
+#: src/main-window.c:1308
 #, c-format
 msgid "%s @ %s"
 msgstr "%s @ %s"
 
-#: ../src/main-window.c:1304
+#: src/main-window.c:1415
 msgid "Entry content could not be loaded"
 msgstr "Vsebine vnosa ni mogoče naložiti"
 
 #. Translators: this sentence is just used in startup to estimate the width
 #. of a 15 words sentence. Translate with some random sentences with just 15 words.
 #. See: https://bugzilla.gnome.org/show_bug.cgi?id=754841
-#: ../src/main-window.c:1459
+#: src/main-window.c:1682
 msgid ""
 "This is just a fifteen words sentence to calculate the diary entry text view "
 "size"
@@ -541,73 +510,59 @@ msgstr ""
 "To je zgolj petnajst besed dolgo besedilo za izračun velikosti v vmesniku "
 "pogleda dnevnika Almanah."
 
-#: ../src/main-window.c:1496
+#: src/main-window.c:1716
 msgid "Spelling checker could not be initialized"
 msgstr "Preverjanja črkovanja ni mogoče zagnati"
 
-#: ../src/preferences-dialog.c:83
+#: src/preferences-dialog.c:82
 msgid "Preferences"
 msgstr "Možnosti"
 
-#. Grab our child widgets
-#: ../src/preferences-dialog.c:204
-msgid "Encryption key: "
-msgstr "Šifrirni ključ: "
-
-#: ../src/preferences-dialog.c:208
-msgid "None (don't encrypt)"
-msgstr "Brez (brez šifriranja)"
-
-#: ../src/preferences-dialog.c:213
-msgid "New _Key"
-msgstr "Nov _ključ"
-
-#. Set up the "Enable spell checking" check button
-#: ../src/preferences-dialog.c:237
-msgid "Enable _spell checking"
-msgstr "Omogoči _črkovanje"
-
-#: ../src/preferences-dialog.c:262
+#: src/preferences-dialog.c:178
 msgid "Error saving the encryption key"
 msgstr "Napaka med shranjevanjem šifrirnega ključa"
 
-#: ../src/preferences-dialog.c:281
+#: src/preferences-dialog.c:198
 msgid "Error opening Seahorse"
 msgstr "Napaka med odpiranjem Seahorse"
 
-#: ../src/printing.c:277
+#: src/printing.c:288
 msgid "This entry is marked as important."
 msgstr "Vnos je označen kot pomemben."
 
-#: ../src/printing.c:298
+#: src/printing.c:308
 msgid "No entry for this date."
 msgstr "Ni vnosov za ta datum."
 
-#: ../src/printing.c:457
+#: src/printing.c:446
 msgid "Start date:"
 msgstr "Začetni datum:"
 
-#: ../src/printing.c:459
+#: src/printing.c:448
 msgid "End date:"
 msgstr "Končni datum:"
 
 #. Line spacing
-#: ../src/printing.c:475
+#: src/printing.c:464
 msgid "Line spacing:"
 msgstr "Razmik med vrsticami:"
 
-#: ../src/search-dialog.c:221
+#: src/search-dialog.c:81 src/ui/search-dialog.ui:49
+msgid "Search"
+msgstr "Iskanje"
+
+#: src/search-dialog.c:181
 msgid "Search canceled."
 msgstr "Iskanje je bilo preklicano."
 
 #. Translators: This is an error message wrapper for when searches encounter an error. The placeholder is for an error message.
-#: ../src/search-dialog.c:224
+#: src/search-dialog.c:184
 #, c-format
 msgid "Error: %s"
 msgstr "Napaka: %s"
 
 #. Success!
-#: ../src/search-dialog.c:229
+#: src/search-dialog.c:188
 #, c-format
 msgid "Found %d entry:"
 msgid_plural "Found %d entries:"
@@ -616,11 +571,15 @@ msgstr[1] "Najden je bil %d vnos:"
 msgstr[2] "Najdena sta bila %d vnosa:"
 msgstr[3] "Najdeni so bili %d vnosi:"
 
-#: ../src/search-dialog.c:278
+#: src/search-dialog.c:233
 msgid "Searching…"
 msgstr "Iskanje ..."
 
-#: ../src/storage-manager.c:247
+#: src/secret-keys-store.c:274
+msgid "None (don't encrypt)"
+msgstr "Brez (brez šifriranja)"
+
+#: src/storage-manager.c:252
 #, c-format
 msgid ""
 "Could not open database \"%s\". SQLite provided the following error message: "
@@ -629,7 +588,7 @@ msgstr ""
 "Podatkovne zbirke »%s« ni mogoče odpreti. SQLite poroča naslednje poročilo o "
 "napaki: %s"
 
-#: ../src/storage-manager.c:290
+#: src/storage-manager.c:297
 #, c-format
 msgid ""
 "Could not run query \"%s\". SQLite provided the following error message: %s"
@@ -637,362 +596,265 @@ msgstr ""
 "Poizvedbe »%s« ni mogoče zagnati. SQLite poroča naslednje poročilo o napaki: "
 "%s"
 
-#: ../src/storage-manager.c:596
+#. Error: return the next entry instead
+#: src/storage-manager.c:614
 msgid "Error deserializing entry into buffer while searching."
 msgstr "Napaka med ločitvijo vnosa iz zaporedja v medpomnilnik med iskanjem."
 
-#: ../src/uri-entry-dialog.c:71
+#: src/ui/calendar-button.ui:22
+msgid "Calendar"
+msgstr "Koledar"
+
+#: src/ui/calendar-button.ui:43
+msgid "Go to Today"
+msgstr "Pojdi na današnji dan"
+
+#: src/ui/calendar-button.ui:56
+msgid "Select Date…"
+msgstr "Izbor datuma ..."
+
+#. Translators: Use two common date formats from your locale which will be parsed correctly by GLib's g_date_set_parse() function.
+#: src/ui/date-entry-dialog.ui:30
+msgid "e.g. \"14/03/2009\" or \"14th March 2009\"."
+msgstr "na primer: \"14. marec 2017\" ali \"14. 3. 2017\"."
+
+#: src/ui/date-entry-dialog.ui:55 src/ui/uri-entry-dialog.ui:60
+msgid "_OK"
+msgstr "V _redu"
+
+#: src/ui/import-results-dialog.ui:11
+msgid "Successful Entries"
+msgstr "Uspešno vpisani vnosi"
+
+#: src/ui/import-results-dialog.ui:14
+msgid "Merged Entries"
+msgstr "Združeni vnosi"
+
+#: src/ui/import-results-dialog.ui:17
+msgid "Failed Entries"
+msgstr "Spodleteli vnosi"
+
+#: src/ui/import-results-dialog.ui:86
+msgid "Import Results List"
+msgstr "Seznam rezultatov uvoza"
+
+#: src/ui/import-results-dialog.ui:119 src/ui/search-dialog.ui:186
+msgid "View Entry"
+msgstr "Ogled vnosa"
+
+#: src/ui/import-results-dialog.ui:128 src/ui/search-dialog.ui:195
+msgid "_Close"
+msgstr "_Zapri"
+
+#: src/ui/main-window.ui:6
+msgid "_Bold"
+msgstr "_Krepko"
+
+#: src/ui/main-window.ui:10
+msgid "_Italic"
+msgstr "_Ležeče"
+
+#: src/ui/main-window.ui:14
+msgid "_Underline"
+msgstr "_Podpisano"
+
+#: src/ui/main-window.ui:20
+msgid "_Cut"
+msgstr "_Izreži"
+
+#: src/ui/main-window.ui:24
+msgid "_Copy"
+msgstr "_Kopiraj"
+
+#: src/ui/main-window.ui:28
+msgid "_Paste"
+msgstr "_Prilepi"
+
+#: src/ui/main-window.ui:38
+msgid "Insert _Time"
+msgstr "Vstavi _čas"
+
+#: src/ui/main-window.ui:42
+msgid "Add/Remove _Hyperlink"
+msgstr "Dodaj /odstrani _hiperpovezavo"
+
+#: src/ui/main-window.ui:50
+msgid "_Search"
+msgstr "_Poišči"
+
+#: src/ui/main-window.ui:56
+msgid "Pr_eferences"
+msgstr "_Možnosti"
+
+#: src/ui/main-window.ui:60
+msgctxt "Main menu"
+msgid "_Import"
+msgstr "_Uvozi"
+
+#: src/ui/main-window.ui:64
+msgctxt "Main menu"
+msgid "_Export"
+msgstr "_Izvozi"
+
+#: src/ui/main-window.ui:68
+msgid "_Print diary"
+msgstr "_Natisni dnevnik"
+
+#: src/ui/main-window.ui:74
+msgid "_About Almanah Diary"
+msgstr "_O osebnem dnevniku"
+
+#: src/ui/main-window.ui:78
+msgid "_Quit"
+msgstr "_Končaj"
+
+#: src/ui/main-window.ui:223
+msgid "Entry editing area"
+msgstr "Območje urejanje vnosa"
+
+#: src/ui/main-window.ui:250
+msgid "Past events"
+msgstr "Pretekli dogodki"
+
+#: src/ui/main-window.ui:294
+msgid "Past Event List"
+msgstr "Seznam preteklih dogodkov"
+
+#: src/ui/preferences-dialog.ui:19
+msgid "Encryption key: "
+msgstr "Šifrirni ključ: "
+
+#: src/ui/preferences-dialog.ui:48
+msgid "New _Key"
+msgstr "Nov _ključ"
+
+#: src/ui/preferences-dialog.ui:62
+msgid "Enable _spell checking"
+msgstr "Omogoči _črkovanje"
+
+#: src/ui/search-dialog.ui:42
+msgid "Search entry"
+msgstr "Iskanje vnosa"
+
+#: src/ui/search-dialog.ui:142
+msgid "Result List"
+msgstr "Seznam rezultatov"
+
+#. Translators: Use two popular URIs from your locale, preferably one on the Internet and one local file.
+#: src/ui/uri-entry-dialog.ui:33
+msgid "e.g. “http://google.com/” or “file:///home/me/Photos/photo.jpg”."
+msgstr "na primer “http://google.com/” ali “file:///home/me/Photos/photo.jpg”."
+
+#: src/uri-entry-dialog.c:76
 msgid "Enter URI"
 msgstr "Vnesite URI"
 
-#: ../src/vfs.c:291
+#: src/vfs.c:305
 #, c-format
 msgid "GPGME is not at least version %s"
 msgstr "Različica GPGME ni vsaj %s"
 
-#: ../src/vfs.c:298
+#: src/vfs.c:312
 #, c-format
 msgid "GPGME doesn't support OpenPGP: %s"
 msgstr "GPGME ne omogoča podpore OpenPGP: %s"
 
-#: ../src/vfs.c:305
+#: src/vfs.c:319
 #, c-format
 msgid "Error creating cipher context: %s"
 msgstr "Napaka ustvarjanja vsebine cifre: %s"
 
-#: ../src/vfs.c:325
+#: src/vfs.c:345
 #, c-format
 msgid "Can't create a new GIOChannel for the encrypted database: %s"
 msgstr ""
 "Ni mogoče ustraviti novega kanala GIOChannel za šifrirano podatkovno zbirko: "
 "%s"
 
-#: ../src/vfs.c:333
+#: src/vfs.c:353
 #, c-format
 msgid "Error opening encrypted database file \"%s\": %s"
 msgstr "Napaka odpiranja šifrirane datoteke podatkovne zbirke »%s«: %s"
 
-#: ../src/vfs.c:349
+#: src/vfs.c:369
 #, c-format
 msgid "Error creating Callback base data buffer: %s"
 msgstr "Napaka ustvarjanja predpomnilnika podatkov Callback: %s"
 
-#: ../src/vfs.c:357
+#: src/vfs.c:377
 #, c-format
 msgid "Can't create a new GIOChannel for the plain database: %s"
 msgstr "Ni mogoče ustraviti novega kanala GIOChannel za podatkovno zbirko: %s"
 
-#: ../src/vfs.c:365
+#: src/vfs.c:385
 #, c-format
 msgid "Error opening plain database file \"%s\": %s"
 msgstr "Napaka odpiranja besedilne podatkovne zbirke »%s«: %s"
 
-#: ../src/vfs.c:461
+#: src/vfs.c:486
 #, c-format
 msgid "Error getting encryption key: %s"
 msgstr "Napaka pridobivanja šifrirnega ključa: %s"
 
-#: ../src/vfs.c:485 ../src/vfs.c:491
+#: src/vfs.c:510 src/vfs.c:516
 #, c-format
 msgid "Error encrypting database: %s"
 msgstr "Napaka med šifriranjem podatkovne zbirke: %s"
 
 #. Translators: The first and second params are file paths, the last param is an error message.
-#: ../src/vfs.c:541
+#: src/vfs.c:564
 #, c-format
 msgid "Error copying the file from %s to %s: %s"
 msgstr "Napaka med kopiranjem datoteke iz %s v %s: %s"
 
-#: ../src/vfs.c:547
+#: src/vfs.c:570
 #, c-format
 msgid "Error changing database backup file permissions: %s"
 msgstr "Napaka spreminjanja dovoljenj datoteke varnostne kopije: %s"
 
-#: ../src/vfs.c:647
+#: src/vfs.c:666
 #, c-format
 msgid "Error closing file: %s"
 msgstr "Napaka med zapiranjem datoteke: %s"
 
 #. Translators: the first parameter is a filename.
-#: ../src/vfs.c:1046 ../src/vfs.c:1073
+#: src/vfs.c:1065 src/vfs.c:1089
 #, c-format
 msgid "Error backing up file ‘%s’"
 msgstr "Napaka shranjevanja varnostne kopije v datoteko »%s«"
 
-#: ../src/vfs.c:1059
+#: src/vfs.c:1078
 #, c-format
 msgid "Error decrypting database: %s"
 msgstr "Napaka dešifriranja podatkovne zbirke: %s"
 
-#: ../src/vfs.c:1099
+#: src/vfs.c:1117
 #, c-format
 msgid "Error changing database file permissions: %s"
 msgstr "Napaka spreminjanja dovoljenj datoteke podatkovne zbirke: %s"
 
-#: ../src/widgets/calendar-button.c:142
-#, c-format
-msgid "UI data could not be loaded: %s"
-msgstr "Podatkov vmesnika ni mogoče naložiti: %s"
-
-#: ../src/widgets/calendar-button.c:152
-msgid "Can't load calendar window object from UI file"
-msgstr ""
-"Ni mogoče naložiti predmeta okna koledarja iz datoteke uporabniškega vmesnika"
-
 #. Translators: This is the detail string for important days as displayed in the calendar.
-#: ../src/widgets/calendar.c:176
+#: src/widgets/calendar.c:173
 msgid "Important!"
 msgstr "Pomembno!"
 
-#: ../src/widgets/entry-tags-area.c:100 ../src/widgets/tag-entry.c:166
+#: src/widgets/entry-tags-area.c:102 src/widgets/tag-entry.c:168
 msgid "add tag"
 msgstr "dodaj oznako"
 
-#: ../src/widgets/entry-tags-area.c:101
+#: src/widgets/entry-tags-area.c:103
 msgid "Write the tag and press enter to save it"
 msgstr "Zapiši oznako in jo shrni"
 
-#: ../src/widgets/tag-accessible.c:165
+#: src/widgets/tag-accessible.c:162
 msgid "Remove the tag from the entry"
 msgstr "Odstrani oznako iz vnosa"
 
 #. Looks like gtk_widget_set_tooltip_text don't works here, even in the init... ?
-#: ../src/widgets/tag.c:416
+#: src/widgets/tag.c:427
 msgid "Remove tag"
 msgstr "Odstrani oznako"
 
-#: ../src/widgets/tag-entry.c:85
+#: src/widgets/tag-entry.c:86
 msgid "Tag entry"
 msgstr "Vnos oznake"
-
-#~ msgid "F_ormat"
-#~ msgstr "_Oblika"
-
-#~ msgid "Toggle whether the currently selected text is bold."
-#~ msgstr "Preklopi izpis trenutno izbranega besedila kot krepko."
-
-#~ msgid "Toggle whether the currently selected text is italic."
-#~ msgstr "Preklopi izpis trenutno izbranega besedila kot ležeče."
-
-#~ msgid "Toggle whether the currently selected text is underlined."
-#~ msgstr "Preklopi izpis trenutno izbranega besedila kot podčrtano."
-
-#~ msgid ""
-#~ "Add or remove a hyperlink from the currently selected text to a specified "
-#~ "URI."
-#~ msgstr ""
-#~ "Doda ali odstrani hiperpovezavo iz trenutno izbranega besedila na naveden "
-#~ "URI."
-
-#~ msgid "I_mportant"
-#~ msgstr "P_omembno"
-
-#~ msgid "Toggle whether the current entry is marked as important."
-#~ msgstr "Preklopi oznako trenutnega vnosa kot pomembno."
-
-#~ msgid "Show tags"
-#~ msgstr "Prikaži oznake"
-
-#~ msgid "Show tags for the current entry"
-#~ msgstr "Pokaži oznake za trenutni izbor"
-
-#~ msgid "_Help"
-#~ msgstr "Pomo_č"
-
-#~ msgid "Jump to the current date in the diary."
-#~ msgstr "Skoči na trenutni datum v dnevniku."
-
-#~ msgid "Almanah Preferences"
-#~ msgstr "Možnosti Almanah"
-
-#~ msgid ""
-#~ "The encrypted database is empty. The plain database file has been left "
-#~ "undeleted as backup."
-#~ msgstr ""
-#~ "Šifrirana podatkovna zbirka je prazna. Besedilna podatkovne zbirke je "
-#~ "ohranjena kot varnostna kopija."
-
-#~ msgid "Could not delete plain database file \"%s\"."
-#~ msgstr "Besedilne podatkovne zbirke \"%s\" ni mogoče izbrisati."
-
-#~ msgid "Unknown input device"
-#~ msgstr "Neznana vhodna naprava"
-
-#~ msgid "Font Style"
-#~ msgstr "Slog pisave"
-
-#~ msgid "Change font style for selected text."
-#~ msgstr "Spremeni sloga pisave za izbrano besedilo."
-
-#~ msgid "_Font Style"
-#~ msgstr "_Slog pisave"
-
-#~ msgid "_File"
-#~ msgstr "_Datoteka"
-
-#~ msgid "_Import…"
-#~ msgstr "_Uvozi ..."
-
-#~ msgid "_Export…"
-#~ msgstr "_Izvozi ..."
-
-#~ msgid "_Print…"
-#~ msgstr "_Natisni ..."
-
-#~ msgid "_Search…"
-#~ msgstr "_Iskanje ..."
-
-#~ msgid "View"
-#~ msgstr "Pogled"
-
-#~ msgid "View Event"
-#~ msgstr "Ogled dogodka"
-
-#~ msgid "Results:"
-#~ msgstr "Rezultati:"
-
-#~ msgid "Add a definition for the currently selected text."
-#~ msgstr "Dodajanje povezave za trenutno izbrano besedilo."
-
-#~ msgid "Definition Description"
-#~ msgstr "Opis povezave"
-
-#~ msgid "Definition List"
-#~ msgstr "Seznam povezav"
-
-#~ msgid "Definition Type"
-#~ msgstr "Vrsta povezave"
-
-#~ msgid "Definition type:"
-#~ msgstr "Vrsta povezave:"
-
-#~ msgid "Nothing selected"
-#~ msgstr "Ni izbranih predmetov"
-
-#~ msgid "_Add Definition"
-#~ msgstr "_Dodaj povezavo"
-
-#~ msgid "_Definitions"
-#~ msgstr "_Povezave"
-
-#~ msgid "_Remove Definition"
-#~ msgstr "_Odstrani povezavo"
-
-#~ msgid "_View Definitions"
-#~ msgstr "Po_gled povezav"
-
-#~ msgid "Add Definition"
-#~ msgstr "Dodaj povezavo"
-
-#~ msgid "Definition Manager"
-#~ msgstr "Upravljalnik povezav"
-
-#~ msgid "Are you sure you want to delete the definition for \"%s\"?"
-#~ msgstr "Ali ste prepričani, da želite izbrisati povezavo za \"%s\"?"
-
-#~ msgid "Contact"
-#~ msgstr "Stik"
-
-#~ msgid "An Evolution contact."
-#~ msgstr "Evolution stik."
-
-#~ msgid "Select Contact"
-#~ msgstr "Izbor stika"
-
-#~ msgid "Error opening contact"
-#~ msgstr "Napaka med odpiranjem stika"
-
-#~ msgid "Error opening Evolution"
-#~ msgstr "Napaka med odpiranjem programa Evolution"
-
-#~ msgid "File"
-#~ msgstr "Datoteka"
-
-#~ msgid "An attached file."
-#~ msgstr "Pripeta datoteka."
-
-#~ msgid "Select File"
-#~ msgstr "Izbor datoteke"
-
-#~ msgid "Note"
-#~ msgstr "Sporočilce"
-
-#~ msgid "A note about an important event."
-#~ msgstr "Sporočilce o pomembnem dogodku."
-
-#~ msgid "URI"
-#~ msgstr "URI"
-
-#~ msgid "A URI of a file or web page."
-#~ msgstr "URI datoteke ali spletne strani."
-
-#~ msgid "URI: "
-#~ msgstr "URI: "
-
-#~ msgid "- Manage your diary"
-#~ msgstr "- upravljanje vašega dnevnika"
-
-#~ msgid "Main window X position"
-#~ msgstr "Položaj X glavnega okna"
-
-#~ msgid "Main window Y position"
-#~ msgstr "Položaj Y glavnega okna"
-
-#~ msgid "Main window height"
-#~ msgstr "Višina glavnega okna"
-
-#~ msgid "Main window maximization"
-#~ msgstr "Razpetost glavnega okna"
-
-#~ msgid "Main window width"
-#~ msgstr "Širina glavnega okna"
-
-#~ msgid "The X position of the main window."
-#~ msgstr "X položaj glavnega okna"
-
-#~ msgid "The Y position of the main window."
-#~ msgstr "Y položaj glavnega okna."
-
-#~ msgid "The height of the main window."
-#~ msgstr "Višina glavnega okna."
-
-#~ msgid "The width of the main window."
-#~ msgstr "Širina glavnega okna."
-
-#~ msgid "Whether the main window should start maximized."
-#~ msgstr "Ali naj bo glavno okno ob zagonu razpeto."
-
-#~ msgid "F-Spot Photo"
-#~ msgstr "F-spot fotografija"
-
-#~ msgid "A photo stored in F-Spot."
-#~ msgstr "Fotografija shranjena v F-Spot."
-
-#~ msgid "Error launching F-Spot"
-#~ msgstr "Napaka med zaganjanjem F-Spot"
-
-#~ msgid "Select a Folder"
-#~ msgstr "Izbor mape"
-
-#~ msgid "Select a File"
-#~ msgstr "Izbor datoteke"
-
-#~ msgid "Enable import mode"
-#~ msgstr "Omogoči uvozni način"
-
-#~ msgid "Description: "
-#~ msgstr "Opis: "
-
-#~ msgid "Type: "
-#~ msgstr "Vrsta: "
-
-#~ msgid ""
-#~ "No entry for this date. No entry for this date. No entry for this date. "
-#~ "No entry for this date. No entry for this date. No entry for this date. "
-#~ "No entry for this date. No entry for this date. No entry for this date. "
-#~ "No entry for this date."
-#~ msgstr ""
-#~ "Ni vnosov za ta datum. Ni vnosov za ta datum. Ni vnosov za ta datum. Ni "
-#~ "vnosov za ta datum. Ni vnosov za ta datum. Ni vnosov za ta datum. Ni "
-#~ "vnosov za ta datum. Ni vnosov za ta datum. Ni vnosov za ta datum. Ni "
-#~ "vnosov za ta datum."
