@@ -805,6 +805,8 @@ source_selector_constructed (GObject *object)
 	ESourceRegistry *registry;
 	ESourceSelector *selector;
 
+	G_OBJECT_CLASS (e_source_selector_parent_class)->constructed (object);
+
 	selector = E_SOURCE_SELECTOR (object);
 	registry = e_source_selector_get_registry (selector);
 
