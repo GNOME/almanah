@@ -49,7 +49,7 @@ deserialize_value (const gchar *str,
 	} else if (value->g_type == G_TYPE_BOOLEAN) {
 		gboolean v;
 
-		v = strcmp (str, "TRUE") == 0;
+		v = g_strcmp0 (str, "TRUE") == 0;
 
 		g_value_set_boolean (value, v);
 
@@ -236,7 +236,7 @@ check_id_or_name (GMarkupParseContext *context,
 	*name = NULL;
 
 	for (i = 0; attribute_names[i] != NULL; i++) {
-		if (strcmp (attribute_names[i], "name") == 0) {
+		if (g_strcmp0 (attribute_names[i], "name") == 0) {
 			*name = attribute_values[i];
 
 			if (has_id) {
@@ -258,7 +258,7 @@ check_id_or_name (GMarkupParseContext *context,
 			}
 
 			has_name = TRUE;
-		} else if (strcmp (attribute_names[i], "id") == 0) {
+		} else if (g_strcmp0 (attribute_names[i], "id") == 0) {
 			gchar *tmp;
 
 			if (has_name) {
@@ -375,7 +375,7 @@ locate_attributes (GMarkupParseContext *context,
 		found = FALSE;
 		j = 0;
 		while (j < n_attrs) {
-			if (strcmp (attrs[j].name, attribute_names[i]) == 0) {
+			if (g_strcmp0 (attrs[j].name, attribute_names[i]) == 0) {
 				retloc = attrs[j].retloc;
 
 				if (*retloc != NULL) {

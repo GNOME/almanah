@@ -532,7 +532,7 @@ get_encryption_key (AlmanahSQLiteVFS *self)
 	key_parts = g_strsplit (encryption_key, ":", 2);
 
 	for (i = 0; key_parts[i] != NULL; i++) {
-		if (strcmp (key_parts[i], "openpgp") != 0) {
+		if (g_strcmp0 (key_parts[i], "openpgp") != 0) {
 			encryption_key = strdup (key_parts[i]);
 		}
 	}

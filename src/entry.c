@@ -466,11 +466,11 @@ get_text_tag_element_name (GtkTextTag *tag)
 	}
 
 	/* Handle the normal tags */
-	if (strcmp (name, "bold") == 0) {
+	if (g_strcmp0 (name, "bold") == 0) {
 		element_name = "bold";
-	} else if (strcmp (name, "italic") == 0) {
+	} else if (g_strcmp0 (name, "italic") == 0) {
 		element_name = "italic";
-	} else if (strcmp (name, "underline") == 0) {
+	} else if (g_strcmp0 (name, "underline") == 0) {
 		element_name = "underline";
 	}
 
@@ -638,7 +638,7 @@ start_element_cb (GMarkupParseContext *parse_context, const gchar *element_name,
 {
 	DeserialiseContext *deserialise_context = (DeserialiseContext *) user_data;
 
-	if (strcmp (element_name, "entry") == 0) {
+	if (g_strcmp0 (element_name, "entry") == 0) {
 		if (deserialise_context->in_entry) {
 			g_set_error_literal (error, G_MARKUP_ERROR, G_MARKUP_ERROR_PARSE, "<entry> elements can only be at the top level.");
 			return;
@@ -658,17 +658,17 @@ start_element_cb (GMarkupParseContext *parse_context, const gchar *element_name,
 
 		table = gtk_text_buffer_get_tag_table (deserialise_context->buffer);
 
-		if (strcmp (element_name, "bold") == 0 ||
-		    strcmp (element_name, "italic") == 0 ||
-		    strcmp (element_name, "underline") == 0) {
+		if (g_strcmp0 (element_name, "bold") == 0 ||
+		    g_strcmp0 (element_name, "italic") == 0 ||
+		    g_strcmp0 (element_name, "underline") == 0) {
 			/* Just retrieve the predefined tag from the tag table */
 			tag = gtk_text_tag_table_lookup (table, element_name);
-		} else if (strcmp (element_name, "link") == 0) {
+		} else if (g_strcmp0 (element_name, "link") == 0) {
 			guint i = 0;
 			const gchar *uri;
 
 			/* Extract the URI */
-			while (attribute_names[i] != NULL && strcmp (attribute_names[i], "uri") != 0) {
+			while (attribute_names[i] != NULL && g_strcmp0 (attribute_names[i], "uri") != 0) {
 				i++;
 			}
 
@@ -698,15 +698,15 @@ end_element_cb (GMarkupParseContext *parse_context, const gchar *element_name, g
 {
 	DeserialiseContext *deserialise_context = (DeserialiseContext *) user_data;
 
-	if (strcmp (element_name, "entry") == 0) {
+	if (g_strcmp0 (element_name, "entry") == 0) {
 		/* We should be finished parsing now */
 		deserialise_context->in_entry = FALSE;
 		return;
 	} else {
-		if (strcmp (element_name, "bold") == 0 ||
-		    strcmp (element_name, "italic") == 0 ||
-		    strcmp (element_name, "underline") == 0 ||
-		    strcmp (element_name, "link") == 0) {
+		if (g_strcmp0 (element_name, "bold") == 0 ||
+		    g_strcmp0 (element_name, "italic") == 0 ||
+		    g_strcmp0 (element_name, "underline") == 0 ||
+		    g_strcmp0 (element_name, "link") == 0) {
 			/* Pop the topmost tag off the active tags stack. Note that the stack might be empty if our text tag table is empty (which can
 			 * happen when we're searching, because we don't bother setting up the text tags for that). */
 			if (deserialise_context->active_tags != NULL) {

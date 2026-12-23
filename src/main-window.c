@@ -738,13 +738,13 @@ mw_entry_buffer_cursor_position_cb (__attribute__ ((unused)) GObject *object, __
 
 		/* See if we can do anything with the tag */
 		if (tag_name != NULL) {
-			if (strcmp (tag_name, "bold") == 0) {
+			if (g_strcmp0 (tag_name, "bold") == 0) {
 				action_name = "bold";
 				bold_toggled = TRUE;
-			} else if (strcmp (tag_name, "italic") == 0) {
+			} else if (g_strcmp0 (tag_name, "italic") == 0) {
 				action_name = "italic";
 				italic_toggled = TRUE;
-			} else if (strcmp (tag_name, "underline") == 0) {
+			} else if (g_strcmp0 (tag_name, "underline") == 0) {
 				action_name = "underline";
 				underline_toggled = TRUE;
 			}
@@ -759,7 +759,7 @@ mw_entry_buffer_cursor_position_cb (__attribute__ ((unused)) GObject *object, __
 		if (action_name != NULL) {
 			/* Force the toggle status on the action */
 			g_action_group_change_action_state (G_ACTION_GROUP (main_window), action_name, g_variant_new_boolean (TRUE));
-		} else if (tag_name == NULL || strcmp (tag_name, "gtkspell-misspelled") != 0) {
+		} else if (g_strcmp0 (tag_name, "gtkspell-misspelled") != 0) {
 			/* Print a warning about the unknown tag */
 			g_warning (_ ("Unknown or duplicate text tag \"%s\" in entry. Ignoring."), tag_name);
 		}
@@ -1397,7 +1397,7 @@ mw_calendar_day_selected_current_entry_ready_cb (AlmanahMainWindow *main_window)
 	for (i = 0; affected_actions[i] != NULL; i++) {
 		action = g_action_map_lookup_action (G_ACTION_MAP (main_window), affected_actions[i]);
 		g_simple_action_set_enabled (G_SIMPLE_ACTION (action), !future_entry);
-		if (strcmp (affected_actions[i], "important") == 0) {
+		if (g_strcmp0 (affected_actions[i], "important") == 0) {
 			g_simple_action_set_state (G_SIMPLE_ACTION (action), g_variant_new_boolean (almanah_entry_is_important (priv->current_entry)));
 		}
 	}
@@ -1690,7 +1690,7 @@ mw_get_font_width (GtkWidget *widget, const gchar *font_name)
 static void
 mw_desktop_interface_settings_changed (G_GNUC_UNUSED GSettings *settings, const gchar *key, gpointer user_data)
 {
-	if (strcmp (ALMANAH_MAIN_WINDOW_DOCUMENT_FONT_KEY_NAME, key) != 0) {
+	if (g_strcmp0 (ALMANAH_MAIN_WINDOW_DOCUMENT_FONT_KEY_NAME, key) != 0) {
 		return;
 	}
 

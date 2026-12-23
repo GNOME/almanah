@@ -272,7 +272,7 @@ set_entry (AlmanahImportOperation *self, AlmanahEntry *imported_entry, const gch
 		imported_text = gtk_text_buffer_get_text (imported_buffer, &imported_start, &imported_end, FALSE);
 
 		/* If they're the same, no modifications are required */
-		if (strcmp (existing_text, imported_text) == 0) {
+		if (g_strcmp0 (existing_text, imported_text) == 0) {
 			return ALMANAH_IMPORT_STATUS_MERGED;
 		}
 	}
