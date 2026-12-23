@@ -204,8 +204,7 @@ almanah_storage_manager_set_property (GObject *object, guint property_id, const 
 
 	switch ((AlmanahStorageManagerProps) property_id) {
 		case PROP_FILENAME:
-			g_free (priv->filename);
-			priv->filename = g_strdup (g_value_get_string (value));
+			g_set_str (&priv->filename, g_value_get_string (value));
 			break;
 		case PROP_SETTINGS:
 			g_set_object (&priv->settings, g_value_get_object (value));

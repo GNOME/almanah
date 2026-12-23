@@ -162,8 +162,7 @@ almanah_uri_entry_dialog_set_uri (AlmanahUriEntryDialog *self, const gchar *uri)
 
 	AlmanahUriEntryDialogPrivate *priv = almanah_uri_entry_dialog_get_instance_private (self);
 
-	g_free (priv->uri);
-	priv->uri = g_strdup (uri);
+	g_set_str (&priv->uri, uri);
 
 	g_object_notify_by_pspec (G_OBJECT (self), props[PROP_URI]);
 }
