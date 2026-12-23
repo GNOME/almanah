@@ -43,9 +43,9 @@ struct _AlmanahCalendar {
 	GtkCalendar parent;
 };
 
-enum {
+typedef enum {
 	PROP_STORAGE_MANAGER = 1,
-};
+} AlmanahCalendarProps;
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahCalendar, almanah_calendar, GTK_TYPE_CALENDAR)
 
@@ -101,7 +101,7 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 {
 	AlmanahCalendarPrivate *priv = almanah_calendar_get_instance_private (ALMANAH_CALENDAR (object));
 
-	switch (property_id) {
+	switch ((AlmanahCalendarProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
@@ -117,7 +117,7 @@ set_property (GObject *object, guint property_id, const GValue *value, GParamSpe
 {
 	AlmanahCalendar *self = ALMANAH_CALENDAR (object);
 
-	switch (property_id) {
+	switch ((AlmanahCalendarProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			almanah_calendar_set_storage_manager (self, g_value_get_object (value));
 			break;

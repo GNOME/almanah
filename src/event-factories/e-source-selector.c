@@ -47,14 +47,13 @@ typedef struct {
 	ESource *source;
 } AsyncContext;
 
-enum {
-	PROP_0,
-	PROP_EXTENSION_NAME,
+typedef enum {
+	PROP_EXTENSION_NAME = 1,
 	PROP_PRIMARY_SELECTION,
 	PROP_REGISTRY,
 	PROP_SHOW_COLORS,
 	PROP_SHOW_TOGGLES
-};
+} ESourceSelectorProps;
 
 enum {
 	SELECTION_CHANGED,
@@ -676,7 +675,7 @@ source_selector_set_property (GObject *object,
                               const GValue *value,
                               GParamSpec *pspec)
 {
-	switch (property_id) {
+	switch ((ESourceSelectorProps) property_id) {
 		case PROP_EXTENSION_NAME:
 			source_selector_set_extension_name (
 			    E_SOURCE_SELECTOR (object),
@@ -717,7 +716,7 @@ source_selector_get_property (GObject *object,
                               GValue *value,
                               GParamSpec *pspec)
 {
-	switch (property_id) {
+	switch ((ESourceSelectorProps) property_id) {
 		case PROP_EXTENSION_NAME:
 			g_value_set_string (
 			    value,

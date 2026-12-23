@@ -23,11 +23,11 @@
 
 static void almanah_event_get_property (GObject *object, guint property_id, GValue *value, GParamSpec *pspec);
 
-enum {
+typedef enum {
 	PROP_NAME = 1,
 	PROP_DESCRIPTION,
 	PROP_ICON_NAME
-};
+} AlmanahEventProps;
 
 G_DEFINE_ABSTRACT_TYPE (AlmanahEvent, almanah_event, G_TYPE_OBJECT)
 
@@ -65,7 +65,7 @@ almanah_event_get_property (GObject *object, guint property_id, GValue *value, G
 {
 	AlmanahEventClass *klass = ALMANAH_EVENT_GET_CLASS (object);
 
-	switch (property_id) {
+	switch ((AlmanahEventProps) property_id) {
 		case PROP_NAME:
 			g_value_set_string (value, klass->name);
 			break;

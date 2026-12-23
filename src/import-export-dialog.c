@@ -51,9 +51,9 @@ struct _AlmanahImportExportDialog {
 	GtkDialog parent;
 };
 
-enum {
+typedef enum {
 	PROP_STORAGE_MANAGER = 1,
-};
+} AlmanahImportExportDialogProps;
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahImportExportDialog, almanah_import_export_dialog, GTK_TYPE_DIALOG)
 
@@ -117,7 +117,7 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 {
 	AlmanahImportExportDialogPrivate *priv = almanah_import_export_dialog_get_instance_private (ALMANAH_IMPORT_EXPORT_DIALOG (object));
 
-	switch (property_id) {
+	switch ((AlmanahImportExportDialogProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
@@ -134,7 +134,7 @@ set_property (GObject *object, guint property_id, const GValue *value, GParamSpe
 	AlmanahImportExportDialog *self = ALMANAH_IMPORT_EXPORT_DIALOG (object);
 	AlmanahImportExportDialogPrivate *priv = almanah_import_export_dialog_get_instance_private (self);
 
-	switch (property_id) {
+	switch ((AlmanahImportExportDialogProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			priv->storage_manager = g_value_dup_object (value);
 			break;

@@ -43,9 +43,9 @@ struct _AlmanahPreferencesDialog {
 	GtkCheckButton *spell_checking_enabled_check_button;
 };
 
-enum {
+typedef enum {
 	PROP_SETTINGS = 1,
-};
+} AlmanahPreferencesDialogProps;
 
 G_DEFINE_TYPE (AlmanahPreferencesDialog, almanah_preferences_dialog, GTK_TYPE_DIALOG)
 
@@ -101,7 +101,7 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 {
 	AlmanahPreferencesDialog *self = ALMANAH_PREFERENCES_DIALOG (object);
 
-	switch (property_id) {
+	switch ((AlmanahPreferencesDialogProps) property_id) {
 		case PROP_SETTINGS:
 			g_value_set_object (value, self->settings);
 			break;
@@ -117,7 +117,7 @@ set_property (GObject *object, guint property_id, const GValue *value, GParamSpe
 {
 	AlmanahPreferencesDialog *self = ALMANAH_PREFERENCES_DIALOG (object);
 
-	switch (property_id) {
+	switch ((AlmanahPreferencesDialogProps) property_id) {
 		case PROP_SETTINGS:
 			self->settings = g_value_dup_object (value);
 			break;

@@ -65,9 +65,9 @@ struct _AlmanahExportOperation {
 	GObject parent;
 };
 
-enum {
+typedef enum {
 	PROP_STORAGE_MANAGER = 1,
-};
+} AlmanahExportOperationProps;
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahExportOperation, almanah_export_operation, G_TYPE_OBJECT)
 
@@ -111,7 +111,7 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 {
 	AlmanahExportOperationPrivate *priv = almanah_export_operation_get_instance_private (ALMANAH_EXPORT_OPERATION (object));
 
-	switch (property_id) {
+	switch ((AlmanahExportOperationProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
@@ -128,7 +128,7 @@ set_property (GObject *object, guint property_id, const GValue *value, GParamSpe
 	AlmanahExportOperation *self = ALMANAH_EXPORT_OPERATION (object);
 	AlmanahExportOperationPrivate *priv = almanah_export_operation_get_instance_private (self);
 
-	switch (property_id) {
+	switch ((AlmanahExportOperationProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			priv->storage_manager = g_value_dup_object (value);
 			break;

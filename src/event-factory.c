@@ -22,9 +22,9 @@
 #include "event-factory.h"
 
 static void almanah_event_factory_get_property (GObject *object, guint property_id, GValue *value, GParamSpec *pspec);
-enum {
+typedef enum {
 	PROP_TYPE_ID = 1
-};
+} AlmanahEventFactoryProps;
 
 enum {
 	SIGNAL_EVENTS_UPDATED,
@@ -68,7 +68,7 @@ almanah_event_factory_get_property (GObject *object, guint property_id, GValue *
 {
 	const AlmanahEventFactoryClass *klass = ALMANAH_EVENT_FACTORY_GET_CLASS (object);
 
-	switch (property_id) {
+	switch ((AlmanahEventFactoryProps) property_id) {
 		case PROP_TYPE_ID:
 			g_value_set_enum (value, klass->type_id);
 			break;

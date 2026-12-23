@@ -126,12 +126,11 @@ calendar_client_update_appointments (CalendarClient *client);
 static void
 calendar_client_update_tasks (CalendarClient *client);
 
-enum {
-	PROP_O,
-	PROP_DAY,
+typedef enum {
+	PROP_DAY = 1,
 	PROP_MONTH,
 	PROP_YEAR
-};
+} CalendarClientProps;
 
 enum {
 	APPOINTMENTS_CHANGED,
@@ -342,7 +341,7 @@ calendar_client_set_property (GObject *object,
 	CalendarClient *client = CALENDAR_CLIENT (object);
 	const CalendarClientPrivate *priv = calendar_client_get_instance_private (client);
 
-	switch (prop_id) {
+	switch ((CalendarClientProps) prop_id) {
 		case PROP_DAY:
 			calendar_client_select_day (client, g_value_get_uint (value));
 			break;
@@ -371,7 +370,7 @@ calendar_client_get_property (GObject *object,
 	CalendarClient *client = CALENDAR_CLIENT (object);
 	const CalendarClientPrivate *priv = calendar_client_get_instance_private (client);
 
-	switch (prop_id) {
+	switch ((CalendarClientProps) prop_id) {
 		case PROP_DAY:
 			g_value_set_uint (value, priv->day);
 			break;

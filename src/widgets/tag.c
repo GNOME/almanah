@@ -32,9 +32,9 @@
 #define CLOSE_BUTTON 5
 #define CLOSE_BUTTON_SPACING 5
 
-enum {
+typedef enum {
 	PROP_TAG = 1
-};
+} AlmanahTagProps;
 
 typedef struct {
 	gchar *tag;
@@ -155,7 +155,7 @@ almanah_tag_get_property (GObject *object, guint property_id, GValue *value, GPa
 	AlmanahTag *tag = ALMANAH_TAG (object);
 	AlmanahTagPrivate *priv = almanah_tag_get_instance_private (tag);
 
-	switch (property_id) {
+	switch ((AlmanahTagProps) property_id) {
 		case PROP_TAG:
 			g_value_set_string (value, priv->tag);
 			break;
@@ -171,7 +171,7 @@ almanah_tag_set_property (GObject *object, guint property_id, const GValue *valu
 	AlmanahTag *tag = ALMANAH_TAG (object);
 	AlmanahTagPrivate *priv = almanah_tag_get_instance_private (tag);
 
-	switch (property_id) {
+	switch ((AlmanahTagProps) property_id) {
 		case PROP_TAG:
 			if (priv->tag) {
 				g_free (priv->tag);

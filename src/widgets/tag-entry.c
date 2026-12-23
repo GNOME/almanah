@@ -22,9 +22,9 @@
 #include "storage-manager.h"
 #include "tag-entry.h"
 
-enum {
+typedef enum {
 	PROP_STORAGE_MANAGER = 1
-};
+} AlmanahTagEntryProps;
 
 typedef struct {
 	GtkListStore *tags_store;
@@ -101,7 +101,7 @@ almanah_tag_entry_get_property (GObject *object, guint property_id, GValue *valu
 {
 	AlmanahTagEntryPrivate *priv = almanah_tag_entry_get_instance_private (ALMANAH_TAG_ENTRY (object));
 
-	switch (property_id) {
+	switch ((AlmanahTagEntryProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
@@ -116,7 +116,7 @@ almanah_tag_entry_set_property (GObject *object, guint property_id, const GValue
 {
 	AlmanahTagEntryPrivate *priv = almanah_tag_entry_get_instance_private (ALMANAH_TAG_ENTRY (object));
 
-	switch (property_id) {
+	switch ((AlmanahTagEntryProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			g_clear_object (&priv->storage_manager);
 			priv->storage_manager = ALMANAH_STORAGE_MANAGER (g_value_get_object (value));

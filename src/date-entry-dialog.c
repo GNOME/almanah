@@ -37,9 +37,9 @@ struct _AlmanahDateEntryDialog {
 	GtkEntry *date_entry;
 };
 
-enum {
+typedef enum {
 	PROP_DATE = 1
-};
+} AlmanahDateEntryDialogProps;
 
 G_DEFINE_TYPE (AlmanahDateEntryDialog, almanah_date_entry_dialog, GTK_TYPE_DIALOG)
 
@@ -80,7 +80,7 @@ almanah_date_entry_dialog_get_property (GObject *object, guint property_id, GVal
 {
 	AlmanahDateEntryDialog *self = ALMANAH_DATE_ENTRY_DIALOG (object);
 
-	switch (property_id) {
+	switch ((AlmanahDateEntryDialogProps) property_id) {
 		case PROP_DATE:
 			g_value_set_boxed (value, &(self->date));
 			break;
@@ -96,7 +96,7 @@ almanah_date_entry_dialog_set_property (GObject *object, guint property_id, cons
 {
 	AlmanahDateEntryDialog *self = ALMANAH_DATE_ENTRY_DIALOG (object);
 
-	switch (property_id) {
+	switch ((AlmanahDateEntryDialogProps) property_id) {
 		case PROP_DATE:
 			almanah_date_entry_dialog_set_date (self, g_value_get_boxed (value));
 			break;

@@ -61,7 +61,7 @@ struct _AlmanahEntry {
 	GObject parent;
 };
 
-enum {
+typedef enum {
 	PROP_DAY = 1,
 	PROP_MONTH,
 	PROP_YEAR,
@@ -69,7 +69,7 @@ enum {
 	PROP_LAST_EDITED_DAY,
 	PROP_LAST_EDITED_MONTH,
 	PROP_LAST_EDITED_YEAR
-};
+} AlmanahEntryProps;
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahEntry, almanah_entry, G_TYPE_OBJECT)
 
@@ -145,7 +145,7 @@ almanah_entry_get_property (GObject *object, guint property_id, GValue *value, G
 {
 	AlmanahEntryPrivate *priv = almanah_entry_get_instance_private (ALMANAH_ENTRY (object));
 
-	switch (property_id) {
+	switch ((AlmanahEntryProps) property_id) {
 		case PROP_DAY:
 			g_value_set_uint (value, g_date_get_day (&(priv->date)));
 			break;
@@ -180,7 +180,7 @@ almanah_entry_set_property (GObject *object, guint property_id, const GValue *va
 	AlmanahEntry *entry = ALMANAH_ENTRY (object);
 	AlmanahEntryPrivate *priv = almanah_entry_get_instance_private (entry);
 
-	switch (property_id) {
+	switch ((AlmanahEntryProps) property_id) {
 		case PROP_DAY:
 			g_date_set_day (&(priv->date), g_value_get_uint (value));
 			break;

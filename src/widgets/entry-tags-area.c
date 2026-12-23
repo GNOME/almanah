@@ -24,11 +24,11 @@
 #include "tag-entry.h"
 #include "tag.h"
 
-enum {
+typedef enum {
 	PROP_ENTRY = 1,
 	PROP_STORAGE_MANAGER,
 	PROP_BACK_WIDGET
-};
+} AlmanahEntryTagsAreaProps;
 
 typedef struct {
 	AlmanahEntry *entry;
@@ -122,7 +122,7 @@ almanah_entry_tags_area_get_property (GObject *object, guint property_id, GValue
 {
 	AlmanahEntryTagsAreaPrivate *priv = almanah_entry_tags_area_get_instance_private (ALMANAH_ENTRY_TAGS_AREA (object));
 
-	switch (property_id) {
+	switch ((AlmanahEntryTagsAreaProps) property_id) {
 		case PROP_ENTRY:
 			g_value_set_object (value, priv->entry);
 			break;
@@ -143,7 +143,7 @@ almanah_entry_tags_area_set_property (GObject *object, guint property_id, const 
 {
 	AlmanahEntryTagsAreaPrivate *priv = almanah_entry_tags_area_get_instance_private (ALMANAH_ENTRY_TAGS_AREA (object));
 
-	switch (property_id) {
+	switch ((AlmanahEntryTagsAreaProps) property_id) {
 		case PROP_ENTRY:
 			g_clear_object (&priv->entry);
 			priv->entry = ALMANAH_ENTRY (g_value_get_object (value));

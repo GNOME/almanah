@@ -34,9 +34,9 @@ struct _AlmanahHyperlinkTag {
 	GtkTextTag parent;
 };
 
-enum {
+typedef enum {
 	PROP_URI = 1
-};
+} AlmanahHyperlinkTagProps;
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahHyperlinkTag, almanah_hyperlink_tag, GTK_TYPE_TEXT_TAG)
 
@@ -83,7 +83,7 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 {
 	AlmanahHyperlinkTagPrivate *priv = almanah_hyperlink_tag_get_instance_private (ALMANAH_HYPERLINK_TAG (object));
 
-	switch (property_id) {
+	switch ((AlmanahHyperlinkTagProps) property_id) {
 		case PROP_URI:
 			g_value_set_string (value, priv->uri);
 			break;
@@ -97,7 +97,7 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 static void
 set_property (GObject *object, guint property_id, const GValue *value, GParamSpec *pspec)
 {
-	switch (property_id) {
+	switch ((AlmanahHyperlinkTagProps) property_id) {
 		case PROP_URI:
 			almanah_hyperlink_tag_set_uri (ALMANAH_HYPERLINK_TAG (object), g_value_get_string (value));
 			break;

@@ -39,9 +39,9 @@ struct _AlmanahUriEntryDialog {
 	GtkDialog parent;
 };
 
-enum {
+typedef enum {
 	PROP_URI = 1
-};
+} AlmanahUriEntryDialogProps;
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahUriEntryDialog, almanah_uri_entry_dialog, GTK_TYPE_DIALOG)
 
@@ -81,7 +81,7 @@ almanah_uri_entry_dialog_get_property (GObject *object, guint property_id, GValu
 {
 	AlmanahUriEntryDialogPrivate *priv = almanah_uri_entry_dialog_get_instance_private (ALMANAH_URI_ENTRY_DIALOG (object));
 
-	switch (property_id) {
+	switch ((AlmanahUriEntryDialogProps) property_id) {
 		case PROP_URI:
 			g_value_set_string (value, priv->uri);
 			break;
@@ -97,7 +97,7 @@ almanah_uri_entry_dialog_set_property (GObject *object, guint property_id, const
 {
 	AlmanahUriEntryDialog *self = ALMANAH_URI_ENTRY_DIALOG (object);
 
-	switch (property_id) {
+	switch ((AlmanahUriEntryDialogProps) property_id) {
 		case PROP_URI:
 			almanah_uri_entry_dialog_set_uri (self, g_value_get_string (value));
 			break;

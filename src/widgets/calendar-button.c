@@ -37,9 +37,9 @@ enum {
 	LAST_SIGNAL
 };
 
-enum {
+typedef enum {
 	PROP_STORAGE_MANAGER = 1
-};
+} AlmanahCalendarButtonProps;
 
 static guint calendar_button_signals[LAST_SIGNAL] = { 0 };
 
@@ -147,7 +147,7 @@ almanah_calendar_button_get_property (GObject *object, guint property_id, GValue
 {
 	AlmanahCalendarButtonPrivate *priv = almanah_calendar_button_get_instance_private (ALMANAH_CALENDAR_BUTTON (object));
 
-	switch (property_id) {
+	switch ((AlmanahCalendarButtonProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
@@ -162,7 +162,7 @@ almanah_calendar_button_set_property (GObject *object, guint property_id, const 
 {
 	AlmanahCalendarButton *self = ALMANAH_CALENDAR_BUTTON (object);
 
-	switch (property_id) {
+	switch ((AlmanahCalendarButtonProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			almanah_calendar_button_set_storage_manager (self, g_value_get_object (value));
 			break;

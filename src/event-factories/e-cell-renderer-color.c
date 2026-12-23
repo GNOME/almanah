@@ -21,10 +21,9 @@
 
 #include <glib/gi18n-lib.h>
 
-enum {
-	PROP_0,
-	PROP_COLOR
-};
+typedef enum {
+	PROP_COLOR = 1
+} ECellRendererColorProps;
 
 typedef struct {
 	GdkRGBA *color;
@@ -146,7 +145,7 @@ cell_renderer_color_set_property (GObject *object,
 
 	priv = e_cell_renderer_color_get_instance_private (E_CELL_RENDERER_COLOR (object));
 
-	switch (property_id) {
+	switch ((ECellRendererColorProps) property_id) {
 		case PROP_COLOR:
 			if (priv->color != NULL) {
 				gdk_rgba_free (priv->color);
@@ -168,7 +167,7 @@ cell_renderer_color_get_property (GObject *object,
 
 	priv = e_cell_renderer_color_get_instance_private (E_CELL_RENDERER_COLOR (object));
 
-	switch (property_id) {
+	switch ((ECellRendererColorProps) property_id) {
 		case PROP_COLOR:
 			g_value_set_boxed (value, priv->color);
 			return;

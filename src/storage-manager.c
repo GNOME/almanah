@@ -45,10 +45,10 @@ struct _AlmanahStorageManager {
 	GObject parent;
 };
 
-enum {
+typedef enum {
 	PROP_FILENAME = 1,
 	PROP_SETTINGS
-};
+} AlmanahStorageManagerProps;
 
 enum {
 	SIGNAL_DISCONNECTED,
@@ -179,7 +179,7 @@ almanah_storage_manager_get_property (GObject *object, guint property_id, GValue
 {
 	AlmanahStorageManagerPrivate *priv = almanah_storage_manager_get_instance_private (ALMANAH_STORAGE_MANAGER (object));
 
-	switch (property_id) {
+	switch ((AlmanahStorageManagerProps) property_id) {
 		case PROP_FILENAME:
 			g_value_set_string (value, g_strdup (priv->filename));
 			break;
@@ -198,7 +198,7 @@ almanah_storage_manager_set_property (GObject *object, guint property_id, const 
 {
 	AlmanahStorageManagerPrivate *priv = almanah_storage_manager_get_instance_private (ALMANAH_STORAGE_MANAGER (object));
 
-	switch (property_id) {
+	switch ((AlmanahStorageManagerProps) property_id) {
 		case PROP_FILENAME:
 			if (priv->filename) {
 				g_free (priv->filename);

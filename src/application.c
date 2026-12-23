@@ -72,9 +72,9 @@ struct _AlmanahApplication {
 	GtkApplication parent_instance;
 };
 
-enum {
+typedef enum {
 	PROP_DEBUG = 1
-};
+} AlmanahApplicationProps;
 
 static GActionEntry app_entries[] = {
 	{ "search", action_search_cb, NULL, NULL, NULL },
@@ -174,7 +174,7 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 {
 	AlmanahApplicationPrivate *priv = almanah_application_get_instance_private (ALMANAH_APPLICATION (object));
 
-	switch (property_id) {
+	switch ((AlmanahApplicationProps) property_id) {
 		case PROP_DEBUG:
 			g_value_set_boolean (value, priv->debug);
 			break;
@@ -190,7 +190,7 @@ set_property (GObject *object, guint property_id, const GValue *value, GParamSpe
 {
 	AlmanahApplicationPrivate *priv = almanah_application_get_instance_private (ALMANAH_APPLICATION (object));
 
-	switch (property_id) {
+	switch ((AlmanahApplicationProps) property_id) {
 		case PROP_DEBUG:
 			priv->debug = g_value_get_boolean (value);
 			break;
