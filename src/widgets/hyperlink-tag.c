@@ -147,5 +147,5 @@ almanah_hyperlink_tag_set_uri (AlmanahHyperlinkTag *self, const gchar *uri)
 	g_free (priv->uri);
 	priv->uri = g_strdup (uri);
 	;
-	g_object_notify (G_OBJECT (self), "uri");
+	g_object_notify_by_pspec (G_OBJECT (self), props[PROP_URI]);
 }

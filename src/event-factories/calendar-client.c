@@ -1604,8 +1604,8 @@ calendar_client_select_month (CalendarClient *client,
 		calendar_client_update_tasks (client);
 
 		g_object_freeze_notify (G_OBJECT (client));
-		g_object_notify (G_OBJECT (client), "month");
-		g_object_notify (G_OBJECT (client), "year");
+		g_object_notify_by_pspec (G_OBJECT (client), props[PROP_MONTH]);
+		g_object_notify_by_pspec (G_OBJECT (client), props[PROP_YEAR]);
 		g_object_thaw_notify (G_OBJECT (client));
 	}
 }
@@ -1629,7 +1629,7 @@ calendar_client_select_day (CalendarClient *client,
 		calendar_client_update_tasks (client);
 #endif
 
-		g_object_notify (G_OBJECT (client), "day");
+		g_object_notify_by_pspec (G_OBJECT (client), props[PROP_DAY]);
 	}
 }
 

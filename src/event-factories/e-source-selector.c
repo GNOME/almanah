@@ -644,7 +644,7 @@ selection_changed_callback (GtkTreeSelection *selection,
                             ESourceSelector *selector)
 {
 	g_signal_emit (selector, signals[PRIMARY_SELECTION_CHANGED], 0);
-	g_object_notify (G_OBJECT (selector), "primary-selection");
+	g_object_notify_by_pspec (G_OBJECT (selector), props[PROP_PRIMARY_SELECTION]);
 }
 
 static void
@@ -1515,7 +1515,7 @@ e_source_selector_set_show_colors (ESourceSelector *selector,
 
 	priv->show_colors = show_colors;
 
-	g_object_notify (G_OBJECT (selector), "show-colors");
+	g_object_notify_by_pspec (G_OBJECT (selector), props[PROP_SHOW_COLORS]);
 
 	source_selector_build_model (selector);
 }
@@ -1563,7 +1563,7 @@ e_source_selector_set_show_toggles (ESourceSelector *selector,
 
 	priv->show_toggles = show_toggles;
 
-	g_object_notify (G_OBJECT (selector), "show-toggles");
+	g_object_notify_by_pspec (G_OBJECT (selector), props[PROP_SHOW_TOGGLES]);
 
 	source_selector_build_model (selector);
 }
@@ -1988,7 +1988,7 @@ e_source_selector_set_primary_selection (ESourceSelector *selector,
 		priv->saved_primary_selection =
 		    gtk_tree_row_reference_copy (reference);
 		g_signal_emit (selector, signals[PRIMARY_SELECTION_CHANGED], 0);
-		g_object_notify (G_OBJECT (selector), "primary-selection");
+		g_object_notify_by_pspec (G_OBJECT (selector), props[PROP_PRIMARY_SELECTION]);
 	}
 }
 

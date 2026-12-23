@@ -144,5 +144,5 @@ void
 almanah_date_entry_dialog_set_date (AlmanahDateEntryDialog *self, GDate *date)
 {
 	self->date = *date;
-	g_object_notify (G_OBJECT (self), "date");
+	g_object_notify_by_pspec (G_OBJECT (self), props[PROP_DATE]);
 }

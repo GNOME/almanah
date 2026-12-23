@@ -377,7 +377,7 @@ almanah_entry_set_is_important (AlmanahEntry *self, gboolean is_important)
 	/* Make sure we only notify if the property value really has changed */
 	if (priv->is_important != is_important) {
 		priv->is_important = is_important;
-		g_object_notify (G_OBJECT (self), "is-important");
+		g_object_notify_by_pspec (G_OBJECT (self), props[PROP_IS_IMPORTANT]);
 	}
 }
 
