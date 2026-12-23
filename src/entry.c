@@ -623,7 +623,7 @@ serialise_entry_xml_2_0 (const GtkTextIter *start, const GtkTextIter *end, gsize
 
 	*length = markup->len;
 
-	return (guint8 *) g_string_free (markup, FALSE);
+	return (guint8 *) g_string_free_and_steal (markup);
 }
 
 typedef struct {

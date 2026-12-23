@@ -1624,7 +1624,7 @@ font_description_to_css (PangoFontDescription *desc, const gchar *selector)
 
 	g_string_append (s, "}");
 
-	return g_string_free (s, FALSE);
+	return g_string_free_and_steal (s);
 }
 
 static void
