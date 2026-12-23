@@ -107,7 +107,7 @@ almanah_tag_class_init (AlmanahTagClass *klass)
 	    "tag",
 	    "Tag",
 	    "The tag name.",
-	    NULL, G_PARAM_READWRITE);
+	    NULL, G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
 	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 

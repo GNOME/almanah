@@ -79,7 +79,7 @@ almanah_entry_tags_area_class_init (AlmanahEntryTagsAreaClass *klass)
 	    "Entry",
 	    "The entry from which show the tag list",
 	    ALMANAH_TYPE_ENTRY,
-	    G_PARAM_READWRITE);
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
 	props[PROP_STORAGE_MANAGER] = g_param_spec_object (
 	    "storage-manager",
@@ -93,7 +93,7 @@ almanah_entry_tags_area_class_init (AlmanahEntryTagsAreaClass *klass)
 	    "Back Widget",
 	    "The widget to grab the focus after a tag was added to an entry.",
 	    GTK_TYPE_WIDGET,
-	    G_PARAM_READWRITE);
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
 	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }

@@ -97,7 +97,7 @@ almanah_storage_manager_class_init (AlmanahStorageManagerClass *klass)
 	    "The application settings object",
 	    "The application settings object to retrieve encryption key.",
 	    G_TYPE_SETTINGS,
-	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE);
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
 	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 

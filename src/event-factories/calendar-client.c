@@ -163,21 +163,21 @@ calendar_client_class_init (CalendarClientClass *klass)
 	    "Day",
 	    "The currently monitored day between 1 and 31 (0 denotes unset)",
 	    0, G_MAXUINT, 0,
-	    G_PARAM_READWRITE);
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
 	props[PROP_MONTH] = g_param_spec_uint (
 	    "month",
 	    "Month",
 	    "The currently monitored month between 0 and 11",
 	    0, G_MAXUINT, 0,
-	    G_PARAM_READWRITE);
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
 	props[PROP_YEAR] = g_param_spec_uint (
 	    "year",
 	    "Year",
 	    "The currently monitored year",
 	    0, G_MAXUINT, 0,
-	    G_PARAM_READWRITE);
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
 	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
