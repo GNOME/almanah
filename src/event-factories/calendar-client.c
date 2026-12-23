@@ -958,6 +958,11 @@ calendar_event_new (ICalComponent *ical,
 		case I_CAL_VCOMMAND_COMPONENT:
 		case I_CAL_XLICINVALID_COMPONENT:
 		case I_CAL_XLICMIMEPART_COMPONENT:
+		case I_CAL_VAVAILABILITY_COMPONENT:
+		case I_CAL_XAVAILABLE_COMPONENT:
+		case I_CAL_VPOLL_COMPONENT:
+		case I_CAL_VVOTER_COMPONENT:
+		case I_CAL_XVOTE_COMPONENT:
 		default:
 			g_warning ("Unknown calendar component type: %d\n",
 			           i_cal_component_isa (ical));
