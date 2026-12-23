@@ -1,7 +1,7 @@
 project(
   'almanah',
   'c',
-  license: 'GPL3+',
+  license: 'GPL-3.0-or-later',
   version: '0.12.4',
   default_options: [
     'b_ndebug=if-release',
