@@ -16,6 +16,8 @@ i18n = import('i18n')
 data_dir = join_paths(meson.project_source_root(), 'data')
 po_dir = join_paths(meson.project_source_root(), 'po')
 
+buildtype = get_option('buildtype')
+
 prefix = get_option('prefix')
 datadir = join_paths(prefix, get_option('datadir'))
 icondir = join_paths(datadir, 'icons', 'hicolor')
@@ -89,7 +91,7 @@ conf.set_quoted('PACKAGE_DATA_DIR', pkgdatadir)
 conf.set_quoted('PACKAGE_LOCALE_DIR', localedir)
 conf.set_quoted('MIN_GPGME_VERSION', min_gpgme_version)
 conf.set_quoted('GETTEXT_PACKAGE', meson.project_name())
-if get_option('buildtype').contains('debug')
+if buildtype.contains('debug')
   conf.set('ENABLE_DEBUG', 1)
 endif
 if have_spell_check
@@ -126,6 +128,12 @@ global_c_args = [
   f'-DGTK_SOURCE_VERSION_MIN_REQUIRED=GTK_SOURCE_VERSION_@gtksourceview_major@_@gtksourceview_minor@',
   f'-DGTK_SOURCE_VERSION_MAX_ALLOWED=GTK_SOURCE_VERSION_@gtksourceview_major@_@gtksourceview_minor@',
 ]
+
+if buildtype != 'plain'
+  global_c_args += [
+    '-Wswitch-enum',
+  ]
+endif
 
 add_project_arguments(
   global_c_args,
