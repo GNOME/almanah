@@ -37,7 +37,7 @@ struct _ECellRendererColor {
 	GtkCellRenderer parent;
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (
     ECellRendererColor,
     e_cell_renderer_color,
     GTK_TYPE_CELL_RENDERER)

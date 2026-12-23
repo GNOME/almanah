@@ -48,7 +48,7 @@ static gboolean almanah_tag_entry_focus_out_event (GtkWidget *self, GdkEventFocu
 static gboolean almanah_tag_entry_focus_in_event (GtkWidget *self, GdkEventFocus *event);
 static gboolean almanah_tag_entry_match_selected (GtkEntryCompletion *widget, GtkTreeModel *model, GtkTreeIter *iter, AlmanahTagEntry *self);
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahTagEntry, almanah_tag_entry, GTK_TYPE_ENTRY)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahTagEntry, almanah_tag_entry, GTK_TYPE_ENTRY)
 
 static void
 almanah_tag_entry_class_init (AlmanahTagEntryClass *klass)

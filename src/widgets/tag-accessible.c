@@ -38,7 +38,7 @@ static const gchar *almanah_tag_accessible_atk_action_get_keybinding (AtkAction 
 static gboolean almanah_tag_accessible_atk_action_set_description (AtkAction *action, gint i, const gchar *desc);
 static const gchar *almanah_tag_accessible_atk_action_get_localized_name (AtkAction *action, gint i);
 
-G_DEFINE_TYPE_WITH_CODE (AlmanahTagAccessible, almanah_tag_accessible, GTK_TYPE_WIDGET_ACCESSIBLE, G_IMPLEMENT_INTERFACE (ATK_TYPE_ACTION, almanah_tag_accessible_atk_action_iface_init))
+G_DEFINE_FINAL_TYPE_WITH_CODE (AlmanahTagAccessible, almanah_tag_accessible, GTK_TYPE_WIDGET_ACCESSIBLE, G_IMPLEMENT_INTERFACE (ATK_TYPE_ACTION, almanah_tag_accessible_atk_action_iface_init))
 
 static void
 almanah_tag_accessible_class_init (AlmanahTagAccessibleClass *klass)

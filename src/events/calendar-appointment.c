@@ -38,7 +38,7 @@ struct _AlmanahCalendarAppointmentEvent {
 	AlmanahEvent parent;
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahCalendarAppointmentEvent, almanah_calendar_appointment_event, ALMANAH_TYPE_EVENT)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahCalendarAppointmentEvent, almanah_calendar_appointment_event, ALMANAH_TYPE_EVENT)
 
 static void
 almanah_calendar_appointment_event_class_init (AlmanahCalendarAppointmentEventClass *klass)

@@ -47,7 +47,7 @@ static GParamSpec *props[PROP_URI + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahUriEntryDialog, almanah_uri_entry_dialog, GTK_TYPE_DIALOG)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahUriEntryDialog, almanah_uri_entry_dialog, GTK_TYPE_DIALOG)
 
 static void
 almanah_uri_entry_dialog_class_init (AlmanahUriEntryDialogClass *klass)

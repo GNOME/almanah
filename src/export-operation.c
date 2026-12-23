@@ -73,7 +73,7 @@ static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahExportOperation, almanah_export_operation, G_TYPE_OBJECT)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahExportOperation, almanah_export_operation, G_TYPE_OBJECT)
 
 static void
 almanah_export_operation_class_init (AlmanahExportOperationClass *klass)

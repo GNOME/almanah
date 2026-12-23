@@ -59,7 +59,7 @@ static guint event_manager_signals[LAST_SIGNAL] = {
 	0,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahEventManager, almanah_event_manager, G_TYPE_OBJECT)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahEventManager, almanah_event_manager, G_TYPE_OBJECT)
 
 static void
 almanah_event_manager_class_init (AlmanahEventManagerClass *klass)

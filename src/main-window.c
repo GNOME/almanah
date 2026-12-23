@@ -131,7 +131,7 @@ struct _AlmanahMainWindow {
 	GtkApplicationWindow parent;
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahMainWindow, almanah_main_window, GTK_TYPE_APPLICATION_WINDOW)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahMainWindow, almanah_main_window, GTK_TYPE_APPLICATION_WINDOW)
 
 static GActionEntry win_entries[] = {
 	{ "cut", mw_cut_activate_cb },

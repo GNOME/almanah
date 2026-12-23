@@ -75,7 +75,7 @@ static GParamSpec *props[PROP_LAST_EDITED_YEAR + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahEntry, almanah_entry, G_TYPE_OBJECT)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahEntry, almanah_entry, G_TYPE_OBJECT)
 
 static void
 almanah_entry_class_init (AlmanahEntryClass *klass)

@@ -89,7 +89,7 @@ static GActionEntry app_entries[] = {
 	{ "quit", action_quit_cb, NULL, NULL, NULL },
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahApplication, almanah_application, GTK_TYPE_APPLICATION)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahApplication, almanah_application, GTK_TYPE_APPLICATION)
 
 static void
 almanah_application_class_init (AlmanahApplicationClass *klass)

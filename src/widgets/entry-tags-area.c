@@ -60,7 +60,7 @@ static void tag_entry_activate_cb (GtkEntry *entry, AlmanahEntryTagsArea *self);
 static void entry_tags_area_remove_foreach_cb (GtkWidget *flow_box_child, AlmanahEntryTagsArea *self);
 static void tag_remove (AlmanahTag *tag_widget, AlmanahEntryTagsArea *self);
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahEntryTagsArea, almanah_entry_tags_area, GTK_TYPE_FLOW_BOX)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahEntryTagsArea, almanah_entry_tags_area, GTK_TYPE_FLOW_BOX)
 
 static void
 almanah_entry_tags_area_class_init (AlmanahEntryTagsAreaClass *klass)

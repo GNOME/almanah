@@ -45,7 +45,7 @@ static GParamSpec *props[PROP_DATE + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE (AlmanahDateEntryDialog, almanah_date_entry_dialog, GTK_TYPE_DIALOG)
+G_DEFINE_FINAL_TYPE (AlmanahDateEntryDialog, almanah_date_entry_dialog, GTK_TYPE_DIALOG)
 
 static void
 almanah_date_entry_dialog_class_init (AlmanahDateEntryDialogClass *klass)

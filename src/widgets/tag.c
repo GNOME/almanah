@@ -84,7 +84,7 @@ static gboolean almanah_tag_button_release_event (GtkWidget *widget, GdkEventBut
 static gboolean almanah_tag_draw (GtkWidget *widget, cairo_t *cr, gpointer data);
 static gboolean almanah_tag_query_tooltip (GtkWidget *widget, gint x, gint y, gboolean keyboard_mode, GtkTooltip *tooltip);
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahTag, almanah_tag, GTK_TYPE_DRAWING_AREA)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahTag, almanah_tag, GTK_TYPE_DRAWING_AREA)
 
 static void
 almanah_tag_class_init (AlmanahTagClass *klass)

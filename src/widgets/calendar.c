@@ -51,7 +51,7 @@ static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahCalendar, almanah_calendar, GTK_TYPE_CALENDAR)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahCalendar, almanah_calendar, GTK_TYPE_CALENDAR)
 
 static void
 almanah_calendar_class_init (AlmanahCalendarClass *klass)

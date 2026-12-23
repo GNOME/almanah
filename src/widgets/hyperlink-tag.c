@@ -42,7 +42,7 @@ static GParamSpec *props[PROP_URI + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahHyperlinkTag, almanah_hyperlink_tag, GTK_TYPE_TEXT_TAG)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahHyperlinkTag, almanah_hyperlink_tag, GTK_TYPE_TEXT_TAG)
 
 static void
 almanah_hyperlink_tag_class_init (AlmanahHyperlinkTagClass *klass)

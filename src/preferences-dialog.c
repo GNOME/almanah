@@ -51,7 +51,7 @@ static GParamSpec *props[PROP_SETTINGS + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE (AlmanahPreferencesDialog, almanah_preferences_dialog, GTK_TYPE_DIALOG)
+G_DEFINE_FINAL_TYPE (AlmanahPreferencesDialog, almanah_preferences_dialog, GTK_TYPE_DIALOG)
 
 static void
 almanah_preferences_dialog_class_init (AlmanahPreferencesDialogClass *klass)

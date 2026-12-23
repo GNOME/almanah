@@ -59,7 +59,7 @@ static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
 	NULL,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahImportExportDialog, almanah_import_export_dialog, GTK_TYPE_DIALOG)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahImportExportDialog, almanah_import_export_dialog, GTK_TYPE_DIALOG)
 
 static void get_property (GObject *object, guint property_id, GValue *value, GParamSpec *pspec);
 static void set_property (GObject *object, guint property_id, const GValue *value, GParamSpec *pspec);
@@ -426,7 +426,7 @@ struct _AlmanahImportResultsDialog {
 	AlmanahImportResultsDialogPrivate *priv;
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahImportResultsDialog, almanah_import_results_dialog, GTK_TYPE_DIALOG)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahImportResultsDialog, almanah_import_results_dialog, GTK_TYPE_DIALOG)
 
 static void
 almanah_import_results_dialog_class_init (AlmanahImportResultsDialogClass *klass)

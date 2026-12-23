@@ -39,7 +39,7 @@ struct _AlmanahCalendarEventFactory {
 	AlmanahCalendarEventFactoryPrivate *priv;
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahCalendarEventFactory, almanah_calendar_event_factory, ALMANAH_TYPE_EVENT_FACTORY)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahCalendarEventFactory, almanah_calendar_event_factory, ALMANAH_TYPE_EVENT_FACTORY)
 
 static void
 almanah_calendar_event_factory_class_init (AlmanahCalendarEventFactoryClass *klass)

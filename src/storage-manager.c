@@ -68,7 +68,7 @@ static guint storage_manager_signals[LAST_SIGNAL] = {
 	0,
 };
 
-G_DEFINE_TYPE_WITH_PRIVATE (AlmanahStorageManager, almanah_storage_manager, G_TYPE_OBJECT)
+G_DEFINE_FINAL_TYPE_WITH_PRIVATE (AlmanahStorageManager, almanah_storage_manager, G_TYPE_OBJECT)
 
 GQuark
 almanah_storage_manager_error_quark (void)

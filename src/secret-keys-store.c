@@ -37,7 +37,7 @@ struct _AlmanahSecretKeysStore {
 	guint scheduled_keys_update;
 };
 
-G_DEFINE_TYPE (AlmanahSecretKeysStore, almanah_secret_keys_store, GTK_TYPE_LIST_STORE)
+G_DEFINE_FINAL_TYPE (AlmanahSecretKeysStore, almanah_secret_keys_store, GTK_TYPE_LIST_STORE)
 
 static void
 almanah_secret_keys_store_dispose (GObject *gobject)

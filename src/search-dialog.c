@@ -52,7 +52,7 @@ struct _AlmanahSearchDialog {
 	GtkButton *sd_view_button;
 };
 
-G_DEFINE_TYPE (AlmanahSearchDialog, almanah_search_dialog, GTK_TYPE_DIALOG)
+G_DEFINE_FINAL_TYPE (AlmanahSearchDialog, almanah_search_dialog, GTK_TYPE_DIALOG)
 
 static void
 almanah_search_dialog_class_init (AlmanahSearchDialogClass *klass)
