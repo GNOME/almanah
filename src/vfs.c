@@ -412,13 +412,9 @@ cipher_operation_free (CipherOperation *operation)
 		gpgme_release (operation->context);
 	}
 
-	if (operation->npm_closure != NULL) {
-		g_free (operation->npm_closure);
-	}
+	g_free (operation->npm_closure);
 
-	if (operation->gpgme_cbs != NULL) {
-		g_free (operation->gpgme_cbs);
-	}
+	g_free (operation->gpgme_cbs);
 
 	g_free (operation);
 }
@@ -762,13 +758,9 @@ almanah_vfs_io_close (sqlite3_file *pFile)
 		maybe_secure_memory_free (self->plain.buffer);
 	}
 
-	if (self->plain_filename) {
-		g_free (self->plain_filename);
-	}
+	g_free (self->plain_filename);
 
-	if (self->encrypted_filename) {
-		g_free (self->encrypted_filename);
-	}
+	g_free (self->encrypted_filename);
 
 	return rc;
 }

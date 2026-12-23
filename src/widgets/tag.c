@@ -177,9 +177,7 @@ almanah_tag_set_property (GObject *object, guint property_id, const GValue *valu
 
 	switch ((AlmanahTagProps) property_id) {
 		case PROP_TAG:
-			if (priv->tag) {
-				g_free (priv->tag);
-			}
+			g_free (priv->tag);
 			priv->tag = g_strdup (g_value_get_string (value));
 			if (PANGO_IS_LAYOUT (priv->layout)) {
 				pango_layout_set_text (priv->layout, priv->tag, -1);
