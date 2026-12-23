@@ -27,7 +27,7 @@ schemadir = join_paths(datadir, 'glib-2.0', 'schemas')
 
 # Dependencies
 glib_major = 2
-glib_minor = 76
+glib_minor = 78
 glib = dependency('glib-2.0', version: f'>= @glib_major@.@glib_minor@')
 
 gtk_major = 3

@@ -195,7 +195,7 @@ cancel_keys_update (AlmanahSecretKeysStore *store)
 }
 
 /* Stolen from libcryptui’s scheduled_refresh */
-static gboolean
+static void
 scheduled_keys_update (gpointer data)
 {
 	AlmanahSecretKeysStore *store = ALMANAH_SECRET_KEYS_STORE (data);
@@ -203,9 +203,6 @@ scheduled_keys_update (gpointer data)
 	g_debug ("scheduled keys update event ocurring now");
 	cancel_keys_update (store);
 	update_key_list (store);
-
-	/* don't run again */
-	return FALSE;
 }
 
 /* Stolen from libcryptui */
@@ -222,7 +219,7 @@ monitor_gpg_homedir (GFileMonitor *handle, GFile *file, GFile *other_file, GFile
 		if (g_str_has_suffix (name, SEAHORSE_EXT_GPG)) {
 			if (store->scheduled_keys_update == 0) {
 				g_debug ("scheduling keys update event due to file changes");
-				store->scheduled_keys_update = g_timeout_add (500, scheduled_keys_update, store);
+				store->scheduled_keys_update = g_timeout_add_once (500, scheduled_keys_update, store);
 			}
 		}
 	}

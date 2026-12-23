@@ -290,7 +290,7 @@ debug_dump_ecal_list (GSList *ecal_list)
 static void
 calendar_sources_load_esources (CalendarSourceData *source_data);
 
-static gboolean
+static void
 backend_restart (gpointer data)
 {
 	CalendarSourceData *source_data = data;
@@ -298,8 +298,6 @@ backend_restart (gpointer data)
 	calendar_sources_load_esources (source_data);
 
 	source_data->timeout_id = 0;
-
-	return FALSE;
 }
 
 static void
@@ -320,8 +318,7 @@ backend_died_cb (ECalClient *client, CalendarSourceData *source_data)
 		source_data->timeout_id = 0;
 	}
 
-	source_data->timeout_id = g_timeout_add_seconds (2, backend_restart,
-	                                                 source_data);
+	source_data->timeout_id = g_timeout_add_seconds_once (2, backend_restart, source_data);
 }
 
 static void

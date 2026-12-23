@@ -387,12 +387,10 @@ storage_manager_disconnected_cb (__attribute__ ((unused)) AlmanahStorageManager 
 	g_application_release (G_APPLICATION (self));
 }
 
-static gboolean
+static void
 storage_disconnect_idle_cb (AlmanahStorageManager *storage_manager)
 {
 	almanah_storage_manager_disconnect (storage_manager, NULL);
-
-	return FALSE;
 }
 
 static void
@@ -409,7 +407,7 @@ window_removed (GtkApplication *application, GtkWindow *window)
 		g_application_hold (G_APPLICATION (application));
 
 		g_signal_connect (priv->storage_manager, "disconnected", (GCallback) storage_manager_disconnected_cb, application);
-		g_idle_add ((GSourceFunc) storage_disconnect_idle_cb, priv->storage_manager);
+		g_idle_add_once ((GSourceOnceFunc) storage_disconnect_idle_cb, priv->storage_manager);
 	}
 
 	GTK_APPLICATION_CLASS (almanah_application_parent_class)->window_removed (application, window);
