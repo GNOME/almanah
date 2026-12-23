@@ -102,8 +102,7 @@ almanah_event_manager_dispose (GObject *object)
 		for (i = 0; priv->factories[i] != NULL; i++) {
 			g_object_unref (priv->factories[i]);
 		}
-		g_free (priv->factories);
-		priv->factories = NULL;
+		g_clear_pointer (&priv->factories, g_free);
 	}
 
 	/* Chain up to the parent class */

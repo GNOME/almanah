@@ -715,23 +715,17 @@ calendar_appointment_finalize (CalendarAppointment *appointment)
 {
 	g_clear_slist (&appointment->occurrences, g_free);
 
-	g_free (appointment->uid);
-	appointment->uid = NULL;
+	g_clear_pointer (&appointment->uid, g_free);
 
-	g_free (appointment->rid);
-	appointment->rid = NULL;
+	g_clear_pointer (&appointment->rid, g_free);
 
-	g_free (appointment->source_uid);
-	appointment->source_uid = NULL;
+	g_clear_pointer (&appointment->source_uid, g_free);
 
-	g_free (appointment->summary);
-	appointment->summary = NULL;
+	g_clear_pointer (&appointment->summary, g_free);
 
-	g_free (appointment->description);
-	appointment->description = NULL;
+	g_clear_pointer (&appointment->description, g_free);
 
-	g_free (appointment->color_string);
-	appointment->color_string = NULL;
+	g_clear_pointer (&appointment->color_string, g_free);
 
 	appointment->start_time = 0;
 	appointment->is_all_day = FALSE;
@@ -855,17 +849,13 @@ calendar_task_copy (CalendarTask *task,
 static void
 calendar_task_finalize (CalendarTask *task)
 {
-	g_free (task->uid);
-	task->uid = NULL;
+	g_clear_pointer (&task->uid, g_free);
 
-	g_free (task->summary);
-	task->summary = NULL;
+	g_clear_pointer (&task->summary, g_free);
 
-	g_free (task->description);
-	task->description = NULL;
+	g_clear_pointer (&task->description, g_free);
 
-	g_free (task->color_string);
-	task->color_string = NULL;
+	g_clear_pointer (&task->color_string, g_free);
 
 	task->percent_complete = 0;
 }
@@ -1317,10 +1307,7 @@ calendar_client_query_finalize (CalendarClientQuery *query)
 {
 	g_clear_object (&query->view);
 
-	if (query->events) {
-		g_hash_table_destroy (query->events);
-		query->events = NULL;
-	}
+	g_clear_pointer (&query->events, g_hash_table_destroy);
 }
 
 static void

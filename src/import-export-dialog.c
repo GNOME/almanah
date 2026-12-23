@@ -241,8 +241,7 @@ import_cb (AlmanahImportOperation *operation, GAsyncResult *async_result, gpoint
 		gtk_widget_show (GTK_WIDGET (results_dialog));
 	}
 
-	g_object_unref (priv->cancellable);
-	priv->cancellable = NULL;
+	g_clear_object (&priv->cancellable);
 
 	gtk_widget_destroy (GTK_WIDGET (self));
 }
@@ -295,8 +294,7 @@ export_cb (AlmanahExportOperation *operation, GAsyncResult *async_result, Almana
 
 	AlmanahImportExportDialogPrivate *priv = almanah_import_export_dialog_get_instance_private (self);
 
-	g_object_unref (priv->cancellable);
-	priv->cancellable = NULL;
+	g_clear_object (&priv->cancellable);
 
 	gtk_widget_destroy (GTK_WIDGET (self));
 }

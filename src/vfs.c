@@ -1358,6 +1358,5 @@ almanah_vfs_finish (void)
 		sqlite3_vfs_unregister (almanah_vfs_singleton);
 	}
 
-	g_free (almanah_vfs_singleton);
-	almanah_vfs_singleton = NULL;
+	g_clear_pointer (&almanah_vfs_singleton, g_free);
 }

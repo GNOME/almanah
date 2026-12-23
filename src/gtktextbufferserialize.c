@@ -836,8 +836,7 @@ end_element_handler (GMarkupParseContext *context,
 					                        prio->tag);
 				}
 
-				g_object_unref (prio->tag);
-				prio->tag = NULL;
+				g_clear_object (&prio->tag);
 
 				list = list->next;
 			}

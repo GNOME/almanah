@@ -640,8 +640,7 @@ almanah_storage_manager_search_entries (AlmanahStorageManager *self, const gchar
 			iter->statement = NULL;
 			g_object_unref (((SearchData *) iter->user_data)->text_buffer);
 			g_free (((SearchData *) iter->user_data)->search_string);
-			g_free (iter->user_data);
-			iter->user_data = NULL;
+			g_clear_pointer (&iter->user_data, g_free);
 			iter->finished = TRUE;
 
 			return NULL;

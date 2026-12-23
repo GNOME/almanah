@@ -243,8 +243,7 @@ almanah_test_vfs_encrypted (struct AlmanahTestVfsFixture *fixture, __attribute__
 	g_assert_cmpint (rc, ==, SQLITE_OK);
 
 	/* Close the DB */
-	sqlite3_close (fixture->db);
-	fixture->db = NULL;
+	g_clear_pointer (&fixture->db, sqlite3_close);
 
 	/* Ensure the encrypted file */
 	enc_file = g_build_filename (fixture->tmp_dir, ALMANAH_TEST_VFS_DATABASE_ENCRYPTED, NULL);
@@ -274,10 +273,8 @@ almanah_test_vfs_encrypted (struct AlmanahTestVfsFixture *fixture, __attribute__
 	entry_content = sqlite3_column_text (fixture->statement, 0);
 	g_assert_cmpstr ((gchar *) entry_content, ==, "Just a test");
 
-	sqlite3_finalize (fixture->statement);
-	fixture->statement = NULL;
-	sqlite3_close (fixture->db);
-	fixture->db = NULL;
+	g_clear_pointer (&fixture->statement, sqlite3_finalize);
+	g_clear_pointer (&fixture->db, sqlite3_close);
 }
 
 static void
@@ -291,8 +288,7 @@ almanah_test_vfs_plain_open (struct AlmanahTestVfsFixture *fixture, __attribute_
 	}
 	g_assert_cmpint (rc, ==, SQLITE_OK);
 
-	sqlite3_close (fixture->db);
-	fixture->db = NULL;
+	g_clear_pointer (&fixture->db, sqlite3_close);
 }
 
 static void
@@ -322,8 +318,7 @@ almanah_test_vfs_plain_data (struct AlmanahTestVfsFixture *fixture, __attribute_
 	}
 	g_assert_cmpint (rc, ==, SQLITE_OK);
 
-	sqlite3_close (fixture->db);
-	fixture->db = NULL;
+	g_clear_pointer (&fixture->db, sqlite3_close);
 
 	rc = sqlite3_open_v2 (fixture->db_file, &fixture->db, SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE, "almanah");
 	if (rc != SQLITE_OK) {
@@ -346,10 +341,8 @@ almanah_test_vfs_plain_data (struct AlmanahTestVfsFixture *fixture, __attribute_
 	entry_content = sqlite3_column_text (fixture->statement, 0);
 	g_assert_cmpstr ((gchar *) entry_content, ==, "Just a test");
 
-	sqlite3_finalize (fixture->statement);
-	fixture->statement = NULL;
-	sqlite3_close (fixture->db);
-	fixture->db = NULL;
+	g_clear_pointer (&fixture->statement, sqlite3_finalize);
+	g_clear_pointer (&fixture->db, sqlite3_close);
 }
 
 int

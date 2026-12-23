@@ -151,8 +151,7 @@ clear_saved_primary_selection (ESourceSelector *selector)
 {
 	ESourceSelectorPrivate *priv = e_source_selector_get_instance_private (selector);
 
-	gtk_tree_row_reference_free (priv->saved_primary_selection);
-	priv->saved_primary_selection = NULL;
+	g_clear_pointer (&priv->saved_primary_selection, gtk_tree_row_reference_free);
 }
 
 static void
@@ -770,8 +769,7 @@ source_selector_dispose (GObject *object)
 		    priv->registry,
 		    G_SIGNAL_MATCH_DATA,
 		    0, 0, NULL, NULL, object);
-		g_object_unref (priv->registry);
-		priv->registry = NULL;
+		g_clear_object (&priv->registry);
 	}
 
 	g_hash_table_remove_all (priv->source_index);

@@ -193,10 +193,7 @@ almanah_main_window_dispose (GObject *object)
 {
 	AlmanahMainWindowPrivate *priv = almanah_main_window_get_instance_private (ALMANAH_MAIN_WINDOW (object));
 
-	if (priv->save_entry_timeout_id != 0) {
-		g_source_remove (priv->save_entry_timeout_id);
-		priv->save_entry_timeout_id = 0;
-	}
+	g_clear_handle_id (&priv->save_entry_timeout_id, g_source_remove);
 
 	set_current_entry (ALMANAH_MAIN_WINDOW (object), NULL);
 
@@ -205,13 +202,9 @@ almanah_main_window_dispose (GObject *object)
 
 #ifdef ENABLE_SPELL_CHECKING
 	if (priv->settings != NULL) {
-		if (priv->spell_checking_enabled_changed_id != 0) {
-			g_signal_handler_disconnect (priv->settings, priv->spell_checking_enabled_changed_id);
-			priv->spell_checking_enabled_changed_id = 0;
-		}
+		g_clear_signal_handler (&priv->spell_checking_enabled_changed_id, priv->settings);
 
-		g_object_unref (priv->settings);
-		priv->settings = NULL;
+		g_clear_object (&priv->settings);
 	}
 #endif /* ENABLE_SPELL_CHECKING */
 

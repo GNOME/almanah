@@ -157,8 +157,7 @@ calendar_sources_finalize_source_data (CalendarSources *sources,
 			                                      source_data);
 			g_object_unref (l->data);
 		}
-		g_slist_free (source_data->clients);
-		source_data->clients = NULL;
+		g_clear_slist (&source_data->clients, NULL);
 
 		if (source_data->esource_selector) {
 			g_signal_handlers_disconnect_by_func (source_data->esource_selector,
@@ -168,10 +167,7 @@ calendar_sources_finalize_source_data (CalendarSources *sources,
 		}
 		source_data->esource_selector = NULL;
 
-		if (source_data->timeout_id != 0) {
-			g_source_remove (source_data->timeout_id);
-			source_data->timeout_id = 0;
-		}
+		g_clear_handle_id (&source_data->timeout_id, g_source_remove);
 
 		source_data->loaded = FALSE;
 	}
@@ -307,16 +303,12 @@ backend_died_cb (ECalClient *client, CalendarSourceData *source_data)
 
 	source_data->clients = g_slist_remove (source_data->clients, client);
 	if (g_slist_length (source_data->clients) < 1) {
-		g_slist_free (source_data->clients);
-		source_data->clients = NULL;
+		g_clear_slist (&source_data->clients, NULL);
 	}
 	source = e_client_get_source (E_CLIENT (client));
 	g_warning ("The calendar backend for '%s/%s' has crashed.", e_source_get_uid (source), e_source_get_display_name (source));
 
-	if (source_data->timeout_id != 0) {
-		g_source_remove (source_data->timeout_id);
-		source_data->timeout_id = 0;
-	}
+	g_clear_handle_id (&source_data->timeout_id, g_source_remove);
 
 	source_data->timeout_id = g_timeout_add_seconds_once (2, backend_restart, source_data);
 }

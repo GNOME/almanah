@@ -195,8 +195,7 @@ sd_search_ready_cb (AlmanahStorageManager *storage_manager, GAsyncResult *res, A
 	g_object_remove_weak_pointer (G_OBJECT (search_dialog), (gpointer *) search_dialog_weak_pointer);
 	g_free (search_dialog_weak_pointer);
 
-	g_object_unref (search_dialog->sd_cancellable);
-	search_dialog->sd_cancellable = NULL;
+	g_clear_object (&search_dialog->sd_cancellable);
 }
 
 G_MODULE_EXPORT void

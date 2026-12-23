@@ -190,8 +190,7 @@ cancel_keys_update (AlmanahSecretKeysStore *store)
 	}
 
 	g_debug ("cancelling scheduled keys update event");
-	g_source_remove (store->scheduled_keys_update);
-	store->scheduled_keys_update = 0;
+	g_clear_handle_id (&store->scheduled_keys_update, g_source_remove);
 }
 
 /* Stolen from libcryptui’s scheduled_refresh */
