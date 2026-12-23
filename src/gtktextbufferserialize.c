@@ -789,7 +789,7 @@ start_element_handler (GMarkupParseContext *context,
 			                         attribute_names, attribute_values,
 			                         info, error);
 			break;
-		default:
+		case STATE_ATTR:
 			g_assert_not_reached ();
 			break;
 	}
@@ -898,8 +898,7 @@ end_element_handler (GMarkupParseContext *context,
 			pop_state (info);
 			g_assert (peek_state (info) == STATE_START);
 			break;
-		default:
-			g_assert_not_reached ();
+		case STATE_START:
 			break;
 	}
 }
@@ -942,9 +941,6 @@ text_handler (GMarkupParseContext *context,
 	}
 
 	switch (peek_state (info)) {
-		case STATE_START:
-			g_assert_not_reached (); /* gmarkup shouldn't do this */
-			break;
 		case STATE_TEXT:
 		case STATE_APPLY_TAG:
 			if (text_len == 0) {
@@ -957,8 +953,12 @@ text_handler (GMarkupParseContext *context,
 
 			info->spans = g_list_prepend (info->spans, span);
 			break;
-		default:
-			g_assert_not_reached ();
+		case STATE_TEXT_VIEW_MARKUP:
+		case STATE_TAGS:
+		case STATE_TAG:
+		case STATE_ATTR:
+		case STATE_START:
+			g_assert_not_reached (); /* gmarkup shouldn't do this */
 			break;
 	}
 }
