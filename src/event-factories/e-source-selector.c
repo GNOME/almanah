@@ -1404,7 +1404,7 @@ e_source_selector_init (ESourceSelector *selector)
 	g_signal_connect_object (
 	    selection, "changed",
 	    G_CALLBACK (selection_changed_callback),
-	    G_OBJECT (selector), 0);
+	    G_OBJECT (selector), G_CONNECT_DEFAULT);
 
 	gtk_tree_view_set_headers_visible (tree_view, FALSE);
 }
