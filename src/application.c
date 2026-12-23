@@ -178,10 +178,6 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 		case PROP_DEBUG:
 			g_value_set_boolean (value, priv->debug);
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -193,10 +189,6 @@ set_property (GObject *object, guint property_id, const GValue *value, GParamSpe
 	switch ((AlmanahApplicationProps) property_id) {
 		case PROP_DEBUG:
 			priv->debug = g_value_get_boolean (value);
-			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

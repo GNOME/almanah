@@ -151,9 +151,6 @@ almanah_calendar_button_get_property (GObject *object, guint property_id, GValue
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
-		default:
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -165,9 +162,6 @@ almanah_calendar_button_set_property (GObject *object, guint property_id, const 
 	switch ((AlmanahCalendarButtonProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			almanah_calendar_button_set_storage_manager (self, g_value_get_object (value));
-			break;
-		default:
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

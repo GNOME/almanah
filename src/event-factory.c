@@ -72,10 +72,6 @@ almanah_event_factory_get_property (GObject *object, guint property_id, GValue *
 		case PROP_TYPE_ID:
 			g_value_set_enum (value, klass->type_id);
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 

@@ -85,10 +85,6 @@ almanah_uri_entry_dialog_get_property (GObject *object, guint property_id, GValu
 		case PROP_URI:
 			g_value_set_string (value, priv->uri);
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -100,10 +96,6 @@ almanah_uri_entry_dialog_set_property (GObject *object, guint property_id, const
 	switch ((AlmanahUriEntryDialogProps) property_id) {
 		case PROP_URI:
 			almanah_uri_entry_dialog_set_uri (self, g_value_get_string (value));
-			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

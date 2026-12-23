@@ -186,10 +186,6 @@ almanah_storage_manager_get_property (GObject *object, guint property_id, GValue
 		case PROP_SETTINGS:
 			g_value_set_object (value, priv->settings);
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -207,10 +203,6 @@ almanah_storage_manager_set_property (GObject *object, guint property_id, const 
 			break;
 		case PROP_SETTINGS:
 			g_set_object (&priv->settings, g_value_get_object (value));
-			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

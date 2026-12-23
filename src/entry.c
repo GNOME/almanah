@@ -167,10 +167,6 @@ almanah_entry_get_property (GObject *object, guint property_id, GValue *value, G
 		case PROP_LAST_EDITED_YEAR:
 			g_value_set_uint (value, g_date_get_year (&(priv->last_edited)));
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -201,10 +197,6 @@ almanah_entry_set_property (GObject *object, guint property_id, const GValue *va
 			break;
 		case PROP_LAST_EDITED_YEAR:
 			g_date_set_year (&(priv->last_edited), g_value_get_uint (value));
-			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

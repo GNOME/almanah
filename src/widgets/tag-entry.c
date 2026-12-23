@@ -105,9 +105,6 @@ almanah_tag_entry_get_property (GObject *object, guint property_id, GValue *valu
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
-		default:
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -122,9 +119,6 @@ almanah_tag_entry_set_property (GObject *object, guint property_id, const GValue
 			priv->storage_manager = ALMANAH_STORAGE_MANAGER (g_value_get_object (value));
 			g_object_ref (priv->storage_manager);
 			almanah_tag_entry_update_tags (ALMANAH_TAG_ENTRY (object));
-			break;
-		default:
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

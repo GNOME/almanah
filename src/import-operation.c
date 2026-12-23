@@ -113,10 +113,6 @@ get_property (GObject *object, guint property_id, GValue *value, GParamSpec *psp
 		case PROP_STORAGE_MANAGER:
 			g_value_set_object (value, priv->storage_manager);
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -129,10 +125,6 @@ set_property (GObject *object, guint property_id, const GValue *value, GParamSpe
 	switch ((AlmanahImportOperationProps) property_id) {
 		case PROP_STORAGE_MANAGER:
 			priv->storage_manager = g_value_dup_object (value);
-			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

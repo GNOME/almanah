@@ -355,9 +355,6 @@ calendar_client_set_property (GObject *object,
 			                              priv->month,
 			                              g_value_get_uint (value));
 			break;
-		default:
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, prop_id, pspec);
-			break;
 	}
 }
 
@@ -379,9 +376,6 @@ calendar_client_get_property (GObject *object,
 			break;
 		case PROP_YEAR:
 			g_value_set_uint (value, priv->year);
-			break;
-		default:
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, prop_id, pspec);
 			break;
 	}
 }

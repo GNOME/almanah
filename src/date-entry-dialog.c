@@ -84,10 +84,6 @@ almanah_date_entry_dialog_get_property (GObject *object, guint property_id, GVal
 		case PROP_DATE:
 			g_value_set_boxed (value, &(self->date));
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
@@ -99,10 +95,6 @@ almanah_date_entry_dialog_set_property (GObject *object, guint property_id, cons
 	switch ((AlmanahDateEntryDialogProps) property_id) {
 		case PROP_DATE:
 			almanah_date_entry_dialog_set_date (self, g_value_get_boxed (value));
-			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
 			break;
 	}
 }

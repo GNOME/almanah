@@ -75,10 +75,6 @@ almanah_event_get_property (GObject *object, guint property_id, GValue *value, G
 		case PROP_ICON_NAME:
 			g_value_set_string (value, klass->icon_name);
 			break;
-		default:
-			/* We don't have any other property... */
-			G_OBJECT_WARN_INVALID_PROPERTY_ID (object, property_id, pspec);
-			break;
 	}
 }
 
