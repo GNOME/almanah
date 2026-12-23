@@ -23,7 +23,6 @@
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
 #include <locale.h>
-#include <stdlib.h>
 
 #include "application.h"
 #include "event-manager.h"

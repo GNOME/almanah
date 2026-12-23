@@ -21,12 +21,9 @@
  * parts that deal with the format errors
  */
 
-#include "config.h"
-
 #include <errno.h>
 #include <glib/gi18n.h>
 #include <stdio.h>
-#include <stdlib.h>
 #include <string.h>
 
 #include "gtktextbufferserialize.h"
