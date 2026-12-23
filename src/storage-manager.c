@@ -691,7 +691,7 @@ search_entry_async_progress_cb (ProgressCallbackData *data)
 {
 	data->callback (data->storage_manager, data->entry, data->user_data);
 
-	return FALSE;
+	return G_SOURCE_REMOVE;
 }
 
 static void

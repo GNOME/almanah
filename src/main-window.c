@@ -688,7 +688,7 @@ static gboolean
 save_entry_timeout_cb (AlmanahMainWindow *self)
 {
 	almanah_main_window_save_current_entry (self, FALSE, NULL);
-	return TRUE;
+	return G_SOURCE_CONTINUE;
 }
 
 void
