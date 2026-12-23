@@ -1,0 +1,27 @@
+min_glib_version = "2.78"
+
+[rules.g_error_leak]
+# TODO: Handle later.
+level = "ignore"
+
+[rules.g_param_spec_null_nick_blurb]
+# Blurbs serve as a documentation.
+level = "ignore"
+
+[rules.g_source_id_not_stored]
+# TODO: Handle later.
+level = "ignore"
+
+[rules.include_order]
+# We want single system header group \u2013 POSIX \u00d7 sys \u00d7 libraries is blurry.
+# Also the lint mangles defines necessary by some headers.
+level = "ignore"
+
+[rules.type_style]
+style = "c"
+# TODO: Too many changes.
+level = "ignore"
+
+[rules.use_auto_cleanup]
+# TODO: Some false positives.
+level = "ignore"
