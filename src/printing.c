@@ -273,7 +273,7 @@ print_entry (GtkPrintOperation *operation, GtkPrintContext *context, AlmanahPrin
 
 		/* Translators: This is a strftime()-format string for the date displayed above each printed entry. */
 		g_date_strftime (title, sizeof (title), _ ("%A, %e %B %Y"), almanah_operation->current_date);
-		g_autofree gchar *markup = g_strdup_printf ("<b>%s</b>", title);
+		g_autofree gchar *markup = g_strconcat ("<b>", title, "</b>", NULL);
 		pango_layout_set_markup (title_layout, markup, -1);
 
 		title_y = almanah_operation->y;
@@ -285,7 +285,7 @@ print_entry (GtkPrintOperation *operation, GtkPrintContext *context, AlmanahPrin
 			important_layout = gtk_print_context_create_pango_layout (context);
 			pango_layout_set_width (title_layout, (gtk_print_context_get_width (context) - 2 * PAGE_MARGIN) * PANGO_SCALE);
 
-			g_autofree gchar *markup = g_strdup_printf ("<i>%s</i>", _ ("This entry is marked as important."));
+			g_autofree gchar *markup = g_strconcat ("<i>", _ ("This entry is marked as important."), "</i>", NULL);
 			pango_layout_set_markup (important_layout, markup, -1);
 
 			/* If the important paragraph is displayed, it's displayed IMPORTANT_MARGIN_TOP pixels below the bottom of the title
@@ -305,7 +305,7 @@ print_entry (GtkPrintOperation *operation, GtkPrintContext *context, AlmanahPrin
 	pango_layout_set_ellipsize (entry_layout, PANGO_ELLIPSIZE_NONE);
 
 	if (entry == NULL || almanah_entry_is_empty (entry)) {
-		g_autofree gchar *entry_text = g_strdup_printf ("<i>%s</i>", _ ("No entry for this date."));
+		g_autofree gchar *entry_text = g_strconcat ("<i>", _ ("No entry for this date."), "</i>", NULL);
 		pango_layout_set_markup (entry_layout, entry_text, -1);
 	} else {
 		GtkTextIter start, end;

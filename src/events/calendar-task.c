@@ -116,7 +116,7 @@ almanah_calendar_task_event_view (AlmanahEvent *event, GtkWindow *parent_window)
 	gboolean retval;
 	g_autoptr (GError) error = NULL;
 
-	command_line = g_strdup_printf ("evolution task:%s", priv->uid);
+	command_line = g_strconcat ("evolution task:", priv->uid, NULL);
 
 	g_debug ("Executing \"%s\".", command_line);
 

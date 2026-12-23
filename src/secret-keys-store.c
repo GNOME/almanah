@@ -121,7 +121,7 @@ update_key_list (AlmanahSecretKeysStore *store)
 	while (!gpgme_op_keylist_next (store->gpgme_context, &key)) {
 		if (key->uids && key->subkeys) {
 			// Based on libcryptui’s seahorse_pgp_key_calc_id
-			g_autofree gchar *id = g_strdup_printf ("openpgp:%s", key->subkeys->keyid);
+			g_autofree gchar *id = g_strconcat ("openpgp:", key->subkeys->keyid, NULL);
 			g_autofree gchar *label = pgp_uid_calc_label (key->uids->name,
 			                                              key->uids->email,
 			                                              key->uids->comment);

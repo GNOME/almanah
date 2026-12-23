@@ -552,7 +552,7 @@ back_up_file (const gchar *filename)
 
 	/* Make a backup of the encrypted database file */
 	original_file = g_file_new_for_path (filename);
-	backup_filename = g_strdup_printf ("%s~", filename);
+	backup_filename = g_strconcat (filename, "~", NULL);
 	backup_file = g_file_new_for_path (backup_filename);
 
 	if (g_file_copy (original_file, backup_file, G_FILE_COPY_OVERWRITE, NULL, NULL, NULL, &error) == FALSE) {
@@ -1040,7 +1040,7 @@ almanah_vfs_open (sqlite3_vfs *pVfs,
 	self->decrypted = FALSE;
 
 	if (flags & SQLITE_OPEN_MAIN_DB) {
-		encrypted_filename = g_strdup_printf ("%s%s", plain_filename, ENCRYPTED_SUFFIX);
+		encrypted_filename = g_strconcat (plain_filename, ENCRYPTED_SUFFIX, NULL);
 
 		if (g_chmod (encrypted_filename, 0600) != 0 && errno != ENOENT) {
 			return SQLITE_IOERR;
