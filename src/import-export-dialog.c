@@ -52,8 +52,12 @@ struct _AlmanahImportExportDialog {
 };
 
 typedef enum {
-	PROP_STORAGE_MANAGER = 1,
+	PROP_STORAGE_MANAGER = 1
 } AlmanahImportExportDialogProps;
+
+static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
+	NULL,
+};
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahImportExportDialog, almanah_import_export_dialog, GTK_TYPE_DIALOG)
 
@@ -71,12 +75,15 @@ almanah_import_export_dialog_class_init (AlmanahImportExportDialogClass *klass)
 	gobject_class->set_property = set_property;
 	gobject_class->dispose = almanah_import_export_dialog_dispose;
 
-	g_object_class_install_property (gobject_class, PROP_STORAGE_MANAGER,
-	                                 g_param_spec_object ("storage-manager",
-	                                                      "Storage manager", "The local storage manager: source for export operations and "
-	                                                                         "destination for import operations.",
-	                                                      ALMANAH_TYPE_STORAGE_MANAGER,
-	                                                      G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_STORAGE_MANAGER] = g_param_spec_object (
+	    "storage-manager",
+	    "Storage manager",
+	    "The local storage manager: source for export operations and "
+	    "destination for import operations.",
+	    ALMANAH_TYPE_STORAGE_MANAGER,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	gtk_widget_class_set_template_from_resource (widget_class, "/org/gnome/Almanah/ui/import-export-dialog.ui");
 

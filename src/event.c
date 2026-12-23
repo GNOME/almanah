@@ -29,6 +29,10 @@ typedef enum {
 	PROP_ICON_NAME
 } AlmanahEventProps;
 
+static GParamSpec *props[PROP_ICON_NAME + 1] = {
+	NULL,
+};
+
 G_DEFINE_ABSTRACT_TYPE (AlmanahEvent, almanah_event, G_TYPE_OBJECT)
 
 static void
@@ -38,21 +42,28 @@ almanah_event_class_init (AlmanahEventClass *klass)
 
 	gobject_class->get_property = almanah_event_get_property;
 
-	g_object_class_install_property (gobject_class, PROP_NAME,
-	                                 g_param_spec_string ("name",
-	                                                      "Name", "The human-readable name for this event type.",
-	                                                      NULL,
-	                                                      G_PARAM_READABLE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_DESCRIPTION,
-	                                 g_param_spec_string ("description",
-	                                                      "Description", "The human-readable description for this event type.",
-	                                                      NULL,
-	                                                      G_PARAM_READABLE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_ICON_NAME,
-	                                 g_param_spec_string ("icon-name",
-	                                                      "Icon Name", "The icon name for this event type.",
-	                                                      NULL,
-	                                                      G_PARAM_READABLE | G_PARAM_STATIC_STRINGS));
+	props[PROP_NAME] = g_param_spec_string (
+	    "name",
+	    "Name",
+	    "The human-readable name for this event type.",
+	    NULL,
+	    G_PARAM_READABLE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_DESCRIPTION] = g_param_spec_string (
+	    "description",
+	    "Description",
+	    "The human-readable description for this event type.",
+	    NULL,
+	    G_PARAM_READABLE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_ICON_NAME] = g_param_spec_string (
+	    "icon-name",
+	    "Icon Name",
+	    "The icon name for this event type.",
+	    NULL,
+	    G_PARAM_READABLE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

@@ -41,6 +41,10 @@ typedef enum {
 	PROP_STORAGE_MANAGER = 1
 } AlmanahCalendarButtonProps;
 
+static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
+	NULL,
+};
+
 static guint calendar_button_signals[LAST_SIGNAL] = { 0 };
 
 typedef struct {
@@ -81,11 +85,14 @@ almanah_calendar_button_class_init (AlmanahCalendarButtonClass *klass)
 
 	toggle_button_class->toggled = almanah_calendar_button_toggled;
 
-	g_object_class_install_property (gobject_class, PROP_STORAGE_MANAGER,
-	                                 g_param_spec_object ("storage-manager",
-	                                                      "Storage manager", "The storage manager whose entries should be listed.",
-	                                                      ALMANAH_TYPE_STORAGE_MANAGER,
-	                                                      G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_STORAGE_MANAGER] = g_param_spec_object (
+	    "storage-manager",
+	    "Storage manager",
+	    "The storage manager whose entries should be listed.",
+	    ALMANAH_TYPE_STORAGE_MANAGER,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	/**
 	 * AlmanahCalendarButton::day-selected:

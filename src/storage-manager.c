@@ -50,6 +50,10 @@ typedef enum {
 	PROP_SETTINGS
 } AlmanahStorageManagerProps;
 
+static GParamSpec *props[PROP_SETTINGS + 1] = {
+	NULL,
+};
+
 enum {
 	SIGNAL_DISCONNECTED,
 	SIGNAL_ENTRY_ADDED,
@@ -81,17 +85,21 @@ almanah_storage_manager_class_init (AlmanahStorageManagerClass *klass)
 	gobject_class->get_property = almanah_storage_manager_get_property;
 	gobject_class->finalize = almanah_storage_manager_finalize;
 
-	g_object_class_install_property (gobject_class, PROP_FILENAME,
-	                                 g_param_spec_string ("filename",
-	                                                      "Database filename", "The path and filename for the unencrypted SQLite database.",
-	                                                      NULL,
-	                                                      G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_FILENAME] = g_param_spec_string (
+	    "filename",
+	    "Database filename",
+	    "The path and filename for the unencrypted SQLite database.",
+	    NULL,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
-	g_object_class_install_property (gobject_class, PROP_SETTINGS,
-	                                 g_param_spec_object ("settings",
-	                                                      "The application settings object", "The application settings object to retrieve encryption key.",
-	                                                      G_TYPE_SETTINGS,
-	                                                      G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE));
+	props[PROP_SETTINGS] = g_param_spec_object (
+	    "settings",
+	    "The application settings object",
+	    "The application settings object to retrieve encryption key.",
+	    G_TYPE_SETTINGS,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	storage_manager_signals[SIGNAL_DISCONNECTED] = g_signal_new ("disconnected",
 	                                                             G_TYPE_FROM_CLASS (klass),

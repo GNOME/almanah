@@ -66,8 +66,12 @@ struct _AlmanahExportOperation {
 };
 
 typedef enum {
-	PROP_STORAGE_MANAGER = 1,
+	PROP_STORAGE_MANAGER = 1
 } AlmanahExportOperationProps;
+
+static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
+	NULL,
+};
 
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahExportOperation, almanah_export_operation, G_TYPE_OBJECT)
 
@@ -80,11 +84,14 @@ almanah_export_operation_class_init (AlmanahExportOperationClass *klass)
 	gobject_class->set_property = set_property;
 	gobject_class->dispose = almanah_export_operation_dispose;
 
-	g_object_class_install_property (gobject_class, PROP_STORAGE_MANAGER,
-	                                 g_param_spec_object ("storage-manager",
-	                                                      "Storage manager", "The source storage manager for the export operation.",
-	                                                      ALMANAH_TYPE_STORAGE_MANAGER,
-	                                                      G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_STORAGE_MANAGER] = g_param_spec_object (
+	    "storage-manager",
+	    "Storage manager",
+	    "The source storage manager for the export operation.",
+	    ALMANAH_TYPE_STORAGE_MANAGER,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

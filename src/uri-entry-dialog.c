@@ -43,6 +43,10 @@ typedef enum {
 	PROP_URI = 1
 } AlmanahUriEntryDialogProps;
 
+static GParamSpec *props[PROP_URI + 1] = {
+	NULL,
+};
+
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahUriEntryDialog, almanah_uri_entry_dialog, GTK_TYPE_DIALOG)
 
 static void
@@ -54,11 +58,14 @@ almanah_uri_entry_dialog_class_init (AlmanahUriEntryDialogClass *klass)
 	gobject_class->set_property = almanah_uri_entry_dialog_set_property;
 	gobject_class->get_property = almanah_uri_entry_dialog_get_property;
 
-	g_object_class_install_property (gobject_class, PROP_URI,
-	                                 g_param_spec_string ("uri",
-	                                                      "URI", "The current URI entered in the dialog.",
-	                                                      NULL,
-	                                                      G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_URI] = g_param_spec_string (
+	    "uri",
+	    "URI",
+	    "The current URI entered in the dialog.",
+	    NULL,
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	gtk_widget_class_set_template_from_resource (widget_class, "/org/gnome/Almanah/ui/uri-entry-dialog.ui");
 

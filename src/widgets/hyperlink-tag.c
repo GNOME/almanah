@@ -38,6 +38,10 @@ typedef enum {
 	PROP_URI = 1
 } AlmanahHyperlinkTagProps;
 
+static GParamSpec *props[PROP_URI + 1] = {
+	NULL,
+};
+
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahHyperlinkTag, almanah_hyperlink_tag, GTK_TYPE_TEXT_TAG)
 
 static void
@@ -50,11 +54,14 @@ almanah_hyperlink_tag_class_init (AlmanahHyperlinkTagClass *klass)
 	gobject_class->set_property = set_property;
 	gobject_class->finalize = finalize;
 
-	g_object_class_install_property (gobject_class, PROP_URI,
-	                                 g_param_spec_string ("uri",
-	                                                      "URI", "The URI which this hyperlink points to.",
-	                                                      NULL,
-	                                                      G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_URI] = g_param_spec_string (
+	    "uri",
+	    "URI",
+	    "The URI which this hyperlink points to.",
+	    NULL,
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

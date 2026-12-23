@@ -47,6 +47,10 @@ typedef enum {
 	PROP_STORAGE_MANAGER = 1,
 } AlmanahCalendarProps;
 
+static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
+	NULL,
+};
+
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahCalendar, almanah_calendar, GTK_TYPE_CALENDAR)
 
 static void
@@ -62,11 +66,14 @@ almanah_calendar_class_init (AlmanahCalendarClass *klass)
 
 	calendar_class->month_changed = almanah_calendar_month_changed;
 
-	g_object_class_install_property (gobject_class, PROP_STORAGE_MANAGER,
-	                                 g_param_spec_object ("storage-manager",
-	                                                      "Storage manager", "The storage manager whose entries should be listed.",
-	                                                      ALMANAH_TYPE_STORAGE_MANAGER,
-	                                                      G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_STORAGE_MANAGER] = g_param_spec_object (
+	    "storage-manager",
+	    "Storage manager",
+	    "The storage manager whose entries should be listed.",
+	    ALMANAH_TYPE_STORAGE_MANAGER,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

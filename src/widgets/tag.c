@@ -36,6 +36,10 @@ typedef enum {
 	PROP_TAG = 1
 } AlmanahTagProps;
 
+static GParamSpec *props[PROP_TAG + 1] = {
+	NULL,
+};
+
 typedef struct {
 	gchar *tag;
 	PangoLayout *layout;
@@ -99,10 +103,13 @@ almanah_tag_class_init (AlmanahTagClass *klass)
 	widget_class->button_press_event = almanah_tag_button_press_event;
 	widget_class->query_tooltip = almanah_tag_query_tooltip;
 
-	g_object_class_install_property (gobject_class, PROP_TAG,
-	                                 g_param_spec_string ("tag",
-	                                                      "Tag", "The tag name.",
-	                                                      NULL, G_PARAM_READWRITE));
+	props[PROP_TAG] = g_param_spec_string (
+	    "tag",
+	    "Tag",
+	    "The tag name.",
+	    NULL, G_PARAM_READWRITE);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	tag_signals[SIGNAL_REMOVE] = g_signal_new ("remove",
 	                                           G_TYPE_FROM_CLASS (klass),

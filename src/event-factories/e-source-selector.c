@@ -55,6 +55,10 @@ typedef enum {
 	PROP_SHOW_TOGGLES
 } ESourceSelectorProps;
 
+static GParamSpec *props[PROP_SHOW_TOGGLES + 1] = {
+	NULL,
+};
+
 enum {
 	SELECTION_CHANGED,
 	PRIMARY_SELECTION_CHANGED,
@@ -1221,62 +1225,49 @@ e_source_selector_class_init (ESourceSelectorClass *class)
 	class->get_source_selected = source_selector_get_source_selected;
 	class->set_source_selected = source_selector_set_source_selected;
 
-	g_object_class_install_property (
-	    object_class,
-	    PROP_EXTENSION_NAME,
-	    g_param_spec_string (
-		"extension-name",
-		NULL,
-		NULL,
-		NULL,
-		G_PARAM_READWRITE |
-		    G_PARAM_CONSTRUCT_ONLY |
-		    G_PARAM_STATIC_STRINGS));
+	props[PROP_EXTENSION_NAME] = g_param_spec_string (
+	    "extension-name",
+	    NULL,
+	    NULL,
+	    NULL,
+	    G_PARAM_READWRITE |
+		G_PARAM_CONSTRUCT_ONLY |
+		G_PARAM_STATIC_STRINGS);
 
-	g_object_class_install_property (
-	    object_class,
-	    PROP_PRIMARY_SELECTION,
-	    g_param_spec_object (
-		"primary-selection",
-		NULL,
-		NULL,
-		E_TYPE_SOURCE,
-		G_PARAM_READWRITE |
-		    G_PARAM_STATIC_STRINGS));
+	props[PROP_PRIMARY_SELECTION] = g_param_spec_object (
+	    "primary-selection",
+	    NULL,
+	    NULL,
+	    E_TYPE_SOURCE,
+	    G_PARAM_READWRITE |
+		G_PARAM_STATIC_STRINGS);
 
-	g_object_class_install_property (
-	    object_class,
-	    PROP_REGISTRY,
-	    g_param_spec_object (
-		"registry",
-		NULL,
-		NULL,
-		E_TYPE_SOURCE_REGISTRY,
-		G_PARAM_READWRITE |
-		    G_PARAM_CONSTRUCT_ONLY |
-		    G_PARAM_STATIC_STRINGS));
+	props[PROP_REGISTRY] = g_param_spec_object (
+	    "registry",
+	    NULL,
+	    NULL,
+	    E_TYPE_SOURCE_REGISTRY,
+	    G_PARAM_READWRITE |
+		G_PARAM_CONSTRUCT_ONLY |
+		G_PARAM_STATIC_STRINGS);
 
-	g_object_class_install_property (
-	    object_class,
-	    PROP_SHOW_COLORS,
-	    g_param_spec_boolean (
-		"show-colors",
-		NULL,
-		NULL,
-		TRUE,
-		G_PARAM_READWRITE |
-		    G_PARAM_STATIC_STRINGS));
+	props[PROP_SHOW_COLORS] = g_param_spec_boolean (
+	    "show-colors",
+	    NULL,
+	    NULL,
+	    TRUE,
+	    G_PARAM_READWRITE |
+		G_PARAM_STATIC_STRINGS);
 
-	g_object_class_install_property (
-	    object_class,
-	    PROP_SHOW_TOGGLES,
-	    g_param_spec_boolean (
-		"show-toggles",
-		NULL,
-		NULL,
-		TRUE,
-		G_PARAM_READWRITE |
-		    G_PARAM_STATIC_STRINGS));
+	props[PROP_SHOW_TOGGLES] = g_param_spec_boolean (
+	    "show-toggles",
+	    NULL,
+	    NULL,
+	    TRUE,
+	    G_PARAM_READWRITE |
+		G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (object_class, G_N_ELEMENTS (props), props);
 
 	signals[SELECTION_CHANGED] = g_signal_new (
 	    "selection-changed",

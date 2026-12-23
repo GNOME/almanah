@@ -30,6 +30,10 @@ typedef enum {
 	PROP_BACK_WIDGET
 } AlmanahEntryTagsAreaProps;
 
+static GParamSpec *props[PROP_BACK_WIDGET + 1] = {
+	NULL,
+};
+
 typedef struct {
 	AlmanahEntry *entry;
 	AlmanahStorageManager *storage_manager;
@@ -70,23 +74,28 @@ almanah_entry_tags_area_class_init (AlmanahEntryTagsAreaClass *klass)
 
 	widget_class->show = almanah_entry_tags_area_show;
 
-	g_object_class_install_property (gobject_class, PROP_ENTRY,
-	                                 g_param_spec_object ("entry",
-	                                                      "Entry", "The entry from which show the tag list",
-	                                                      ALMANAH_TYPE_ENTRY,
-	                                                      G_PARAM_READWRITE));
+	props[PROP_ENTRY] = g_param_spec_object (
+	    "entry",
+	    "Entry",
+	    "The entry from which show the tag list",
+	    ALMANAH_TYPE_ENTRY,
+	    G_PARAM_READWRITE);
 
-	g_object_class_install_property (gobject_class, PROP_STORAGE_MANAGER,
-	                                 g_param_spec_object ("storage-manager",
-	                                                      "Storage manager", "The storage manager whose entries should be listed.",
-	                                                      ALMANAH_TYPE_STORAGE_MANAGER,
-	                                                      G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_STORAGE_MANAGER] = g_param_spec_object (
+	    "storage-manager",
+	    "Storage manager",
+	    "The storage manager whose entries should be listed.",
+	    ALMANAH_TYPE_STORAGE_MANAGER,
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
 
-	g_object_class_install_property (gobject_class, PROP_BACK_WIDGET,
-	                                 g_param_spec_object ("back-widget",
-	                                                      "Back Widget", "The widget to grab the focus after a tag was added to an entry.",
-	                                                      GTK_TYPE_WIDGET,
-	                                                      G_PARAM_READWRITE));
+	props[PROP_BACK_WIDGET] = g_param_spec_object (
+	    "back-widget",
+	    "Back Widget",
+	    "The widget to grab the focus after a tag was added to an entry.",
+	    GTK_TYPE_WIDGET,
+	    G_PARAM_READWRITE);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

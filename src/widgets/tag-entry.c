@@ -26,6 +26,10 @@ typedef enum {
 	PROP_STORAGE_MANAGER = 1
 } AlmanahTagEntryProps;
 
+static GParamSpec *props[PROP_STORAGE_MANAGER + 1] = {
+	NULL,
+};
+
 typedef struct {
 	GtkListStore *tags_store;
 	AlmanahStorageManager *storage_manager;
@@ -60,11 +64,14 @@ almanah_tag_entry_class_init (AlmanahTagEntryClass *klass)
 	gtkwidget_class->focus_in_event = almanah_tag_entry_focus_in_event;
 	gtkwidget_class->get_preferred_width = almanah_tag_entry_get_preferred_width;
 
-	g_object_class_install_property (gobject_class, PROP_STORAGE_MANAGER,
-	                                 g_param_spec_object ("storage-manager",
-	                                                      "Storage manager", "The storage manager whose entries should be listed.",
-	                                                      ALMANAH_TYPE_STORAGE_MANAGER,
-	                                                      G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_STORAGE_MANAGER] = g_param_spec_object (
+	    "storage-manager",
+	    "Storage manager",
+	    "The storage manager whose entries should be listed.",
+	    ALMANAH_TYPE_STORAGE_MANAGER,
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

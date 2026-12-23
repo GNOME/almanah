@@ -25,6 +25,10 @@ typedef enum {
 	PROP_COLOR = 1
 } ECellRendererColorProps;
 
+static GParamSpec *props[PROP_COLOR + 1] = {
+	NULL,
+};
+
 typedef struct {
 	GdkRGBA *color;
 } ECellRendererColorPrivate;
@@ -206,15 +210,14 @@ e_cell_renderer_color_class_init (ECellRendererColorClass *class)
 	cell_class->get_size = cell_renderer_color_get_size;
 	cell_class->render = cell_renderer_color_render;
 
-	g_object_class_install_property (
-	    object_class,
-	    PROP_COLOR,
-	    g_param_spec_boxed (
-		"color",
-		"Color Info",
-		"The color to render",
-		GDK_TYPE_RGBA,
-		G_PARAM_READWRITE));
+	props[PROP_COLOR] = g_param_spec_boxed (
+	    "color",
+	    "Color Info",
+	    "The color to render",
+	    GDK_TYPE_RGBA,
+	    G_PARAM_READWRITE);
+
+	g_object_class_install_properties (object_class, G_N_ELEMENTS (props), props);
 }
 
 static void

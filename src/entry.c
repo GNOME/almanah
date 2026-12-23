@@ -71,6 +71,10 @@ typedef enum {
 	PROP_LAST_EDITED_YEAR
 } AlmanahEntryProps;
 
+static GParamSpec *props[PROP_LAST_EDITED_YEAR + 1] = {
+	NULL,
+};
+
 G_DEFINE_TYPE_WITH_PRIVATE (AlmanahEntry, almanah_entry, G_TYPE_OBJECT)
 
 static void
@@ -82,40 +86,55 @@ almanah_entry_class_init (AlmanahEntryClass *klass)
 	gobject_class->get_property = almanah_entry_get_property;
 	gobject_class->finalize = almanah_entry_finalize;
 
-	g_object_class_install_property (gobject_class, PROP_DAY,
-	                                 g_param_spec_uint ("day",
-	                                                    "Day", "The day for which this is the entry.",
-	                                                    1, 31, 1,
-	                                                    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_MONTH,
-	                                 g_param_spec_uint ("month",
-	                                                    "Month", "The month for which this is the entry.",
-	                                                    1, 12, 1,
-	                                                    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_YEAR,
-	                                 g_param_spec_uint ("year",
-	                                                    "Year", "The year for which this is the entry.",
-	                                                    1, (1 << 16) - 1, 1,
-	                                                    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_IS_IMPORTANT,
-	                                 g_param_spec_boolean ("is-important",
-	                                                       "Important?", "Whether the entry is particularly important to the user.",
-	                                                       FALSE, G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_LAST_EDITED_DAY,
-	                                 g_param_spec_uint ("last-edited-day",
-	                                                    "Last Edited Day", "The day when this entry was last edited.",
-	                                                    1, 31, 1,
-	                                                    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_LAST_EDITED_MONTH,
-	                                 g_param_spec_uint ("last-edited-month",
-	                                                    "Last Edited Month", "The month when this entry was last edited.",
-	                                                    1, 12, 1,
-	                                                    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
-	g_object_class_install_property (gobject_class, PROP_LAST_EDITED_YEAR,
-	                                 g_param_spec_uint ("last-edited-year",
-	                                                    "Last Edited Year", "The year when this entry was last edited.",
-	                                                    1, (1 << 16) - 1, 1,
-	                                                    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_DAY] = g_param_spec_uint (
+	    "day",
+	    "Day",
+	    "The day for which this is the entry.",
+	    1, 31, 1,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_MONTH] = g_param_spec_uint (
+	    "month",
+	    "Month",
+	    "The month for which this is the entry.",
+	    1, 12, 1,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_YEAR] = g_param_spec_uint (
+	    "year",
+	    "Year",
+	    "The year for which this is the entry.",
+	    1, (1 << 16) - 1, 1,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_IS_IMPORTANT] = g_param_spec_boolean (
+	    "is-important",
+	    "Important?",
+	    "Whether the entry is particularly important to the user.",
+	    FALSE, G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_LAST_EDITED_DAY] = g_param_spec_uint (
+	    "last-edited-day",
+	    "Last Edited Day",
+	    "The day when this entry was last edited.",
+	    1, 31, 1,
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_LAST_EDITED_MONTH] = g_param_spec_uint (
+	    "last-edited-month",
+	    "Last Edited Month",
+	    "The month when this entry was last edited.",
+	    1, 12, 1,
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	props[PROP_LAST_EDITED_YEAR] = g_param_spec_uint (
+	    "last-edited-year",
+	    "Last Edited Year",
+	    "The year when this entry was last edited.",
+	    1, (1 << 16) - 1, 1,
+	    G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

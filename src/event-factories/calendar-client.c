@@ -132,6 +132,10 @@ typedef enum {
 	PROP_YEAR
 } CalendarClientProps;
 
+static GParamSpec *props[PROP_YEAR + 1] = {
+	NULL,
+};
+
 enum {
 	APPOINTMENTS_CHANGED,
 	TASKS_CHANGED,
@@ -154,29 +158,28 @@ calendar_client_class_init (CalendarClientClass *klass)
 	gobject_class->set_property = calendar_client_set_property;
 	gobject_class->get_property = calendar_client_get_property;
 
-	g_object_class_install_property (gobject_class,
-	                                 PROP_DAY,
-	                                 g_param_spec_uint ("day",
-	                                                    "Day",
-	                                                    "The currently monitored day between 1 and 31 (0 denotes unset)",
-	                                                    0, G_MAXUINT, 0,
-	                                                    G_PARAM_READWRITE));
+	props[PROP_DAY] = g_param_spec_uint (
+	    "day",
+	    "Day",
+	    "The currently monitored day between 1 and 31 (0 denotes unset)",
+	    0, G_MAXUINT, 0,
+	    G_PARAM_READWRITE);
 
-	g_object_class_install_property (gobject_class,
-	                                 PROP_MONTH,
-	                                 g_param_spec_uint ("month",
-	                                                    "Month",
-	                                                    "The currently monitored month between 0 and 11",
-	                                                    0, G_MAXUINT, 0,
-	                                                    G_PARAM_READWRITE));
+	props[PROP_MONTH] = g_param_spec_uint (
+	    "month",
+	    "Month",
+	    "The currently monitored month between 0 and 11",
+	    0, G_MAXUINT, 0,
+	    G_PARAM_READWRITE);
 
-	g_object_class_install_property (gobject_class,
-	                                 PROP_YEAR,
-	                                 g_param_spec_uint ("year",
-	                                                    "Year",
-	                                                    "The currently monitored year",
-	                                                    0, G_MAXUINT, 0,
-	                                                    G_PARAM_READWRITE));
+	props[PROP_YEAR] = g_param_spec_uint (
+	    "year",
+	    "Year",
+	    "The currently monitored year",
+	    0, G_MAXUINT, 0,
+	    G_PARAM_READWRITE);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	signals[APPOINTMENTS_CHANGED] =
 	    g_signal_new ("appointments-changed",

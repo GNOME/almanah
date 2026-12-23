@@ -26,6 +26,10 @@ typedef enum {
 	PROP_TYPE_ID = 1
 } AlmanahEventFactoryProps;
 
+static GParamSpec *props[PROP_TYPE_ID + 1] = {
+	NULL,
+};
+
 enum {
 	SIGNAL_EVENTS_UPDATED,
 	LAST_SIGNAL
@@ -44,11 +48,15 @@ almanah_event_factory_class_init (AlmanahEventFactoryClass *klass)
 
 	gobject_class->get_property = almanah_event_factory_get_property;
 
-	g_object_class_install_property (gobject_class, PROP_TYPE_ID,
-	                                 g_param_spec_enum ("type-id",
-	                                                    "Type ID", "The type ID of this event factory.",
-	                                                    ALMANAH_TYPE_EVENT_FACTORY_TYPE, ALMANAH_EVENT_FACTORY_UNKNOWN,
-	                                                    G_PARAM_READABLE | G_PARAM_STATIC_STRINGS));
+	props[PROP_TYPE_ID] = g_param_spec_enum (
+	    "type-id",
+	    "Type ID",
+	    "The type ID of this event factory.",
+	    ALMANAH_TYPE_EVENT_FACTORY_TYPE,
+	    ALMANAH_EVENT_FACTORY_UNKNOWN,
+	    G_PARAM_READABLE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	event_factory_signals[SIGNAL_EVENTS_UPDATED] = g_signal_new ("events-updated",
 	                                                             G_TYPE_FROM_CLASS (klass),

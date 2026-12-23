@@ -76,6 +76,10 @@ typedef enum {
 	PROP_DEBUG = 1
 } AlmanahApplicationProps;
 
+static GParamSpec *props[PROP_DEBUG + 1] = {
+	NULL,
+};
+
 static GActionEntry app_entries[] = {
 	{ "search", action_search_cb, NULL, NULL, NULL },
 	{ "preferences", action_preferences_cb, NULL, NULL, NULL },
@@ -105,11 +109,14 @@ almanah_application_class_init (AlmanahApplicationClass *klass)
 
 	gtkapplication_class->window_removed = window_removed;
 
-	g_object_class_install_property (gobject_class, PROP_DEBUG,
-	                                 g_param_spec_boolean ("debug",
-	                                                       "Debugging Mode", "Whether debugging mode is active.",
-	                                                       FALSE,
-	                                                       G_PARAM_READABLE | G_PARAM_STATIC_STRINGS));
+	props[PROP_DEBUG] = g_param_spec_boolean (
+	    "debug",
+	    "Debugging Mode",
+	    "Whether debugging mode is active.",
+	    FALSE,
+	    G_PARAM_READABLE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 }
 
 static void

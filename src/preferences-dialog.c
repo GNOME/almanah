@@ -44,8 +44,12 @@ struct _AlmanahPreferencesDialog {
 };
 
 typedef enum {
-	PROP_SETTINGS = 1,
+	PROP_SETTINGS = 1
 } AlmanahPreferencesDialogProps;
+
+static GParamSpec *props[PROP_SETTINGS + 1] = {
+	NULL,
+};
 
 G_DEFINE_TYPE (AlmanahPreferencesDialog, almanah_preferences_dialog, GTK_TYPE_DIALOG)
 
@@ -59,11 +63,14 @@ almanah_preferences_dialog_class_init (AlmanahPreferencesDialogClass *klass)
 	gobject_class->set_property = set_property;
 	gobject_class->dispose = almanah_preferences_dialog_dispose;
 
-	g_object_class_install_property (gobject_class, PROP_SETTINGS,
-	                                 g_param_spec_object ("settings",
-	                                                      "Settings", "Settings instance to modify.",
-	                                                      G_TYPE_SETTINGS,
-	                                                      G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS));
+	props[PROP_SETTINGS] = g_param_spec_object (
+	    "settings",
+	    "Settings",
+	    "Settings instance to modify.",
+	    G_TYPE_SETTINGS,
+	    G_PARAM_CONSTRUCT_ONLY | G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS);
+
+	g_object_class_install_properties (gobject_class, G_N_ELEMENTS (props), props);
 
 	gtk_widget_class_set_template_from_resource (widget_class, "/org/gnome/Almanah/ui/preferences-dialog.ui");
 
