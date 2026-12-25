@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: almanah master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/almanah/issues/\n"
 "POT-Creation-Date: 2026-12-22 23:32+0000\n"
-"PO-Revision-Date: 2026-12-23 09:15+0100\n"
+"PO-Revision-Date: 2026-12-25 21:49+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -282,7 +282,7 @@ msgid "Anonymous tag found and tags can not be created."
 msgstr "Najdena je anonimna značka in značk ni možno ustvarjati."
 
 #: src/gtktextbufferserialize.c:488
-#, fuzzy, c-format
+#, c-format
 msgid "Tag \"%s\" does not exist in buffer and tags can not be created."
 msgstr "Značka »%s« ne obstaja v medpomnilniku in značk ni možno ustvariti."
 
@@ -324,10 +324,10 @@ msgid "Tag \"%s\" has invalid priority \"%s\""
 msgstr "Značka »%s« ima neveljavno prioriteto »%s«"
 
 #: src/gtktextbufferserialize.c:732
-#, fuzzy, c-format
+#, c-format
 msgid "Outermost element in text must be <text_view_markup> not <%s>"
 msgstr ""
-"Najbolj zunanji element v besedilu mora biti <text_view_markup>, ne <%s>"
+"Najbolj zunanji element v besedilu mora biti <text_view_markup> in ne <%s>"
 
 #: src/gtktextbufferserialize.c:740 src/gtktextbufferserialize.c:754
 #, c-format
@@ -335,21 +335,18 @@ msgid "A <%s> element has already been specified"
 msgstr "Element <%s> je že določen"
 
 #: src/gtktextbufferserialize.c:758
-#, fuzzy
 msgid "A <text> element can't occur before a <tags> element"
-msgstr "Element <text> se lahko pojavi pred elementom <tags>"
+msgstr "Element <text> se ne sme pojaviti pred elementom <tags>"
 
 #: src/gtktextbufferserialize.c:1148
-#, fuzzy
 msgid "Serialized data is malformed"
-msgstr "Serializirani podatki niso pravilno oblikovani"
+msgstr "Serializirani podatki so nepravilno oblikovani"
 
 #: src/gtktextbufferserialize.c:1227
-#, fuzzy
 msgid ""
 "Serialized data is malformed. First section isn't GTKTEXTBUFFERCONTENTS-0001"
 msgstr ""
-"Serializirani podatki niso pravilno oblikovani. Prvi odsek ni "
+"Serializirani podatki so nepravilno oblikovani. Prvi razdelek ni "
 "GTKTEXTBUFFERCONTENTS-0001"
 
 #: src/import-export-dialog.c:173
