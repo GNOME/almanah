@@ -12,36 +12,41 @@
 # Ramon Brandão <rcbdesigner@gmail.com>, 2013.
 # Enrico Nicoletto <liverig@gmail.com>, 2013, 2015.
 # Rafael Fontenelle <rfontenelle@gmail.com>, 2012, 2013, 2015.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Almanah\n"
-"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?"
-"product=almanah&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2015-10-14 17:59+0000\n"
-"PO-Revision-Date: 2015-10-18 17:20-0200\n"
-"Last-Translator: Rafael Fontenelle <rffontenelle@gmail.com>\n"
-"Language-Team: Brazilian Portuguese <gnome-pt_br-list@gnome.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/almanah/issues/\n"
+"POT-Creation-Date: 2026-12-22 23:32+0000\n"
+"PO-Revision-Date: 2026-12-25 09:15-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
+"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 1.8.5\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
 
-#: ../data/almanah.appdata.xml.in.h:1
+#: data/org.gnome.Almanah.metainfo.xml.in:7 data/org.gnome.Almanah.desktop.in:2
+#: src/application.c:145 src/ui/main-window.ui:95
+msgid "Almanah Diary"
+msgstr "Diário Almanah"
+
+#: data/org.gnome.Almanah.metainfo.xml.in:8
 msgid "Keep a diary of your life"
 msgstr "Mantenha um diário da sua vida"
 
-#: ../data/almanah.appdata.xml.in.h:2
+#: data/org.gnome.Almanah.metainfo.xml.in:10
 msgid ""
 "Almanah Diary is an application to allow you to keep a diary of your life."
 msgstr ""
 "O diário Almanah é um aplicativo que lhe permite manter um diário da sua "
 "vida."
 
-#: ../data/almanah.appdata.xml.in.h:3
+#: data/org.gnome.Almanah.metainfo.xml.in:13
 msgid ""
 "You can encrypt the diary to preserve your privacy. It has editing "
 "abilities, including text formatting and printing and shows you a lists of "
@@ -53,94 +58,25 @@ msgstr ""
 "mostra a você uma lista de eventos que aconteceram (no seu computador) para "
 "cada dia (como tarefas e compromissos do Evolution)."
 
-#: ../data/almanah.desktop.in.h:1 ../src/application.c:133
-#: ../src/main-window.c:155
-msgid "Almanah Diary"
-msgstr "Diário Almanah"
-
-#: ../data/almanah.desktop.in.h:2
+#: data/org.gnome.Almanah.desktop.in:3
 msgid "Keep a personal diary"
 msgstr "Mantenha um diário pessoal"
 
 #. Translators: This is the default name of the PDF/PS/SVG file the diary is printed to if "Print to File" is chosen.
-#: ../data/almanah.desktop.in.h:3 ../src/application.c:272
+#: data/org.gnome.Almanah.desktop.in:4 src/application.c:292
 msgid "Diary"
 msgstr "Diário"
 
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: ../data/almanah.desktop.in.h:5
+#: data/org.gnome.Almanah.desktop.in:6
 msgid "diary;journal;"
 msgstr "diário;blog;"
 
-#: ../src/ui/almanah.ui.h:1
-msgid "Calendar"
-msgstr "Calendário"
-
-#: ../src/ui/almanah.ui.h:2
-msgid "Go to Today"
-msgstr "Ir para hoje"
-
-#: ../src/ui/almanah.ui.h:3
-msgid "Select Date…"
-msgstr "Selecionar data…"
-
-#: ../src/ui/almanah.ui.h:4
-msgid "Entry editing area"
-msgstr "Área de edição de entrada"
-
-#: ../src/ui/almanah.ui.h:5
-msgid "Past events"
-msgstr "Últimos eventos"
-
-#: ../src/ui/almanah.ui.h:6
-msgid "Past Event List"
-msgstr "Lista dos últimos eventos"
-
-#: ../src/ui/almanah.ui.h:7
-msgid "Search entry"
-msgstr "Pesquisar entrada"
-
-#: ../src/ui/almanah.ui.h:8 ../src/search-dialog.c:69
-msgid "Search"
-msgstr "Pesquisar"
-
-#: ../src/ui/almanah.ui.h:9
-msgid "Result List"
-msgstr "Lista de resultado"
-
-#: ../src/ui/almanah.ui.h:10
-msgid "View Entry"
-msgstr "Ver entrada"
-
-#: ../src/ui/almanah.ui.h:11
-msgid "e.g. \"14/03/2009\" or \"14th March 2009\"."
-msgstr "ex: \"14/03/2009\" ou \"14 de março de 2009\"."
-
-#: ../src/ui/almanah.ui.h:12
-msgid "e.g. “http://google.com/” or “file:///home/me/Photos/photo.jpg”."
-msgstr "ex: “http://google.com/” ou “file:///home/eu/Fotos/foto.jpg”."
-
-#: ../src/ui/almanah.ui.h:13
-msgid "Successful Entries"
-msgstr "Entradas com sucesso"
-
-#: ../src/ui/almanah.ui.h:14
-msgid "Merged Entries"
-msgstr "Entradas mescladas"
-
-#: ../src/ui/almanah.ui.h:15
-msgid "Failed Entries"
-msgstr "Entradas que falharam"
-
-#: ../src/ui/almanah.ui.h:16
-msgid "Import Results List"
-msgstr "Lista de resultado da importação"
-
-#: ../data/org.gnome.almanah.gschema.xml.in.h:1
+#: data/org.gnome.almanah.gschema.xml:6
 msgid "Database encryption key ID"
 msgstr "ID da chave de criptografia do banco de dados"
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:2
+#: data/org.gnome.almanah.gschema.xml:7
 msgid ""
 "The ID of the key to use to encrypt and decrypt the database, if Almanah has "
 "been built with encryption support. Leave blank to disable database "
@@ -150,50 +86,44 @@ msgstr ""
 "o Almanah tiver sido compilado com suporte a criptografia. Deixe em branco "
 "para desabilitar a criptografia do banco de dados."
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:3
+#: data/org.gnome.almanah.gschema.xml:11
 msgid "Spell checking language"
 msgstr "Verificação ortográfica para o idioma"
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:4
+#: data/org.gnome.almanah.gschema.xml:12
 msgid "The locale specifier of the language in which to check entry spellings."
 msgstr ""
 "O especificador de localização do idioma que verifica as ortografias de "
 "entrada."
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:5
+#: data/org.gnome.almanah.gschema.xml:16
 msgid "Spell checking enabled?"
 msgstr "A verificação ortográfica está habilitada?"
 
-#: ../data/org.gnome.almanah.gschema.xml.in.h:6
+#: data/org.gnome.almanah.gschema.xml:17
 msgid "Whether spell checking of entries is enabled."
 msgstr "Se a verificação ortográfica de entradas está habilitada."
 
-#: ../src/application.c:255
-msgid "Error opening database"
-msgstr "Erro ao abrir o banco de dados"
-
-#: ../src/application.c:332
+#: src/application.c:137
 msgid "Enable debug mode"
 msgstr "Habilitar o modo de depuração"
 
-#: ../src/application.c:349
+#: src/application.c:143
 msgid ""
 "Manage your diary. Only one instance of the program may be open at any time."
 msgstr ""
 "Gerenciar seu diário. Somente uma instância do programa pode ser aberta de "
 "cada vez."
 
-#. Print an error
-#: ../src/application.c:360
-#, c-format
-msgid "Command line options could not be parsed: %s\n"
-msgstr "Não foi possível analisar as opções da linha de comando: %s\n"
+#: src/application.c:268
+msgid "Error opening database"
+msgstr "Erro ao abrir o banco de dados"
 
-#: ../src/application.c:379
+#: src/application.c:368
 msgid "Error encrypting database"
 msgstr "Erro ao criptografar o banco de dados"
 
-#: ../src/application.c:522
+#: src/application.c:511
 msgid ""
 "Almanah is free software: you can redistribute it and/or modify it under the "
 "terms of the GNU General Public License as published by the Free Software "
@@ -205,7 +135,7 @@ msgstr ""
 "publicada pela Free Software Foundation, tanto na versão 3 da licença, "
 "quanto (a seu critério) qualquer versão posterior."
 
-#: ../src/application.c:526
+#: src/application.c:515
 msgid ""
 "Almanah is distributed in the hope that it will be useful, but WITHOUT ANY "
 "WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS "
@@ -217,21 +147,21 @@ msgstr ""
 "UM PROPÓSITO EM PARTICULAR. Veja a Licença Pública Geral GNU (GNU General "
 "Public License) para mais detalhes."
 
-#: ../src/application.c:530
+#: src/application.c:519
 msgid ""
 "You should have received a copy of the GNU General Public License along with "
 "Almanah.  If not, see <http://www.gnu.org/licenses/>."
 msgstr ""
 "Você deve ter recebido uma cópia da Licença Pública Geral GNU (GNU General "
-"Public License) junto com o Almanah. Caso contrário, consulte <http://www."
-"gnu.org/licenses/>."
+"Public License) junto com o Almanah. Caso contrário, consulte <http://"
+"www.gnu.org/licenses/>."
 
-#: ../src/application.c:545
+#: src/application.c:532
 #, c-format
 msgid "A helpful diary keeper, storing %u entries."
 msgstr "Um criador de diário útil, armazenando %u entradas."
 
-#: ../src/application.c:549
+#: src/application.c:536
 msgid "Copyright © 2008-2009 Philip Withnall"
 msgstr "Copyright © 2008-2009 Philip Withnall"
 
@@ -240,7 +170,7 @@ msgstr "Copyright © 2008-2009 Philip Withnall"
 #. * "Translator name 1 <translator@email.address>\n"
 #. * "Translator name 2 <translator2@email.address>"
 #.
-#: ../src/application.c:557
+#: src/application.c:544
 msgid "translator-credits"
 msgstr ""
 "Fabrício Godoy <skarllot@gmail.com>\n"
@@ -249,13 +179,14 @@ msgstr ""
 "Vladimir Melo <vmelo@gnome.org>\n"
 "Antonio Fernandes C. Neto <fernandesn@gnome.org>\n"
 "Carlos José Pereira <carlao2005@gmail.com>\n"
-"Rafael Ferreira <rafael.f.f1@gmail.com>"
+"Rafael Ferreira <rafael.f.f1@gmail.com>\n"
+"Juliano de Souza Camargo <julianosc@pm.me>"
 
-#: ../src/application.c:561
+#: src/application.c:548
 msgid "Almanah Website"
 msgstr "Site do Almanah"
 
-#: ../src/application.c:589
+#: src/application.c:576
 #, c-format
 msgid ""
 "Couldn't load the CSS resources. The interface might not be styled "
@@ -264,53 +195,46 @@ msgstr ""
 "Não foi possível carregar recursos CSS. A interface pode não estar "
 "configurada com estilo corretamente: %s"
 
-#: ../src/date-entry-dialog.c:72
+#: src/date-entry-dialog.c:75
 msgid "Select Date"
 msgstr "Selecionar data"
 
-#: ../src/date-entry-dialog.c:127 ../src/import-export-dialog.c:169
-#: ../src/import-export-dialog.c:475 ../src/main-window.c:225
-#: ../src/preferences-dialog.c:177 ../src/search-dialog.c:95
-#: ../src/uri-entry-dialog.c:126
-msgid "UI data could not be loaded"
-msgstr "Não foi possível carregar os dados de interface gráfica"
-
-#: ../src/entry.c:303
+#: src/entry.c:282
 #, c-format
 msgid "Invalid data version number %u."
 msgstr "Dados do número da versão inválidos %u."
 
-#: ../src/events/calendar-appointment.c:51
+#: src/events/calendar-appointment.c:51
 msgid "Calendar Appointment"
 msgstr "Calendário de compromisso"
 
-#: ../src/events/calendar-appointment.c:52
+#: src/events/calendar-appointment.c:52
 msgid "An appointment on an Evolution calendar."
 msgstr "Um compromisso em um calendário do Evolution."
 
 #. Translators: This is a time string with the format hh:mm
-#: ../src/events/calendar-appointment.c:89 ../src/events/calendar-task.c:90
+#: src/events/calendar-appointment.c:89 src/events/calendar-task.c:90
 #, c-format
 msgid "%.2d:%.2d"
 msgstr "%.2d:%.2d"
 
-#: ../src/events/calendar-appointment.c:135 ../src/events/calendar-task.c:125
+#: src/events/calendar-appointment.c:138 src/events/calendar-task.c:128
 msgid "Error launching Evolution"
 msgstr "Erro ao lançar o Evolution"
 
-#: ../src/events/calendar-task.c:51
+#: src/events/calendar-task.c:51
 msgid "Calendar Task"
 msgstr "Calendário de tarefas"
 
-#: ../src/events/calendar-task.c:52
+#: src/events/calendar-task.c:52
 msgid "A task on an Evolution calendar."
 msgstr "Uma tarefa em um calendário do Evolution."
 
-#: ../src/export-operation.c:47 ../src/import-operation.c:45
+#: src/export-operation.c:43 src/import-operation.c:41
 msgid "Text Files"
 msgstr "Arquivos de texto"
 
-#: ../src/export-operation.c:48
+#: src/export-operation.c:44
 msgid ""
 "Select a _folder to export the entries to as text files, one per entry, with "
 "names in the format 'yyyy-mm-dd', and no extension. All entries will be "
@@ -320,11 +244,11 @@ msgstr ""
 "entrada, com nomes no formato 'aaaa-mm-dd' e sem extensão. Todas as entradas "
 "serão exportadas sem criptografia, no formato de texto puro."
 
-#: ../src/export-operation.c:52 ../src/import-operation.c:50
+#: src/export-operation.c:48 src/import-operation.c:46
 msgid "Database"
 msgstr "Banco de dados"
 
-#: ../src/export-operation.c:53
+#: src/export-operation.c:49
 msgid ""
 "Select a _filename for a complete copy of the unencrypted Almanah Diary "
 "database to be given."
@@ -332,121 +256,168 @@ msgstr ""
 "Selecione um nome de ar_quivo onde será gerada uma cópia completa e sem "
 "criptografia do banco de dados do Diário Almanah."
 
-#: ../src/export-operation.c:256 ../src/export-operation.c:313
+#: src/export-operation.c:242 src/export-operation.c:289
 #, c-format
 msgid "Error changing exported file permissions: %s"
 msgstr "Erro ao alterar permissões dos arquivos exportados: %s"
 
-#: ../src/gtk/menus.ui.h:1
-msgid "_Search"
-msgstr "_Pesquisar"
+#: src/gtktextbufferserialize.c:246 src/gtktextbufferserialize.c:268
+#, c-format
+msgid "Both \"id\" and \"name\" were found on the <%s> element"
+msgstr "\"id\" e \"name\" idênticos foram encontrados no elemento <%s>"
 
-#: ../src/gtk/menus.ui.h:2
-msgid "Pr_eferences"
-msgstr "Pr_eferências"
+#: src/gtktextbufferserialize.c:255 src/gtktextbufferserialize.c:277
+#, c-format
+msgid "The attribute \"%s\" was found twice on the <%s> element"
+msgstr "O atributo \"%s\" foi encontrado duas vezes no elemento <%s>"
 
-#: ../src/gtk/menus.ui.h:3
-msgctxt "Main menu"
-msgid "_Import"
-msgstr "_Importar"
+#: src/gtktextbufferserialize.c:292
+#, c-format
+msgid "<%s> element has invalid ID \"%s\""
+msgstr "Elemento <%s> possui uma ID \"%s\" inválida"
 
-#: ../src/gtk/menus.ui.h:4
-msgctxt "Main menu"
-msgid "_Export"
-msgstr "_Exportar"
+#: src/gtktextbufferserialize.c:302
+#, c-format
+msgid "<%s> element has neither a \"name\" nor an \"id\" attribute"
+msgstr "Elemento <%s> não possui um atributo \"name\" nem um \"id\""
 
-#: ../src/gtk/menus.ui.h:5
-msgid "_Print diary"
-msgstr "_Imprimir diário"
+#: src/gtktextbufferserialize.c:385
+#, c-format
+msgid "Attribute \"%s\" repeated twice on the same <%s> element"
+msgstr "Atributo \"%s\" repetido duas vezes no mesmo elemento <%s>"
 
-#: ../src/gtk/menus.ui.h:6
-msgid "_About Almanah Diary"
-msgstr "_Sobre o Diário Almanah"
+#: src/gtktextbufferserialize.c:402 src/gtktextbufferserialize.c:426
+#, c-format
+msgid "Attribute \"%s\" is invalid on <%s> element in this context"
+msgstr "Atributo \"%s\" é inválido no elemento <%s> neste contexto"
 
-#: ../src/gtk/menus.ui.h:7
-msgid "_Quit"
-msgstr "_Sair"
+#: src/gtktextbufferserialize.c:467
+#, c-format
+msgid "Tag \"%s\" has not been defined."
+msgstr "Etiqueta \"%s\" não foi definida."
 
-#: ../src/gtk/menus.ui.h:8
-msgid "_Bold"
-msgstr "_Negrito"
+#: src/gtktextbufferserialize.c:476
+msgid "Anonymous tag found and tags can not be created."
+msgstr ""
+"Etiqueta anônima encontrada apesar de etiquetas não poderem ser criadas."
 
-#: ../src/gtk/menus.ui.h:9
-msgid "_Italic"
-msgstr "_Itálico"
+#: src/gtktextbufferserialize.c:488
+#, c-format
+msgid "Tag \"%s\" does not exist in buffer and tags can not be created."
+msgstr ""
+"Etiqueta \"%s\" não existe no buffer e etiquetas não podem ser criadas."
 
-#: ../src/gtk/menus.ui.h:10
-msgid "_Underline"
-msgstr "S_ublinhado"
+#: src/gtktextbufferserialize.c:539 src/gtktextbufferserialize.c:609
+#: src/gtktextbufferserialize.c:705 src/gtktextbufferserialize.c:772
+#, c-format
+msgid "Element <%s> is not allowed below <%s>"
+msgstr "Elemento <%s> não é permitodo abaixo de <%s>"
 
-#: ../src/gtk/menus.ui.h:11
-msgid "_Cut"
-msgstr "Re_cortar"
+#: src/gtktextbufferserialize.c:570
+#, c-format
+msgid "\"%s\" is not a valid attribute type"
+msgstr "\"%s\" não é um tipo de atributo válido"
 
-#: ../src/gtk/menus.ui.h:12
-msgid "_Copy"
-msgstr "_Copiar"
+#: src/gtktextbufferserialize.c:577
+#, c-format
+msgid "\"%s\" is not a valid attribute name"
+msgstr "\"%s\" não é um tipo de atributo nome válido"
 
-#: ../src/gtk/menus.ui.h:13
-msgid "_Paste"
-msgstr "Co_lar"
+#: src/gtktextbufferserialize.c:586
+#, c-format
+msgid ""
+"\"%s\" could not be converted to a value of type \"%s\" for attribute \"%s\""
+msgstr ""
+"\"%s\" não pôde ser convertido para um valor do tipo \"%s\" para o atributo "
+"\"%s\""
 
-#: ../src/gtk/menus.ui.h:14 ../src/main-window.c:626
-msgid "_Delete"
-msgstr "E_xcluir"
+#: src/gtktextbufferserialize.c:594
+#, c-format
+msgid "\"%s\" is not a valid value for attribute \"%s\""
+msgstr "\"%s\" não é um valor válido para o atributo \"%s\""
 
-#: ../src/gtk/menus.ui.h:15
-msgid "Insert _Time"
-msgstr "Inserir _hora"
+#: src/gtktextbufferserialize.c:674
+#, c-format
+msgid "Tag \"%s\" already defined"
+msgstr "Etiqueta \"%s\" já definida"
 
-#: ../src/gtk/menus.ui.h:16
-msgid "Add/Remove _Hyperlink"
-msgstr "Adicionar/remover _hiperlink"
+#: src/gtktextbufferserialize.c:686
+#, c-format
+msgid "Tag \"%s\" has invalid priority \"%s\""
+msgstr "Etiqueta \"%s\" possui uma propriedade \"%s\" inválida"
 
-#: ../src/import-export-dialog.c:203
+#: src/gtktextbufferserialize.c:732
+#, c-format
+msgid "Outermost element in text must be <text_view_markup> not <%s>"
+msgstr ""
+"A parte mais exterior do elemento em texto deve ser <text_view_markup> não "
+"<%s>"
+
+#: src/gtktextbufferserialize.c:740 src/gtktextbufferserialize.c:754
+#, c-format
+msgid "A <%s> element has already been specified"
+msgstr "Um elemento <%s> já foi definido"
+
+#: src/gtktextbufferserialize.c:758
+msgid "A <text> element can't occur before a <tags> element"
+msgstr "Um elemento <text> não pode existir antes dum elemento <tags>"
+
+#: src/gtktextbufferserialize.c:1148
+msgid "Serialized data is malformed"
+msgstr "Os dados serializados estão defeituosos"
+
+#: src/gtktextbufferserialize.c:1227
+msgid ""
+"Serialized data is malformed. First section isn't GTKTEXTBUFFERCONTENTS-0001"
+msgstr ""
+"Os dados serializados estão defeituosos. Primeira seção não é "
+"GTKTEXTBUFFERCONTENTS-0001"
+
+#: src/import-export-dialog.c:173
 msgid "Import _mode: "
 msgstr "_Modo de importação: "
 
-#: ../src/import-export-dialog.c:203
+#: src/import-export-dialog.c:173
 msgid "Export _mode: "
 msgstr "_Modo de exportação: "
 
 #. Set the window title
-#: ../src/import-export-dialog.c:206
+#: src/import-export-dialog.c:176
 msgid "Import Entries"
 msgstr "Importar entradas"
 
-#: ../src/import-export-dialog.c:206
+#: src/import-export-dialog.c:176
 msgid "Export Entries"
 msgstr "Exportar entradas"
 
-#: ../src/import-export-dialog.c:210
+#. Translators: These are verbs.
+#: src/import-export-dialog.c:181
 msgctxt "Dialog button"
 msgid "_Import"
 msgstr "_Importar"
 
-#: ../src/import-export-dialog.c:210
+#: src/import-export-dialog.c:181
 msgctxt "Dialog button"
 msgid "_Export"
 msgstr "_Exportar"
 
-#: ../src/import-export-dialog.c:247
+#: src/import-export-dialog.c:225
 msgid "Import failed"
 msgstr "Importação falhou"
 
-#: ../src/import-export-dialog.c:285
+#: src/import-export-dialog.c:271
 msgid "Export failed"
 msgstr "Exportação falhou"
 
-#: ../src/import-export-dialog.c:298
+#: src/import-export-dialog.c:287
 msgid "Export successful"
 msgstr "Exportação feita com sucesso"
 
-#: ../src/import-export-dialog.c:299
+#: src/import-export-dialog.c:288
 msgid "The diary was successfully exported."
 msgstr "O diário foi exportado com sucesso."
 
-#: ../src/import-export-dialog.c:447
+#: src/import-export-dialog.c:454
 msgid "Import Results"
 msgstr "Resultados da importação"
 
@@ -456,13 +427,12 @@ msgstr "Resultados da importação"
 #. Translators: This is a strftime()-format string for the date displayed at the top of the main window.
 #. Translators: This is a strftime()-format string for the date displayed above each printed entry.
 #. Translators: This is a strftime()-format string for the dates displayed in search results.
-#: ../src/import-export-dialog.c:542 ../src/main-window.c:587
-#: ../src/main-window.c:618 ../src/main-window.c:1225 ../src/printing.c:263
-#: ../src/search-dialog.c:180
+#: src/import-export-dialog.c:510 src/main-window.c:600 src/main-window.c:634
+#: src/main-window.c:1383 src/printing.c:275 src/search-dialog.c:142
 msgid "%A, %e %B %Y"
 msgstr "%A, %e de %B de %Y"
 
-#: ../src/import-operation.c:46
+#: src/import-operation.c:42
 msgid ""
 "Select a _folder containing text files, one per entry, with names in the "
 "format 'yyyy-mm-dd', and no extension. Any and all such files will be "
@@ -472,18 +442,18 @@ msgstr ""
 "formato 'aaaa-mm-dd' e sem extensão. Todos e quaisquer desses arquivos serão "
 "importados."
 
-#: ../src/import-operation.c:51
+#: src/import-operation.c:47
 msgid "Select a database _file created by Almanah Diary to import."
 msgstr ""
 "Selecionar um _arquivo de banco de dados criado pelo Diário Almanah para "
 "importar."
 
-#: ../src/import-operation.c:248
+#: src/import-operation.c:242
 #, c-format
 msgid "Error deserializing imported entry into buffer: %s"
 msgstr "Erro ao desserializar entrada dentro do buffer: %s"
 
-#: ../src/import-operation.c:264
+#: src/import-operation.c:255
 #, c-format
 msgid ""
 "Error deserializing existing entry into buffer; overwriting with imported "
@@ -495,7 +465,7 @@ msgstr ""
 #. Append some header text for the imported entry
 #. Translators: This text is appended to an existing entry when an entry is being imported to the same date.
 #. * The imported entry is appended to this text.
-#: ../src/import-operation.c:305
+#: src/import-operation.c:284
 #, c-format
 msgid ""
 "\n"
@@ -508,49 +478,55 @@ msgstr ""
 "Entrada importada para \"%s\":\n"
 "\n"
 
-#: ../src/main-window.c:591
+#: src/main-window.c:604
 #, c-format
 msgid "Are you sure you want to edit this diary entry for %s?"
 msgstr "Você tem certeza que quer editar essa entrada de diário para %s?"
 
-#: ../src/main-window.c:594 ../src/main-window.c:625
+#: src/main-window.c:607 src/main-window.c:641 src/ui/date-entry-dialog.ui:49
+#: src/ui/import-export-dialog.ui:104 src/ui/search-dialog.ui:65
+#: src/ui/uri-entry-dialog.ui:53
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: ../src/main-window.c:595
+#: src/main-window.c:608
 msgid "_Edit"
 msgstr "_Editar"
 
-#: ../src/main-window.c:622
+#: src/main-window.c:638
 #, c-format
 msgid "Are you sure you want to delete this diary entry for %s?"
 msgstr "Você tem certeza que quer excluir essa entrada de diário para %s?"
 
+#: src/main-window.c:642 src/ui/main-window.ui:32
+msgid "_Delete"
+msgstr "E_xcluir"
+
 #. Print a warning about the unknown tag
-#: ../src/main-window.c:732
+#: src/main-window.c:764
 #, c-format
 msgid "Unknown or duplicate text tag \"%s\" in entry. Ignoring."
 msgstr ""
 "Etiqueta de texto \"%s\" desconhecida ou duplicada na entrada. Ignorando."
 
-#: ../src/main-window.c:973
+#: src/main-window.c:1069
 msgid "Error opening URI"
 msgstr "Erro ao abrir a URI"
 
 #. Translators: this is an event source name (like Calendar appointment) and the time when the event takes place
-#: ../src/main-window.c:1152
+#: src/main-window.c:1308
 #, c-format
 msgid "%s @ %s"
 msgstr "%s @ %s"
 
-#: ../src/main-window.c:1258
+#: src/main-window.c:1415
 msgid "Entry content could not be loaded"
 msgstr "Não foi possível carregar o conteúdo de entrada"
 
 #. Translators: this sentence is just used in startup to estimate the width
-#. of a 15 words sentence. Translate with some randome sentences with just 15 words.
+#. of a 15 words sentence. Translate with some random sentences with just 15 words.
 #. See: https://bugzilla.gnome.org/show_bug.cgi?id=754841
-#: ../src/main-window.c:1414
+#: src/main-window.c:1682
 msgid ""
 "This is just a fifteen words sentence to calculate the diary entry text view "
 "size"
@@ -558,84 +534,74 @@ msgstr ""
 "Esta é apenas uma frase de quinze palavras para calcular o tamanho de "
 "exibição de texto de entrada de diário"
 
-#: ../src/main-window.c:1450
+#: src/main-window.c:1716
 msgid "Spelling checker could not be initialized"
 msgstr "Não foi possível inicializar a verificação ortográfica"
 
-#: ../src/preferences-dialog.c:83
+#: src/preferences-dialog.c:82
 msgid "Preferences"
 msgstr "Preferências"
 
-#. Grab our child widgets
-#: ../src/preferences-dialog.c:204
-msgid "Encryption key: "
-msgstr "Chave de criptografia: "
-
-#: ../src/preferences-dialog.c:208
-msgid "None (don't encrypt)"
-msgstr "Nenhuma (não criptografar)"
-
-#: ../src/preferences-dialog.c:213
-msgid "New _Key"
-msgstr "Nova _chave"
-
-#. Set up the "Enable spell checking" check button
-#: ../src/preferences-dialog.c:237
-msgid "Enable _spell checking"
-msgstr "Habilitar _verificação ortográfica"
-
-#: ../src/preferences-dialog.c:262
+#: src/preferences-dialog.c:178
 msgid "Error saving the encryption key"
 msgstr "Erro ao salvar a chave de criptografia"
 
-#: ../src/preferences-dialog.c:281
+#: src/preferences-dialog.c:198
 msgid "Error opening Seahorse"
 msgstr "Erro ao abrir o Seahorse"
 
-#: ../src/printing.c:277
+#: src/printing.c:288
 msgid "This entry is marked as important."
 msgstr "Esta entrada está marcada como importante."
 
-#: ../src/printing.c:298
+#: src/printing.c:308
 msgid "No entry for this date."
 msgstr "Nenhuma entrada para esta data."
 
-#: ../src/printing.c:453
+#: src/printing.c:446
 msgid "Start date:"
 msgstr "Data inicial:"
 
-#: ../src/printing.c:455
+#: src/printing.c:448
 msgid "End date:"
 msgstr "Data final:"
 
 #. Line spacing
-#: ../src/printing.c:471
+#: src/printing.c:464
 msgid "Line spacing:"
 msgstr "Espaçamento de linha:"
 
-#: ../src/search-dialog.c:221
+#: src/search-dialog.c:81 src/ui/search-dialog.ui:49
+msgid "Search"
+msgstr "Pesquisar"
+
+#: src/search-dialog.c:181
 msgid "Search canceled."
 msgstr "Pesquisa cancelada."
 
 #. Translators: This is an error message wrapper for when searches encounter an error. The placeholder is for an error message.
-#: ../src/search-dialog.c:224
+#: src/search-dialog.c:184
 #, c-format
 msgid "Error: %s"
 msgstr "Erro: %s"
 
 #. Success!
-#: ../src/search-dialog.c:229
+#: src/search-dialog.c:188
 #, c-format
 msgid "Found %d entry:"
 msgid_plural "Found %d entries:"
 msgstr[0] "%d entrada localizada:"
 msgstr[1] "%d entradas localizadas:"
 
-#: ../src/search-dialog.c:278
+#: src/search-dialog.c:233
 msgid "Searching…"
 msgstr "Pesquisando…"
 
-#: ../src/storage-manager.c:248
+#: src/secret-keys-store.c:274
+msgid "None (don't encrypt)"
+msgstr "Nenhuma (não criptografar)"
+
+#: src/storage-manager.c:252
 #, c-format
 msgid ""
 "Could not open database \"%s\". SQLite provided the following error message: "
@@ -644,7 +610,7 @@ msgstr ""
 "Não foi possível abrir o banco de dados em \"%s\". O SQLite retornou a "
 "seguinte mensagem de erro: %s"
 
-#: ../src/storage-manager.c:291
+#: src/storage-manager.c:297
 #, c-format
 msgid ""
 "Could not run query \"%s\". SQLite provided the following error message: %s"
@@ -652,136 +618,285 @@ msgstr ""
 "Não foi possível executar a consulta \"%s\". O SQLite retornou a seguinte "
 "mensagem de erro: %s"
 
-#: ../src/storage-manager.c:597
+#. Error: return the next entry instead
+#: src/storage-manager.c:614
 msgid "Error deserializing entry into buffer while searching."
 msgstr "Erro ao desserializar entrada dentro do buffer durante a pesquisa."
 
-#: ../src/uri-entry-dialog.c:71
+#: src/ui/calendar-button.ui:22
+msgid "Calendar"
+msgstr "Calendário"
+
+#: src/ui/calendar-button.ui:43
+msgid "Go to Today"
+msgstr "Ir para hoje"
+
+#: src/ui/calendar-button.ui:56
+msgid "Select Date…"
+msgstr "Selecionar data…"
+
+#. Translators: Use two common date formats from your locale which will be parsed correctly by GLib's g_date_set_parse() function.
+#: src/ui/date-entry-dialog.ui:30
+msgid "e.g. \"14/03/2009\" or \"14th March 2009\"."
+msgstr "ex: \"14/03/2009\" ou \"14 de março de 2009\"."
+
+#: src/ui/date-entry-dialog.ui:55 src/ui/uri-entry-dialog.ui:60
+msgid "_OK"
+msgstr "_OK"
+
+#: src/ui/import-results-dialog.ui:11
+msgid "Successful Entries"
+msgstr "Entradas com sucesso"
+
+#: src/ui/import-results-dialog.ui:14
+msgid "Merged Entries"
+msgstr "Entradas mescladas"
+
+#: src/ui/import-results-dialog.ui:17
+msgid "Failed Entries"
+msgstr "Entradas que falharam"
+
+#: src/ui/import-results-dialog.ui:86
+msgid "Import Results List"
+msgstr "Lista de resultado da importação"
+
+#: src/ui/import-results-dialog.ui:119 src/ui/search-dialog.ui:186
+msgid "View Entry"
+msgstr "Ver entrada"
+
+#: src/ui/import-results-dialog.ui:128 src/ui/search-dialog.ui:195
+msgid "_Close"
+msgstr "_Fechar"
+
+#: src/ui/main-window.ui:6
+msgid "_Bold"
+msgstr "_Negrito"
+
+#: src/ui/main-window.ui:10
+msgid "_Italic"
+msgstr "_Itálico"
+
+#: src/ui/main-window.ui:14
+msgid "_Underline"
+msgstr "S_ublinhado"
+
+#: src/ui/main-window.ui:20
+msgid "_Cut"
+msgstr "Re_cortar"
+
+#: src/ui/main-window.ui:24
+msgid "_Copy"
+msgstr "_Copiar"
+
+#: src/ui/main-window.ui:28
+msgid "_Paste"
+msgstr "Co_lar"
+
+#: src/ui/main-window.ui:38
+msgid "Insert _Time"
+msgstr "Inserir _hora"
+
+#: src/ui/main-window.ui:42
+msgid "Add/Remove _Hyperlink"
+msgstr "Adicionar/remover _hiperlink"
+
+#: src/ui/main-window.ui:50
+msgid "_Search"
+msgstr "_Pesquisar"
+
+#: src/ui/main-window.ui:56
+msgid "Pr_eferences"
+msgstr "Pr_eferências"
+
+#: src/ui/main-window.ui:60
+msgctxt "Main menu"
+msgid "_Import"
+msgstr "_Importar"
+
+#: src/ui/main-window.ui:64
+msgctxt "Main menu"
+msgid "_Export"
+msgstr "_Exportar"
+
+#: src/ui/main-window.ui:68
+msgid "_Print diary"
+msgstr "_Imprimir diário"
+
+#: src/ui/main-window.ui:74
+msgid "_About Almanah Diary"
+msgstr "_Sobre o Diário Almanah"
+
+#: src/ui/main-window.ui:78
+msgid "_Quit"
+msgstr "_Sair"
+
+#: src/ui/main-window.ui:223
+msgid "Entry editing area"
+msgstr "Área de edição de entrada"
+
+#: src/ui/main-window.ui:250
+msgid "Past events"
+msgstr "Últimos eventos"
+
+#: src/ui/main-window.ui:294
+msgid "Past Event List"
+msgstr "Lista dos últimos eventos"
+
+#: src/ui/preferences-dialog.ui:19
+msgid "Encryption key: "
+msgstr "Chave de criptografia: "
+
+#: src/ui/preferences-dialog.ui:48
+msgid "New _Key"
+msgstr "Nova _chave"
+
+#: src/ui/preferences-dialog.ui:62
+msgid "Enable _spell checking"
+msgstr "Habilitar _verificação ortográfica"
+
+#: src/ui/search-dialog.ui:42
+msgid "Search entry"
+msgstr "Pesquisar entrada"
+
+#: src/ui/search-dialog.ui:142
+msgid "Result List"
+msgstr "Lista de resultado"
+
+#. Translators: Use two popular URIs from your locale, preferably one on the Internet and one local file.
+#: src/ui/uri-entry-dialog.ui:33
+msgid "e.g. “http://google.com/” or “file:///home/me/Photos/photo.jpg”."
+msgstr "ex: “http://google.com/” ou “file:///home/eu/Fotos/foto.jpg”."
+
+#: src/uri-entry-dialog.c:76
 msgid "Enter URI"
 msgstr "Digite o URI"
 
-#: ../src/vfs.c:239
+#: src/vfs.c:305
 #, c-format
 msgid "GPGME is not at least version %s"
 msgstr "O GPGME não está na versão mínima %s"
 
-#: ../src/vfs.c:246
+#: src/vfs.c:312
 #, c-format
 msgid "GPGME doesn't support OpenPGP: %s"
 msgstr "O GPGME não tem suporte a OpenPGP: %s"
 
-#: ../src/vfs.c:253
+#: src/vfs.c:319
 #, c-format
 msgid "Error creating cipher context: %s"
 msgstr "Erro ao criar o contexto cifrado: %s"
 
-#: ../src/vfs.c:273
+#: src/vfs.c:345
 #, c-format
 msgid "Can't create a new GIOChannel for the encrypted database: %s"
 msgstr ""
 "Não foi possível criar um novo GIOChannel para o banco de dados "
 "criptografado: %s"
 
-#: ../src/vfs.c:281
+#: src/vfs.c:353
 #, c-format
 msgid "Error opening encrypted database file \"%s\": %s"
 msgstr "Erro ao abrir o arquivo de banco de dados criptografado em \"%s\": %s"
 
-#: ../src/vfs.c:297
+#: src/vfs.c:369
 #, c-format
 msgid "Error creating Callback base data buffer: %s"
 msgstr "Erro ao criar buffer de dados base da callback: %s"
 
-#: ../src/vfs.c:305
+#: src/vfs.c:377
 #, c-format
 msgid "Can't create a new GIOChannel for the plain database: %s"
 msgstr ""
 "Não foi possível criar um novo GIOChannel para o banco de dados plano: %s"
 
-#: ../src/vfs.c:313
+#: src/vfs.c:385
 #, c-format
 msgid "Error opening plain database file \"%s\": %s"
 msgstr "Erro ao abrir o arquivo de banco de dados em \"%s\": %s"
 
-#: ../src/vfs.c:409
+#: src/vfs.c:486
 #, c-format
 msgid "Error getting encryption key: %s"
 msgstr "Erro ao obter a chave de criptografia: %s"
 
-#: ../src/vfs.c:433 ../src/vfs.c:439
+#: src/vfs.c:510 src/vfs.c:516
 #, c-format
 msgid "Error encrypting database: %s"
 msgstr "Erro ao criptografar o banco de dados: %s"
 
 #. Translators: The first and second params are file paths, the last param is an error message.
-#: ../src/vfs.c:489
+#: src/vfs.c:564
 #, c-format
 msgid "Error copying the file from %s to %s: %s"
 msgstr "Erro ao copiar o arquivo de %s para %s: %s"
 
-#: ../src/vfs.c:495
+#: src/vfs.c:570
 #, c-format
 msgid "Error changing database backup file permissions: %s"
 msgstr "Erro ao alterar permissões dos arquivos backup do banco de dados: %s"
 
-#: ../src/vfs.c:595
+#: src/vfs.c:666
 #, c-format
 msgid "Error closing file: %s"
 msgstr "Erro ao fechar o arquivo: %s"
 
-#. Translators: the first parameter is a filename, the second is an error message.
 #. Translators: the first parameter is a filename.
-#: ../src/vfs.c:994 ../src/vfs.c:1021
+#: src/vfs.c:1065 src/vfs.c:1089
 #, c-format
 msgid "Error backing up file ‘%s’"
 msgstr "Erro ao fazer backup do arquivo \"%s\""
 
-#: ../src/vfs.c:1007
+#: src/vfs.c:1078
 #, c-format
 msgid "Error decrypting database: %s"
 msgstr "Erro ao descriptografar o banco de dados: %s"
 
-#: ../src/vfs.c:1047
+#: src/vfs.c:1117
 #, c-format
 msgid "Error changing database file permissions: %s"
 msgstr "Erro ao alterar permissões dos arquivos de banco de dados: %s"
 
-#: ../src/widgets/calendar-button.c:142
-#, c-format
-msgid "UI data could not be loaded: %s"
-msgstr "Não foi possível carregar os dados de interface gráfica: %s"
-
-#: ../src/widgets/calendar-button.c:152
-msgid "Can't load calendar window object from UI file"
-msgstr ""
-"Não foi possível carregar objeto da janela de calendário do arquivo de "
-"interface gráfica"
-
 #. Translators: This is the detail string for important days as displayed in the calendar.
-#: ../src/widgets/calendar.c:176
+#: src/widgets/calendar.c:173
 msgid "Important!"
 msgstr "Importante!"
 
-#: ../src/widgets/entry-tags-area.c:100 ../src/widgets/tag-entry.c:166
+#: src/widgets/entry-tags-area.c:102 src/widgets/tag-entry.c:168
 msgid "add tag"
 msgstr "Adicionar etiqueta"
 
-#: ../src/widgets/entry-tags-area.c:101
+#: src/widgets/entry-tags-area.c:103
 msgid "Write the tag and press enter to save it"
 msgstr "Escreva a etiqueta e pressione enter para salvá-la"
 
-#: ../src/widgets/tag-accessible.c:165
+#: src/widgets/tag-accessible.c:162
 msgid "Remove the tag from the entry"
 msgstr "Remove a etiqueta da entrada"
 
 #. Looks like gtk_widget_set_tooltip_text don't works here, even in the init... ?
-#: ../src/widgets/tag.c:416
+#: src/widgets/tag.c:427
 msgid "Remove tag"
 msgstr "Remover etiqueta"
 
-#: ../src/widgets/tag-entry.c:85
+#: src/widgets/tag-entry.c:86
 msgid "Tag entry"
 msgstr "Entrada da etiqueta"
+
+#, c-format
+#~ msgid "Command line options could not be parsed: %s\n"
+#~ msgstr "Não foi possível analisar as opções da linha de comando: %s\n"
+
+#~ msgid "UI data could not be loaded"
+#~ msgstr "Não foi possível carregar os dados de interface gráfica"
+
+#, c-format
+#~ msgid "UI data could not be loaded: %s"
+#~ msgstr "Não foi possível carregar os dados de interface gráfica: %s"
+
+#~ msgid "Can't load calendar window object from UI file"
+#~ msgstr ""
+#~ "Não foi possível carregar objeto da janela de calendário do arquivo de "
+#~ "interface gráfica"
 
 #~ msgid "Almanah Preferences"
 #~ msgstr "Preferências do Almanah"
